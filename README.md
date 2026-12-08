@@ -1,0 +1,32 @@
+# news dot kerala
+
+Static Malayalam news site. Netlify serves this folder as-is (no build step).
+
+## Adding stories
+
+All current stories live in `data/latest.json`: one JSON array, newest first.
+
+```json
+{
+  "id": "20261209-01",
+  "date": "2026-12-09",
+  "cat": "kerala",
+  "place": "തിരുവനന്തപുരം",
+  "title": "Headline",
+  "dek": "One-line summary under the headline",
+  "body": ["Paragraph 1", "Paragraph 2"],
+  "img": { "f": "0/0d/File_name.jpg", "by": "Photographer", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:File_name.jpg" },
+  "lead": true,
+  "mostRead": true
+}
+```
+
+- `id`: `YYYYMMDD-NN`. On a given day, `01` is the top story.
+- `cat`: one of `kerala`, `national`, `gulf`, `world`, `business`, `cinema`, `sports`.
+- `img.f`: a Wikimedia Commons file path (the part after `/commons/thumb/` in a thumbnail URL). The site loads 500 px and 960 px versions straight from Wikimedia. Use `img.url` with a direct image link instead when the original is smaller than 960 px.
+- `lead`: optional, puts the story at the top of the home page. Keep it on one story only.
+- `mostRead`: optional, lists the story under "ഏറ്റവും വായിച്ചത്".
+
+## Keeping it fast
+
+Keep about the last 7 days (around 200 stories) in `latest.json`. Move older stories into `data/archive/YYYY-MM.json` (same format, one file per month). Story links keep working: the site looks up the month from the story id.

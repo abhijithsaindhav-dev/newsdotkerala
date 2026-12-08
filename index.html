@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>news dot kerala</title>
+<meta name="description" content="news dot kerala – കേരളം, ദേശീയം, പ്രവാസം, ലോകം, ബിസിനസ്, സിനിമ, കായികം: മലയാളത്തിൽ പ്രധാന വാർത്തകൾ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wdth,wght@87.5,500..800&family=Manjari:wght@400;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a serious Malayalam daily — calm, confident, fast to scan.
+   IDEA: a broadsheet front page: hairline rules, columns, serif headlines, the logo's red "dot" tab as the recurring mark.
+   PICTURE: an illustrated lead story filling the first screen; every story gets a real photograph, credited on its page.
+   COLOUR and TYPE: paper white, ink #0d1117, logo red #d90b12; Anek Malayalam semi-condensed heads, Manjari body, Outfit for the wordmark.
+   LAYOUT: masthead, sticky desk nav, ticker, 3-column lead block, desk sections, a full-bleed dark Gulf band, dark footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0e12);--paper:light-dark(#f5f4f1,#151820);--ink:light-dark(#0d1117,#eceae6);--mute:light-dark(#5b6068,#9aa0a8);--rule:light-dark(#e2e0dc,#262a33);--red:#d90b12;--redink:light-dark(#c00a10,#ff4a4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Manjari,"Noto Sans Malayalam",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+html{scroll-padding-top:120px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.hf{font-family:"Anek Malayalam","Noto Sans Malayalam",sans-serif;font-stretch:87.5%}
+.logo{font:800 36px/1 Outfit,system-ui,sans-serif;letter-spacing:-.035em;display:inline-flex;align-items:center;white-space:nowrap}
+.logo b{display:inline-block;background:var(--red);color:#fff;padding:.14em .26em .2em;border-radius:.17em;transform:skewX(-9deg);margin:0 .07em;font-weight:800}
+.logo b i{display:inline-block;transform:skewX(9deg);font-style:normal}
+.top{border-bottom:1px solid var(--rule);font-size:13px;color:var(--mute)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px}
+.mast{padding:22px 0 14px;text-align:center}
+.mast .logo{font-size:clamp(34px,6vw,58px)}
+.mast p{margin:10px 0 0;font:600 17px/1.4 "Anek Malayalam",sans-serif;color:var(--mute)}
+.rule2{border-top:3px double var(--ink);opacity:.9}
+nav.desk{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.desk .wrap{display:flex;align-items:center;gap:4px}
+.navs{display:flex;overflow-x:auto;scrollbar-width:none;flex:1}
+.navs a{flex:none;padding:0 14px;line-height:50px;font:600 17px/50px "Anek Malayalam",sans-serif;border-bottom:3px solid transparent}
+.navs a.on,.navs a:hover{border-color:var(--red);color:var(--redink)}
+.sbtn{flex:none;width:44px;height:44px;border:0;background:none;border-radius:50%;display:grid;place-items:center}
+.sbtn:hover{background:var(--paper)}
+.tick{background:var(--paper);border-bottom:1px solid var(--rule);overflow:hidden}
+.tick .wrap{display:flex;align-items:center;gap:14px;height:44px}
+.tick .lab{flex:none;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:3px 12px;border-radius:4px;transform:skewX(-9deg)}
+.tick .lab span{display:inline-block;transform:skewX(9deg)}
+.track{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.run{display:flex;gap:44px;width:max-content;animation:run 70s linear infinite;font:600 16px/1 "Anek Malayalam",sans-serif}
+.run a{white-space:nowrap}.run a::before{content:"";display:inline-block;width:7px;height:7px;background:var(--red);border-radius:2px;margin-right:10px;vertical-align:middle}
+.track:hover .run{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.run{animation:none}}
+.art{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:var(--paper)}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+a:hover .art img{transform:scale(1.04)}
+.art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);border-radius:inherit}
+.cat{color:var(--redink);font:600 14px/1.4 "Anek Malayalam",sans-serif}
+.meta{color:var(--mute);font-size:13px}
+.h{font-family:"Anek Malayalam","Noto Sans Malayalam",sans-serif;font-stretch:87.5%;font-weight:700;line-height:1.36;margin:6px 0 6px;text-wrap:balance}
+a:hover .h{color:var(--redink)}
+.dek{color:var(--mute);margin:0 0 6px;font-size:15px}
+.lead{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr) minmax(0,.95fr);gap:28px;padding:28px 0 34px}
+.lead>*+*{border-left:1px solid var(--rule);padding-left:28px}
+.lead .big .h{font-size:clamp(25px,2.5vw,33px);line-height:1.42;font-weight:800}
+.lead .big .art{aspect-ratio:16/9.4}
+.lead .big .dek{font-size:17px}
+.stack2{display:grid;gap:22px;align-content:start}
+.stack2 .h{font-size:19px}
+.list h3,.sec-h h2{font-family:"Anek Malayalam",sans-serif;font-weight:800;margin:0;display:flex;align-items:center;gap:10px}
+.dot{width:14px;height:14px;background:var(--red);border-radius:3px;transform:skewX(-9deg);flex:none}
+.list h3{font-size:19px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.list a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}
+.list a .h{font-size:16px;margin:2px 0}
+.sec{padding:30px 0 8px;border-top:1px solid var(--rule)}
+.sec-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+.sec-h h2{font-size:clamp(22px,2.4vw,28px)}
+.sec-h a{font-size:14px;font-weight:600;color:var(--redink);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 24px;padding-bottom:26px}
+.grid .h{font-size:18px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px}
+.mr{counter-reset:n}
+.mr a{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.mr a::before{counter-increment:n;content:counter(n);font:800 36px/1 "Anek Malayalam",sans-serif;color:var(--red)}
+.mr .h{font-size:16px;margin:0}
+.band{background:#0d1117;color:#eceae6;margin:30px 0 0;padding:clamp(28px,4vw,56px) 0}
+.band .sec-h h2{color:#fff}.band .meta,.band .dek{color:#a7adb6}.band .cat{color:#ff5a5f}
+.band .sec-h a{color:#ff5a5f}
+.band .grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.row .h{font-size:17px;margin-top:2px}.row .art{aspect-ratio:4/3}
+.phead{padding:30px 0 10px}
+.phead h1{font:800 clamp(32px,4vw,48px)/1.3 "Anek Malayalam",sans-serif;margin:0;display:flex;align-items:center;gap:14px}
+.phead p{color:var(--mute);margin:6px 0 0}
+.story{max-width:780px;margin:0 auto;padding:30px 0 10px}
+.crumb{font-size:14px;color:var(--mute)}.crumb a{color:var(--redink);font-weight:600}
+.story h1{font:800 clamp(30px,4.4vw,48px)/1.32 "Anek Malayalam",sans-serif;font-stretch:87.5%;margin:12px 0 12px;text-wrap:balance}
+.story .dek{font-size:clamp(17px,2vw,20px);line-height:1.6;color:var(--ink);opacity:.8}
+.by{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin:18px 0 22px;font-size:14px}
+.by strong{display:block}
+.copy{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:0 18px;height:44px;font-weight:600;font-size:14px}
+.copy:hover{border-color:var(--red);color:var(--redink)}
+.story .art{aspect-ratio:16/9;margin:0 0 8px}
+.cap{font-size:13px;color:var(--mute);margin:0 0 24px}.cap a{text-decoration:underline}
+.body p{font-size:19px;line-height:1.85;margin:0 0 1.15em}
+.body p:first-child::first-line{font-weight:600}
+.dl{font-weight:700}
+.note{font-size:13px;color:var(--mute);border-left:3px solid var(--red);padding:6px 12px;background:var(--paper);border-radius:0 6px 6px 0;margin:26px 0}
+.srch{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(6px);display:none;overflow:auto}
+.srch.open{display:block}
+.srch .wrap{max-width:820px;padding-top:40px}
+.sbar{display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--ink)}
+.sbar input{flex:1;border:0;background:none;color:var(--ink);font:600 clamp(20px,3vw,28px)/1.4 "Anek Malayalam",sans-serif;padding:12px 0;outline:none}
+.sres a{display:block;padding:14px 0;border-bottom:1px solid var(--rule)}
+.sres .h{font-size:18px;margin:2px 0}
+.empty{color:var(--mute);padding:24px 0}
+footer{background:#0d1117;color:#a7adb6;margin-top:40px;padding:40px 0 28px;font-size:14px}
+footer .logo{color:#fff;font-size:32px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:start}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 20px}.flinks a{color:#eceae6;font-weight:600;line-height:44px}
+.fine{border-top:1px solid #262a33;margin-top:26px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.run,.navs a,.cat,.mast p,.sbar input,.sec-h h2,.list h3,.phead h1,.story h1,.mr a::before,.tick .lab{font-stretch:87.5%}
+.tick .lab{font-family:"Anek Malayalam",sans-serif;font-size:14px}
+@media(max-width:1020px){.lead{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.lead .list{grid-column:1/-1;border-left:0;padding-left:0}.split{grid-template-columns:1fr}}
+@media(max-width:760px){.lead{grid-template-columns:1fr}.lead>*+*{border-left:0;padding-left:0}.duo,.fgrid{grid-template-columns:1fr}.stack2{grid-template-columns:1fr 1fr}.top .ed{display:none}}
+@media(max-width:600px){.stack2{grid-template-columns:1fr}.row{grid-template-columns:110px 1fr}.row .h{font-size:16px}.body p{font-size:17px}.grid{grid-template-columns:1fr}}
+.art-kerala{background:linear-gradient(135deg,#0f5a38,#2a8a5c)}.art-national{background:linear-gradient(135deg,#9a4210,#e07b39)}.art-gulf{background:linear-gradient(135deg,#8a5a14,#d9a646)}.art-world{background:linear-gradient(135deg,#1c2350,#3c56a8)}.art-business{background:linear-gradient(135deg,#0b2a4a,#1f6aa6)}.art-cinema{background:linear-gradient(135deg,#2a1a14,#8a5a3a)}.art-sports{background:linear-gradient(135deg,#7a0a0e,#d90b12)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span id="today"></span><span class="ed">കേരളം · ഇന്ത്യ · ഗൾഫ് · ലോകം</span></div></div>
+<header class="mast wrap"><a href="#" class="logo" aria-label="news dot kerala ഹോം">news<b><i>dot</i></b>kerala</a><p>കേരളത്തിന്റെ ന്യൂസ് പോയിന്റ്</p></header>
+<div class="wrap"><div class="rule2"></div></div>
+<nav class="desk" aria-label="വിഭാഗങ്ങൾ"><div class="wrap"><div class="navs" id="navs"></div><button class="sbtn" id="sopen" aria-label="തിരയുക"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg></button></div></nav>
+<div class="tick"><div class="wrap"><span class="lab"><span>ബ്രേക്കിങ്</span></span><div class="track"><div class="run" id="run"></div></div></div></div>
+<main id="main"></main>
+<div class="srch" id="srch" role="dialog" aria-label="വാർത്ത തിരയുക"><div class="wrap"><div class="sbar"><input id="q" placeholder="വാർത്തകൾ തിരയൂ…" autocomplete="off"><button class="sbtn" id="sclose" aria-label="അടയ്ക്കുക"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div class="sres" id="sres"></div></div></div>
+<footer><div class="wrap"><div class="fgrid"><div><a href="#" class="logo">news<b><i>dot</i></b>kerala</a><p style="max-width:46ch">കേരളത്തിലെയും ഇന്ത്യയിലെയും ഗൾഫിലെയും ലോകത്തെയും പ്രധാന വാർത്തകൾ, മലയാളത്തിൽ, വ്യക്തമായി.</p></div><div class="flinks" id="flinks"></div></div>
+<div class="fine"><span>© 2026 news dot kerala</span><span>കേരളത്തിന്റെ ന്യൂസ് പോയിന്റ്</span></div></div></footer>
+<script>
+{
+const CATS={kerala:'കേരളം',national:'ദേശീയം',gulf:'പ്രവാസം',world:'ലോകം',business:'ബിസിനസ്',cinema:'സിനിമ',sports:'കായികം'};
+const MS=['ജനു.','ഫെബ്രു.','മാർ.','ഏപ്രി.','മേയ്','ജൂൺ','ജൂലൈ','ഓഗ.','സെപ്.','ഒക്ടോ.','നവം.','ഡിസം.'];
+const ML=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മേയ്','ജൂൺ','ജൂലൈ','ഓഗസ്റ്റ്','സെപ്റ്റംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'];
+const DAYS=['ഞായർ','തിങ്കൾ','ചൊവ്വ','ബുധൻ','വ്യാഴം','വെള്ളി','ശനി'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{const [y,m,d]=String(s.date||'').split('-').map(Number);return {y,m,d}};
+const dShort=s=>{const {m,d}=pd(s);return m?`${MS[m-1]} ${d}`:''};
+const dLong=s=>{const {y,m,d}=pd(s);return m?`${y} ${ML[m-1]} ${d}`:''};
+const t=new Date();document.getElementById('today').textContent=`${DAYS[t.getDay()]}, ${t.getDate()} ${ML[t.getMonth()]} ${t.getFullYear()}`;
+let S=[],byId={};
+const sources={};
+/* Photo: img.f is a Wikimedia Commons file path ("0/0d/Name.jpg") served at a fixed width; img.url is any direct link. */
+const imgUrl=(s,w)=>{const i=s.img||{};if(i.url)return i.url;if(!i.f)return '';const name=i.f.split('/').pop();return `https://upload.wikimedia.org/wikipedia/commons/thumb/${i.f.split('/').map(encodeURIComponent).join('/')}/${w}px-${encodeURIComponent(name)}`};
+const art=(s,big)=>{const u=imgUrl(s,big?960:500);return u?`<img src="${esc(u)}" alt="" ${big?'fetchpriority="high"':'loading="lazy"'} decoding="async" referrerpolicy="no-referrer">`:''};
+const mins=s=>Math.max(1,Math.round((s.body||[]).join(' ').length/700));
+const meta=s=>`<span class="meta">${s.place?esc(s.place)+' · ':''}${esc(dShort(s))}</span>`;
+const link=s=>`#story-${encodeURIComponent(s.id)}`;
+const catName=s=>esc(CATS[s.cat]||s.cat||'');
+const card=(s,o={})=>`<a href="${link(s)}" class="${o.cls||''}">${o.noart?'':`<div class="art art-${esc(s.cat)}">${art(s,o.big)}</div>`}<div style="margin-top:${o.noart?0:12}px"><span class="cat">${catName(s)}</span><h3 class="h">${esc(s.title)}</h3>${o.dek&&s.dek?`<p class="dek">${esc(s.dek)}</p>`:''}${meta(s)}</div></a>`;
+const row=s=>`<a href="${link(s)}" class="row"><div class="art art-${esc(s.cat)}">${art(s)}</div><div><span class="cat">${catName(s)}</span><h3 class="h">${esc(s.title)}</h3>${meta(s)}</div></a>`;
+const of=(c,skip=new Set())=>S.filter(s=>s.cat===c&&!skip.has(s.id));
+const secH=(tt,c)=>`<div class="sec-h"><h2><span class="dot"></span>${tt}</h2>${c?`<a href="#${c}">എല്ലാം കാണുക →</a>`:''}</div>`;
+const mostRead=()=>{let l=S.filter(s=>s.mostRead).slice(0,5);if(l.length<5)l=l.concat(S.filter(s=>!l.includes(s)).slice(0,5-l.length));
+  return `<div class="list mr"><h3><span class="dot"></span>ഏറ്റവും വായിച്ചത്</h3>${l.map(s=>`<a href="${link(s)}"><div><h4 class="h">${esc(s.title)}</h4>${meta(s)}</div></a>`).join('')}</div>`};
+
+function home(){
+  if(!S.length)return `<div class="wrap"><p class="empty">വാർത്തകൾ ഉടൻ വരുന്നു.</p></div>`;
+  const lead=S.find(s=>s.lead)||S[0];
+  const rest=S.filter(s=>s!==lead);
+  const top=[lead,...rest.slice(0,6)];const used=new Set(top.map(s=>s.id));
+  const sect=(c,n,fn)=>of(c,used).slice(0,n).map(fn).join('');
+  return `<div class="wrap"><section class="lead">
+  <div class="big">${card(lead,{dek:1,big:1})}</div>
+  <div class="stack2">${top.slice(1,3).map(s=>card(s)).join('')}</div>
+  <div class="list"><h3><span class="dot"></span>പ്രധാന വാർത്തകൾ</h3>${top.slice(3,7).map(s=>card(s,{noart:1})).join('')}</div>
+  </section>
+  <section class="sec">${secH('കേരളം','kerala')}<div class="split"><div class="grid">${sect('kerala',6,s=>card(s))}</div><aside>${mostRead()}</aside></div></section>
+  <section class="sec"><div class="duo"><div>${secH('ദേശീയം','national')}${sect('national',4,row)}</div><div>${secH('ബിസിനസ്','business')}${sect('business',4,row)}</div></div></section></div>
+  <section class="band"><div class="wrap">${secH('പ്രവാസം','gulf')}<div class="grid">${sect('gulf',4,s=>card(s,{dek:1}))}</div></div></section>
+  <div class="wrap"><section class="sec" style="border-top:0">${secH('ലോകം','world')}<div class="grid">${sect('world',5,s=>card(s))}</div></section>
+  <section class="sec"><div class="duo"><div>${secH('സിനിമ','cinema')}${sect('cinema',4,row)}</div><div>${secH('കായികം','sports')}${sect('sports',4,row)}</div></div></section></div>`;
+}
+function catPage(c){
+  const l=of(c);
+  if(!l.length)return `<div class="wrap"><div class="phead"><h1><span class="dot" style="width:22px;height:22px"></span>${CATS[c]}</h1></div><p class="empty">ഈ വിഭാഗത്തിൽ വാർത്തകളൊന്നുമില്ല.</p></div>`;
+  return `<div class="wrap"><div class="phead"><h1><span class="dot" style="width:22px;height:22px"></span>${CATS[c]}</h1><p>${l.length} വാർത്തകൾ</p></div>
+  <section class="lead" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)"><div class="big">${card(l[0],{dek:1,big:1})}</div><div class="stack2">${l.slice(1,3).map(s=>card(s)).join('')}</div></section>
+  ${l.length>3?`<section class="sec"><div class="split"><div class="grid">${l.slice(3).map(s=>card(s,{dek:1})).join('')}</div><aside>${mostRead()}</aside></div></section>`:`<section class="sec">${mostRead()}</section>`}</div>`;
+}
+function story(s){
+  const rel=S.filter(x=>x.cat===s.cat&&x.id!==s.id).slice(0,3);
+  const more=rel.length<3?S.filter(x=>x.id!==s.id&&!rel.includes(x)).slice(0,3-rel.length):[];
+  const i=s.img||{};
+  const cap=i.by?`ചിത്രം (പ്രതീകാത്മകം): ${i.page?`<a href="${esc(i.page)}">${esc(i.by)}</a>`:esc(i.by)}${i.lic?' / '+esc(i.lic):''}`:'';
+  return `<div class="wrap"><article class="story">
+  <div class="crumb"><a href="#">ഹോം</a> / <a href="#${esc(s.cat)}">${catName(s)}</a></div>
+  <h1>${esc(s.title)}</h1>${s.dek?`<p class="dek">${esc(s.dek)}</p>`:''}
+  <div class="by"><div><strong>ന്യൂസ് ഡോട്ട് കേരള ഡെസ്ക്</strong><span class="meta">${s.place?esc(s.place)+' · ':''}${esc(dLong(s))} · ${mins(s)} മിനിറ്റ് വായന</span></div><button class="copy" id="copy" type="button">ലിങ്ക് കോപ്പി ചെയ്യുക</button></div>
+  <div class="art art-${esc(s.cat)}">${art(s,1)}</div><p class="cap">${cap}</p>
+  <div class="body">${(s.body||[]).map((p,n)=>`<p>${n||!s.place?'':`<span class="dl">${esc(s.place)}: </span>`}${esc(p)}</p>`).join('')}</div>
+  </article><section class="sec">${secH('ബന്ധപ്പെട്ട വാർത്തകൾ',s.cat)}<div class="grid">${rel.concat(more).map(x=>card(x)).join('')}</div></section></div>`;
+}
+const notFound=()=>`<div class="wrap"><div class="story"><h1>ഈ വാർത്ത കണ്ടെത്താനായില്ല</h1><p class="dek"><a href="#" style="color:var(--redink);font-weight:700">ഹോം പേജിലേക്ക് മടങ്ങുക →</a></p></div></div>`;
+
+const navs=document.getElementById('navs');
+navs.innerHTML=`<a href="#" data-k="">ഹോം</a>`+Object.entries(CATS).map(([k,v])=>`<a href="#${k}" data-k="${k}">${v}</a>`).join('');
+document.getElementById('flinks').innerHTML=Object.entries(CATS).map(([k,v])=>`<a href="#${k}">${v}</a>`).join('');
+const main=document.getElementById('main');
+
+/* Older stories live in data/archive/YYYY-MM.json; ids start with YYYYMMDD. */
+async function findOld(id){
+  const m=/^(\d{4})(\d{2})/.exec(id);if(!m)return null;
+  const key=m[1]+'-'+m[2];
+  if(!(key in sources)){try{const r=await fetch(`data/archive/${key}.json`,{cache:'no-cache'});sources[key]=r.ok?await r.json():[]}catch(e){sources[key]=[]}}
+  return (sources[key]||[]).find(s=>s.id===id)||null;
+}
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1));let on='';
+  const m=h.match(/^story-(.+)$/);
+  if(m){const s=byId[m[1]]||await findOld(m[1]);
+    if(s){main.innerHTML=story(s);on=s.cat;document.title=s.title+' | news dot kerala'}else{main.innerHTML=notFound();document.title='news dot kerala'}}
+  else if(CATS[h]){main.innerHTML=catPage(h);on=h;document.title=CATS[h]+' | news dot kerala'}
+  else{main.innerHTML=home();document.title='news dot kerala – കേരളത്തിന്റെ ന്യൂസ് പോയിന്റ്'}
+  navs.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.k===on));
+  const act=navs.querySelector('a.on');if(act)act.scrollIntoView({block:'nearest',inline:'center'});
+  window.scrollTo(0,0);
+  const cb=document.getElementById('copy');
+  if(cb)cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);cb.textContent='കോപ്പി ചെയ്തു ✓'}catch(e){cb.textContent='കോപ്പി ചെയ്യാനായില്ല'}setTimeout(()=>cb.textContent='ലിങ്ക് കോപ്പി ചെയ്യുക',2200)});
+}
+const sr=document.getElementById('srch'),q=document.getElementById('q'),res=document.getElementById('sres');
+const find=()=>{const v=q.value.trim().toLowerCase();const l=v?S.filter(s=>[s.title,s.dek,s.place,CATS[s.cat]].join(' ').toLowerCase().includes(v)).slice(0,40):S.slice(0,8);
+  res.innerHTML=(v?'':'<p class="meta" style="margin:18px 0 0">പുതിയ വാർത്തകൾ</p>')+(l.length?l.map(s=>card(s,{noart:1})).join(''):`<p class="empty">“${esc(q.value)}” എന്നതിന് ഫലങ്ങളൊന്നുമില്ല.</p>`)};
+const openS=()=>{sr.classList.add('open');q.value='';find();q.focus()};
+const closeS=()=>sr.classList.remove('open');
+document.getElementById('sopen').addEventListener('click',openS);
+document.getElementById('sclose').addEventListener('click',closeS);
+q.addEventListener('input',find);
+res.addEventListener('click',e=>{if(e.target.closest('a'))closeS()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeS();if(e.key==='/'&&document.activeElement!==q){e.preventDefault();openS()}});
+addEventListener('hashchange',route);
+
+main.innerHTML='<div class="wrap"><p class="empty">വാർത്തകൾ ലോഡ് ചെയ്യുന്നു…</p></div>';
+fetch('data/latest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  S=(Array.isArray(d)?d:d.stories||[]).filter(s=>s&&s.id&&s.title);
+  S.sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(a.id).localeCompare(String(b.id)));
+  byId=Object.fromEntries(S.map(s=>[s.id,s]));
+  const tk=S.slice(0,8).map(s=>`<a href="${link(s)}">${esc(s.title)}</a>`).join('');
+  document.getElementById('run').innerHTML=tk+tk;
+  route();
+}).catch(()=>{main.innerHTML='<div class="wrap"><p class="empty">വാർത്തകൾ ലോഡ് ചെയ്യാനായില്ല. പേജ് റീലോഡ് ചെയ്യുക.</p></div>'});
+}
+</script>
+</body>
+</html>
