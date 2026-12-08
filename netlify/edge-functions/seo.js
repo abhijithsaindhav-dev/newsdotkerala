@@ -8,7 +8,7 @@ const SITE = "https://newsdotkerala.online";
 const NAME = "news dot kerala";
 const TAGLINE = "കേരളത്തിന്റെ ന്യൂസ് പോയിന്റ്";
 const HOME_DESC = "news dot kerala – കേരളം, ദേശീയം, പ്രവാസം, ലോകം, ബിസിനസ്, സിനിമ, കായികം: മലയാളത്തിൽ പ്രധാന വാർത്തകൾ.";
-const CATS = { kerala: "കേരളം", national: "ദേശീയം", gulf: "പ്രവാസം", world: "ലോകം", business: "ബിസിനസ്", cinema: "സിനിമ", sports: "കായികം" };
+const CATS = { kerala: "കേരളം", national: "ദേശീയം", gulf: "പ്രവാസം", world: "ലോകം", business: "ബിസിനസ്", cinema: "സിനിമ", iffk: "IFFK", sports: "കായികം" };
 const ML = ["ജനുവരി", "ഫെബ്രുവരി", "മാർച്ച്", "ഏപ്രിൽ", "മേയ്", "ജൂൺ", "ജൂലൈ", "ഓഗസ്റ്റ്", "സെപ്റ്റംബർ", "ഒക്ടോബർ", "നവംബർ", "ഡിസംബർ"];
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

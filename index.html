@@ -128,7 +128,7 @@ footer .logo{color:#fff;font-size:32px}
 .art .ill{position:absolute;inset:0;width:100%;height:100%;display:block}
 .art .ill-cat{position:absolute;left:6%;bottom:9%;color:#fff;font-family:'Anek Malayalam',sans-serif;font-stretch:87.5%;font-weight:700;font-size:clamp(13px,9cqw,40px);line-height:1.3;opacity:.92;text-shadow:0 1px 8px rgba(0,0,0,.25);pointer-events:none}
 .art img{z-index:1}
-.art-kerala{background:linear-gradient(135deg,#0f5a38,#2a8a5c)}.art-national{background:linear-gradient(135deg,#9a4210,#e07b39)}.art-gulf{background:linear-gradient(135deg,#8a5a14,#d9a646)}.art-world{background:linear-gradient(135deg,#1c2350,#3c56a8)}.art-business{background:linear-gradient(135deg,#0b2a4a,#1f6aa6)}.art-cinema{background:linear-gradient(135deg,#2a1a14,#8a5a3a)}.art-sports{background:linear-gradient(135deg,#7a0a0e,#d90b12)}
+.art-kerala{background:linear-gradient(135deg,#0f5a38,#2a8a5c)}.art-national{background:linear-gradient(135deg,#9a4210,#e07b39)}.art-gulf{background:linear-gradient(135deg,#8a5a14,#d9a646)}.art-world{background:linear-gradient(135deg,#1c2350,#3c56a8)}.art-business{background:linear-gradient(135deg,#0b2a4a,#1f6aa6)}.art-cinema{background:linear-gradient(135deg,#2a1a14,#8a5a3a)}.art-sports{background:linear-gradient(135deg,#7a0a0e,#d90b12)}.art-iffk{background:linear-gradient(135deg,#3a0d2e,#b0306a)}
 </style>
 </head>
 <body>
@@ -143,7 +143,7 @@ footer .logo{color:#fff;font-size:32px}
 <div class="fine"><span>© 2026 news dot kerala</span><span>കേരളത്തിന്റെ ന്യൂസ് പോയിന്റ്</span></div></div></footer>
 <script>
 {
-const CATS={kerala:'കേരളം',national:'ദേശീയം',gulf:'പ്രവാസം',world:'ലോകം',business:'ബിസിനസ്',cinema:'സിനിമ',sports:'കായികം'};
+const CATS={kerala:'കേരളം',national:'ദേശീയം',gulf:'പ്രവാസം',world:'ലോകം',business:'ബിസിനസ്',cinema:'സിനിമ',iffk:'IFFK',sports:'കായികം'};
 const MS=['ജനു.','ഫെബ്രു.','മാർ.','ഏപ്രി.','മേയ്','ജൂൺ','ജൂലൈ','ഓഗ.','സെപ്.','ഒക്ടോ.','നവം.','ഡിസം.'];
 const ML=['ജനുവരി','ഫെബ്രുവരി','മാർച്ച്','ഏപ്രിൽ','മേയ്','ജൂൺ','ജൂലൈ','ഓഗസ്റ്റ്','സെപ്റ്റംബർ','ഒക്ടോബർ','നവംബർ','ഡിസംബർ'];
 const DAYS=['ഞായർ','തിങ്കൾ','ചൊവ്വ','ബുധൻ','വ്യാഴം','വെള്ളി','ശനി'];
@@ -200,6 +200,7 @@ function home(){
   <section class="sec"><div class="duo"><div>${secH('ദേശീയം','national')}${sect('national',4,row)}</div><div>${secH('ബിസിനസ്','business')}${sect('business',4,row)}</div></div></section></div>
   <section class="band"><div class="wrap">${secH('പ്രവാസം','gulf')}<div class="grid">${sect('gulf',4,s=>card(s,{dek:1}))}</div></div></section>
   <div class="wrap"><section class="sec" style="border-top:0">${secH('ലോകം','world')}<div class="grid">${sect('world',5,s=>card(s))}</div></section>
+  <section class="sec">${secH('IFFK 2026','iffk')}<div class="grid">${sect('iffk',4,s=>card(s))}</div></section>
   <section class="sec"><div class="duo"><div>${secH('സിനിമ','cinema')}${sect('cinema',4,row)}</div><div>${secH('കായികം','sports')}${sect('sports',4,row)}</div></div></section></div>`;
 }
 function catPage(c){
