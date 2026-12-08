@@ -14,7 +14,8 @@ const ML = ["ജനുവരി", "ഫെബ്രുവരി", "മാർച�
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const json = (v) => JSON.stringify(v).replace(/</g, "\\u003c");
 const storyUrl = (s) => `${SITE}/news/${encodeURIComponent(s.id)}`;
-const iso = (s) => `${s.date}T06:00:00+05:30`; // stories are published by the 6 AM IST run
+// "time" (HH:MM, IST) is set by the runs; older stories without it came from the 6 AM run
+const iso = (s) => `${s.date}T${/^\d\d:\d\d$/.test(s.time || "") ? s.time : "06:00"}:00+05:30`;
 const dLong = (s) => { const [y, m, d] = String(s.date || "").split("-").map(Number); return m ? `${d} ${ML[m - 1]} ${y}` : ""; };
 const imgUrl = (s, w) => {
   const i = s.img || {};
@@ -31,7 +32,7 @@ async function getJSON(path) {
   } catch { return null; }
 }
 const clean = (d) => (Array.isArray(d) ? d : d?.stories || []).filter((s) => s && s.id && s.title)
-  .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(a.id).localeCompare(String(b.id)));
+  .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.time || "").localeCompare(String(a.time || "")) || String(a.id).localeCompare(String(b.id)));
 const latest = async () => clean(await getJSON("latest.json"));
 const monthKeys = () => { // this month and the previous one, YYYY-MM
   const now = new Date(Date.now() + 5.5 * 3600e3);
@@ -113,6 +114,7 @@ async function allStories(list) {
 
 export default async (req, context) => {
   const url = new URL(req.url);
+  if (url.hostname === "newsdotkerala.netlify.app") return Response.redirect(SITE + url.pathname + url.search, 301);
   const path = url.pathname.replace(/\/+$/, "") || "/";
   const list = await latest();
 
