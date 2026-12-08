@@ -4,7 +4,13 @@ Static Malayalam news site. Netlify serves this folder as-is (no build step).
 
 ## Adding stories
 
-All current stories live in `data/latest.json`: one JSON array, newest first.
+Stories live on the **`stories` branch**, not here. The site reads
+`https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/data/latest.json`
+(and `data/archive/...`), so pushing stories never triggers a Netlify deploy or uses
+Netlify credits. GitHub caches the file for up to 5 minutes. The `data/` folder on `main`
+is only a fallback copy used if GitHub can't be reached.
+
+`data/latest.json` is one JSON array, newest first.
 
 ```json
 {

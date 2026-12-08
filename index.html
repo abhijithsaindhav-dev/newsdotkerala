@@ -207,11 +207,20 @@ navs.innerHTML=`<a href="#" data-k="">ഹോം</a>`+Object.entries(CATS).map(([
 document.getElementById('flinks').innerHTML=Object.entries(CATS).map(([k,v])=>`<a href="#${k}">${v}</a>`).join('');
 const main=document.getElementById('main');
 
+/* Stories live on the repo's "stories" branch, so daily updates don't redeploy the site.
+   Falls back to the copy bundled with the site if GitHub can't be reached. */
+const DATA='https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/';
+async function getJSON(path){
+  for(const base of [DATA,'']){
+    try{const r=await fetch(base+path,{cache:'no-cache'});if(r.ok)return await r.json()}catch(e){}
+  }
+  throw new Error('load failed: '+path);
+}
 /* Older stories live in data/archive/YYYY-MM.json; ids start with YYYYMMDD. */
 async function findOld(id){
   const m=/^(\d{4})(\d{2})/.exec(id);if(!m)return null;
   const key=m[1]+'-'+m[2];
-  if(!(key in sources)){try{const r=await fetch(`data/archive/${key}.json`,{cache:'no-cache'});sources[key]=r.ok?await r.json():[]}catch(e){sources[key]=[]}}
+  if(!(key in sources)){try{sources[key]=await getJSON(`data/archive/${key}.json`)}catch(e){sources[key]=[]}}
   return (sources[key]||[]).find(s=>s.id===id)||null;
 }
 async function route(){
@@ -240,7 +249,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeS();if(e.key==='/'&&docu
 addEventListener('hashchange',route);
 
 main.innerHTML='<div class="wrap"><p class="empty">വാർത്തകൾ ലോഡ് ചെയ്യുന്നു…</p></div>';
-fetch('data/latest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+getJSON('data/latest.json').then(d=>{
   S=(Array.isArray(d)?d:d.stories||[]).filter(s=>s&&s.id&&s.title);
   S.sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(a.id).localeCompare(String(b.id)));
   byId=Object.fromEntries(S.map(s=>[s.id,s]));
