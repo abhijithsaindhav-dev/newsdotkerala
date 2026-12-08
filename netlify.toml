@@ -11,3 +11,21 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=300"
+
+# One address for search engines: the free Netlify name moves to the real domain.
+[[redirects]]
+  from = "https://newsdotkerala.netlify.app/*"
+  to = "https://newsdotkerala.online/:splat"
+  status = 301
+  force = true
+
+# If the SEO edge function is ever unavailable, story and section addresses still load the app.
+[[redirects]]
+  from = "/news/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/section/*"
+  to = "/index.html"
+  status = 200

@@ -36,3 +36,10 @@ is only a fallback copy used if GitHub can't be reached.
 ## Keeping it fast
 
 Keep about the last 7 days (around 200 stories) in `latest.json`. Move older stories into `data/archive/YYYY-MM.json` (same format, one file per month). Story links keep working: the site looks up the month from the story id.
+
+## Search engines
+`netlify/edge-functions/seo.js` turns the stories JSON into real pages at request time, so Google can index every story without a redeploy:
+- `/news/<id>`: the story as HTML, with title, description, canonical link, Open Graph tags and NewsArticle structured data
+- `/section/<desk>` and `/`: crawlable headline lists
+- `/sitemap.xml`, `/news-sitemap.xml` (Google News, last 2 days), `/feed.xml` (RSS)
+Old `#story-<id>` links are moved to `/news/<id>` by the page script. `newsdotkerala.netlify.app` redirects to `newsdotkerala.online`.

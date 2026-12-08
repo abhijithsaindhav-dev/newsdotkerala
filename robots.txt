@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newsdotkerala.online/sitemap.xml
+Sitemap: https://newsdotkerala.online/news-sitemap.xml
