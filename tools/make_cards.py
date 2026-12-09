@@ -86,6 +86,7 @@ def thumb_url(img, w=1280):
     f = img.get("f")
     if not f:
         return None
+    f = urllib.parse.unquote(f)
     name = f.split("/")[-1]
     q = urllib.parse.quote
     return "https://upload.wikimedia.org/wikipedia/commons/thumb/%s/%dpx-%s" % (
