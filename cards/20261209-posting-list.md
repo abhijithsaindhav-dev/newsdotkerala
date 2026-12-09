@@ -82,3 +82,31 @@ Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stor
 #newsdotkerala #MalayalamNews #KeralaNews #Business
 ```
 
+
+## Batch 15:09
+
+### 20261209-31
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-31.jpg
+
+```
+എകെജി സെന്ററിന്റെ ഭൂമി മുഴുവൻ സർവേ ചെയ്യാൻ ഹൈക്കോടതി ഉത്തരവ്
+
+അഞ്ച് ആഴ്ചയ്ക്കകം റിപ്പോർട്ട് സമർപ്പിക്കണം; കയ്യേറ്റ ആരോപണത്തിൽ ഉടമസ്ഥാവകാശം കോടതി തീരുമാനിച്ചിട്ടില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261209-32
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-32.jpg
+
+```
+പ്രവാസികൾക്ക് പുതിയ ഡ്രൈവിങ് ലൈസൻസ് നിർത്തിവച്ച് കുവൈത്ത്; നിലവിലുള്ളവർക്ക് വീണ്ടും പരീക്ഷയ്ക്ക് സാധ്യത
+
+ലൈസൻസ് വിതരണത്തിലെ ക്രമക്കേടുകൾ ചൂണ്ടിക്കാട്ടിയാണ് നടപടി; ഫീസ് വർധന വാർത്ത മന്ത്രി നിഷേധിച്ചു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+```
