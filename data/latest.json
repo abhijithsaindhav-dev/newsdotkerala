@@ -79,7 +79,8 @@
    "by": "Hamza A. Durrani",
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg"
-  }
+  },
+  "lead": true
  },
  {
   "id": "20261209-23",
@@ -100,7 +101,8 @@
    "by": "Manojiritty",
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Indian_flying_fox.jpg"
-  }
+  },
+  "mostRead": true
  },
  {
   "id": "20261209-24",
@@ -121,7 +123,8 @@
    "by": "Pinakpani",
    "lic": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Kerala_High_Court_building_in_Ernakulam_01.jpg"
-  }
+  },
+  "mostRead": true
  },
  {
   "id": "20261209-25",
@@ -468,7 +471,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:Roji_M_John_at_Kodussery_IMG_20260326_160534972_(cropped).jpg",
    "url": "https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/images/20261209-01.jpg"
   },
-  "lead": true,
   "mostRead": true
  },
  {
@@ -604,7 +606,6 @@
    "റിയൽറ്റി, കൺസ്യൂമർ ഡ്യൂറബിൾസ് ഓഹരികൾ നേട്ടമുണ്ടാക്കിയപ്പോൾ ഐടി, ബാങ്കിങ് ഓഹരികൾ വിപണിക്ക് തിരിച്ചടിയായി. യുഎസ് ഫെഡറൽ റിസർവിന്റെ നയപ്രഖ്യാപനത്തിനു മുന്നോടിയായുള്ള ജാഗ്രതയാണ് വിപണിയിൽ പ്രതിഫലിച്ചതെന്ന് വിശകലനവിദഗ്ധർ പറഞ്ഞു.",
    "തിങ്കളാഴ്ച സെൻസെക്സ് 681 പോയിന്റ് ഉയർന്ന് 84,478-ലും നിഫ്റ്റി 222 പോയിന്റ് ഉയർന്ന് 25,921-ലും ക്ലോസ് ചെയ്തിരുന്നു."
   ],
-  "mostRead": true,
   "img": {
    "f": "0/0f/National_Stock_Exchange.jpg",
    "by": "312user",
@@ -630,8 +631,7 @@
    "by": "AgnosticPreachersKid",
    "lic": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
-  },
-  "mostRead": true
+  }
  },
  {
   "id": "20261209-10",
