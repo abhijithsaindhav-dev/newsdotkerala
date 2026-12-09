@@ -1,0 +1,84 @@
+# Instagram posting list 2026-12-09
+
+Automatic posting skipped: IG_TOKEN not set in the environment.
+
+## Batch 06:03
+
+### 20261209-01
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-01.jpg
+
+```
+സ്വകാര്യ സർവകലാശാലാ ബിൽ നിയമസഭ പാസാക്കി; പ്രതിപക്ഷം ബഹിഷ്കരിച്ചു
+
+സ്വകാര്യ, വിദേശ സർവകലാശാലകൾക്ക് വഴിതുറക്കുന്ന ബില്ലിനെതിരെ എൽഡിഎഫ് അംഗങ്ങൾ സഭ വിട്ടിറങ്ങി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261209-02
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-02.jpg
+
+```
+ശബരിമല: പാസില്ലാത്തവരെ പമ്പയിൽനിന്ന് കടത്തിവിടരുതെന്ന് ഹൈക്കോടതി
+
+പമ്പയിൽനിന്ന് ദിവസം 90,000 തീർഥാടകർക്ക് മാത്രം പ്രവേശനം; എഡിജിപിയും ദേവസ്വം ചീഫ് എൻജിനീയറും വ്യാഴാഴ്ച ഹാജരാകണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261209-03
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-03.jpg
+
+```
+ഖത്തറിന്റെ എൽഎൻജി ടാങ്കറിനെ ഇറാൻ ആക്രമിച്ചെന്ന് ദോഹ; നിഷേധിച്ച് ടെഹ്റാൻ
+
+'അപകടകരമായ വർധന' എന്ന് ഖത്തർ വിദേശകാര്യ മന്ത്രാലയം; ഒരാഴ്ചയ്ക്കിടെ രണ്ടാമത്തെ എൽഎൻജി കപ്പലിനു നേരെ ആക്രമണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261209-07
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-07.jpg
+
+```
+2010-ലെ കുർള കൊലക്കേസിൽ പ്രതിയുടെ ശിക്ഷ സുപ്രീം കോടതി റദ്ദാക്കി
+
+ജാവേദ് റഹ്മാൻ ഷെയ്ഖിനെ ശിക്ഷിച്ച ബോംബെ ഹൈക്കോടതി വിധി ജസ്റ്റിസുമാരായ അരവിന്ദ് കുമാറും വിപുൽ പഞ്ചോളിയും അടങ്ങിയ ബെഞ്ച് റദ്ദാക്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261209-08
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-08.jpg
+
+```
+ഫെഡ് തീരുമാനത്തിനു മുൻപ് വിപണി ശാന്തം; സെൻസെക്സ് 71 പോയിന്റ് താഴ്ന്നു
+
+സെൻസെക്സ് 84,407-ലും നിഫ്റ്റി 25,935-ലും ക്ലോസ് ചെയ്തു; ഐടി, ബാങ്കിങ് ഓഹരികൾ സമ്മർദത്തിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+```
+
+### 20261209-09
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-09.jpg
+
+```
+യുഎസ് ഫെഡ് നയപ്രഖ്യാപനം ഇന്ന്; 0.25 ശതമാനം വർധന പ്രതീക്ഷിച്ച് വിപണി
+
+പലിശ 4.00–4.25 ശതമാനമാകുമെന്ന് സൂചന; അസംസ്കൃത എണ്ണവില ബാരലിന് 85 ഡോളറിനടുത്ത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+```
+
