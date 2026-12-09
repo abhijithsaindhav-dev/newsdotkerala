@@ -18,7 +18,9 @@
    "by": "Wikimedia Commons contributor (see file page)",
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:AKG_Centre,_Palayam.jpg"
-  }
+  },
+  "lead": true,
+  "mostRead": true
  },
  {
   "id": "20261209-32",
@@ -38,7 +40,8 @@
    "by": "Wikimedia Commons contributor (see file page)",
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_from_Sulaibikhat.jpg"
-  }
+  },
+  "mostRead": true
  },
  {
   "id": "20261209-33",
@@ -79,8 +82,7 @@
    "by": "Hamza A. Durrani",
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg"
-  },
-  "lead": true
+  }
  },
  {
   "id": "20261209-23",
@@ -470,8 +472,7 @@
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Roji_M_John_at_Kodussery_IMG_20260326_160534972_(cropped).jpg",
    "url": "https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/images/20261209-01.jpg"
-  },
-  "mostRead": true
+  }
  },
  {
   "id": "20261209-02",
@@ -492,8 +493,7 @@
    "by": "ragesh ev from kochi.. kerala, india",
    "lic": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Sabarimala_pilgrims.jpg"
-  },
-  "mostRead": true
+  }
  },
  {
   "id": "20261209-03",
