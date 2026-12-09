@@ -3,6 +3,7 @@
 // function builds real, crawlable HTML for every story, section and the home page, plus
 // sitemap.xml, news-sitemap.xml (Google News) and feed.xml (RSS), from that JSON at request time.
 
+const udec=x=>{try{return decodeURIComponent(x)}catch(e){return x}};
 const DATA = "https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/data/";
 const SITE = "https://newsdotkerala.online";
 const NAME = "news dot kerala";
@@ -22,7 +23,7 @@ const imgUrl = (s, w) => {
   if (i.url) return i.url;
   if (!i.f) return "";
   const name = i.f.split("/").pop();
-  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${i.f.split("/").map(encodeURIComponent).join("/")}/${w}px-${encodeURIComponent(name)}`;
+  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${i.f.split("/").map(x=>encodeURIComponent(udec(x))).join("/")}/${w}px-${encodeURIComponent(udec(name))}`;
 };
 
 async function getJSON(path) {

@@ -155,7 +155,8 @@ const t=new Date();document.getElementById('today').textContent=`${DAYS[t.getDay
 let S=[],byId={};
 const sources={};
 /* Photo: img.f is a Wikimedia Commons file path ("0/0d/Name.jpg") served at a fixed width; img.url is any direct link. */
-const imgUrl=(s,w)=>{const i=s.img||{};if(i.url)return i.url;if(!i.f)return '';const name=i.f.split('/').pop();return `https://upload.wikimedia.org/wikipedia/commons/thumb/${i.f.split('/').map(encodeURIComponent).join('/')}/${w}px-${encodeURIComponent(name)}`};
+const udec=x=>{try{return decodeURIComponent(x)}catch(e){return x}};
+const imgUrl=(s,w)=>{const i=s.img||{};if(i.url)return i.url;if(!i.f)return '';const name=i.f.split('/').pop();return `https://upload.wikimedia.org/wikipedia/commons/thumb/${i.f.split('/').map(x=>encodeURIComponent(udec(x))).join('/')}/${w}px-${encodeURIComponent(udec(name))}`};
 /* Art for stories without a photo (or whose photo fails to load): a line drawing per desk. */
 const spokes=(cx,cy,r0,r1,n,o=0)=>Array.from({length:n},(_,k)=>{const a=(k/n+o)*Math.PI*2,c=Math.cos(a),d=Math.sin(a);return `M${(cx+r0*c).toFixed(1)} ${(cy+r0*d).toFixed(1)}L${(cx+r1*c).toFixed(1)} ${(cy+r1*d).toFixed(1)}`}).join('');
 const ring=(cx,cy,r,n,rr,o=0)=>Array.from({length:n},(_,k)=>{const a=(k/n+o)*Math.PI*2;return `<circle cx="${(cx+r*Math.cos(a)).toFixed(1)}" cy="${(cy+r*Math.sin(a)).toFixed(1)}" r="${rr}"/>`}).join('');
