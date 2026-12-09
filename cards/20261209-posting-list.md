@@ -110,3 +110,31 @@ Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stor
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
 ```
+
+## Batch 18:09
+
+### 20261209-34
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-34.jpg
+
+```
+18 പടികളിലെ പോലീസിനെതിരെ വ്യാജ വീഡിയോ പ്രചാരണം: നിയമനടപടിയെന്ന് എഡിജിപി
+
+പടികയറ്റം വേഗത്തിലാക്കുന്നത് ദിവസം 90,000 പേരുടെ ദർശനത്തിന് അനിവാര്യമെന്ന് ശബരിമല ചീഫ് കോ-ഓർഡിനേറ്റർ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261209-35
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-35.jpg
+
+```
+വയനാട്ടിൽ അഞ്ചുകോടിയുടെ കുഴൽപ്പണം പിടികൂടി; മൂന്നുപേർ കസ്റ്റഡിയിൽ
+
+കാറിന്റെ രഹസ്യ അറയിൽ ഒളിപ്പിച്ച നിലയിൽ; അന്തർസംസ്ഥാന ശൃംഖലയെക്കുറിച്ച് അന്വേഷണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
