@@ -189,7 +189,7 @@ const mostRead=()=>{let l=S.filter(s=>s.mostRead).slice(0,5);if(l.length<5)l=l.c
 function home(){
   if(!S.length)return `<div class="wrap"><p class="empty">വാർത്തകൾ ഉടൻ വരുന്നു.</p></div>`;
   const lead=S.find(s=>s.lead)||S[0];
-  const rest=S.filter(s=>s!==lead);
+  let ic=0;const rest=S.filter(s=>s!==lead&&(s.cat!=='iffk'||ic++<1));
   const top=[lead,...rest.slice(0,6)];const used=new Set(top.map(s=>s.id));
   const sect=(c,n,fn)=>of(c,used).slice(0,n).map(fn).join('');
   return `<div class="wrap"><section class="lead">
