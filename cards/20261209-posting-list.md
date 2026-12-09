@@ -138,3 +138,31 @@ Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stor
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 ```
+
+## 21:09 batch
+
+### 20261209-40
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-40.jpg
+
+```
+ശബരിമല: പന്തളത്ത് പുതിയ സ്പോട്ട് ബുക്കിങ് കേന്ദ്രം; പ്രതിദിനം 500 പേർക്ക്
+
+വെർച്വൽ ക്യൂ സ്ലോട്ട് കിട്ടാത്തവർക്കും ഓൺലൈൻ ബുക്കിങ്ങിന് പ്രയാസമുള്ളവർക്കുമായാണ് കേന്ദ്രം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261209-41
+Image: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261209-41.jpg
+
+```
+കാലടി സർവകലാശാലയിൽ യൂണിയൻ തിരഞ്ഞെടുപ്പ് ഒരു മാസത്തിനകം നടത്തണമെന്ന് ഹൈക്കോടതി
+
+തിരഞ്ഞെടുപ്പ് അനിശ്ചിതമായി മാറ്റിവയ്ക്കാൻ വൈസ് ചാൻസലർക്ക് അധികാരമില്ലെന്ന് കോടതി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
