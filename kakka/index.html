@@ -111,16 +111,31 @@ const zoneOf=d=>{let z=ZONES[0];for(const x of ZONES)if(d>=x[0])z=x;return z};
 
 /* answer matching: Malayalam (chillu unified) or Manglish (sound-alike squash), small typos allowed */
 const CH={'ൺ':'ണ്','ൻ':'ന്','ർ':'ര്','ൽ':'ല്','ൾ':'ള്','ൿ':'ക്'};
-const isML=s=>/[ഀ-ൿ]/.test(s);
 const normML=s=>s.replace(/[ൺൻർൽൾൿ]/g,c=>CH[c]).replace(/[​-‍\s.,'"\-()]/g,'');
-const normEN=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/ee/g,'i').replace(/oo/g,'u').replace(/zh/g,'l').replace(/h/g,'').replace(/w/g,'v').replace(/(.)\1+/g,'$1');
+const normEN=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/ee/g,'i').replace(/oo/g,'u').replace(/zh/g,'l').replace(/z/g,'l').replace(/f/g,'p').replace(/h/g,'').replace(/w/g,'v').replace(/(.)\1+/g,'$1').replace(/u$/,'');
+/* Malayalam to rough Manglish, so "kathi", "kaththi" and "കത്തി" all meet */
+const TV={'അ':'a','ആ':'a','ഇ':'i','ഈ':'i','ഉ':'u','ഊ':'u','ഋ':'ru','എ':'e','ഏ':'e','ഐ':'ai','ഒ':'o','ഓ':'o','ഔ':'au'};
+const TC={'ക':'k','ഖ':'kh','ഗ':'g','ഘ':'gh','ങ':'ng','ച':'ch','ഛ':'ch','ജ':'j','ഝ':'jh','ഞ':'nj','ട':'t','ഠ':'t','ഡ':'d','ഢ':'d','ണ':'n','ത':'th','ഥ':'th','ദ':'d','ധ':'dh','ന':'n','പ':'p','ഫ':'ph','ബ':'b','ഭ':'bh','മ':'m','യ':'y','ര':'r','ല':'l','വ':'v','ശ':'sh','ഷ':'sh','സ':'s','ഹ':'h','ള':'l','ഴ':'zh','റ':'r'};
+const TS={'ാ':'a','ി':'i','ീ':'i','ു':'u','ൂ':'u','ൃ':'ru','െ':'e','േ':'e','ൈ':'ai','ൊ':'o','ോ':'o','ൌ':'au','ൗ':'au'};
+const TL={'ൺ':'n','ൻ':'n','ർ':'r','ൽ':'l','ൾ':'l','ൿ':'k','ം':'m','ഃ':'h'};
+function tr(s){s=s.replace(/റ്റ/g,'ട്ട').replace(/ന്റ/g,'ന്ട');let o='';const c=[...s];
+  for(let i=0;i<c.length;i++){const x=c[i];
+    if(TC[x]){o+=TC[x];const n=c[i+1];if(TS[n]){o+=TS[n];i++}else if(n==='്'){i++}else o+='a'}
+    else if(TV[x])o+=TV[x];else if(TL[x])o+=TL[x];else if(/[a-z0-9]/i.test(x))o+=x}
+  return o}
+const isML=s=>/[\u0d00-\u0d7f]/.test(s);
+const lat=s=>normEN(isML(s)?tr(s):s);
+const stripPl=s=>s.replace(/(കൾ|ങ്ങൾ|മാർ)$/,'');
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+function forms(a){if(!a._f){const all=[a.a,...a.m];a._f={ml:all.filter(isML).map(normML),la:[...new Set(all.map(lat).filter(Boolean))]}}return a._f}
 function match(q,raw){
-  const t=raw.trim();if(!t)return null;const ml=isML(t);const key=ml?normML(t):normEN(t);if(!key)return null;
+  const t=raw.trim();if(!t)return null;const ml=isML(t);
+  const kML=ml?normML(stripPl(t)):'',kLA=lat(ml?stripPl(t):t.replace(/s$/i,''));if(!kLA&&!kML)return null;
   let best=null,bd=9;
-  for(const a of q.ans){
-    const forms=ml?[a.a,...a.m.filter(isML)].map(normML):a.m.filter(s=>!isML(s)).map(normEN);
-    for(const f of forms){const d=f===key?0:lev(f,key);const lim=f.length>=9?2:f.length>=4?1:0;if(d<=lim&&d<bd){bd=d;best=a}}
+  const test=(f,key)=>{if(!key||!f)return;const d=f===key?0:lev(f,key);const lim=f.length>=9?2:f.length>=5?1:0;if(d<=lim&&d<bd){bd=d;return true}};
+  for(const a of q.ans){const F=forms(a);
+    for(const f of F.ml)if(test(f,kML))best=a;
+    for(const f of F.la)if(test(f,kLA)||test(f,lat(t)))best=a;
   }
   return best;
 }
@@ -169,14 +184,14 @@ function ask(){
   clearInterval(timer);timer=setInterval(()=>{left-=.25;const b=$('tb');if(b){b.style.width=Math.max(0,left/SECS*100)+'%';$('secs').textContent=Math.ceil(Math.max(0,left))}if(left<=0)answer('',true)},250);
 }
 const QUIPS_OK=['കിടിലൻ!','ഉഗ്രൻ!','ആഴത്തിലേക്ക്!','അപാര ബുദ്ധി!','കാക്ക ഹാപ്പി!'];
-const QUIPS_NO=['അയ്യോ, പിടി കിട്ടിയില്ല','കാക്ക ഒന്ന് ചിറകടിച്ചു, അത്രമാത്രം','അത് ഞങ്ങളുടെ ലിസ്റ്റിൽ ഇല്ല'];
+const QUIPS_NO=['ഈ ഉത്തരം ഞങ്ങളുടെ പട്ടികയിൽ ഇല്ല','കാക്കയ്ക്ക് ഈ വാക്ക് പിടികിട്ടിയില്ല','ഇത് ഞങ്ങളുടെ നിഘണ്ടുവിൽ കണ്ടില്ല'];
 function answer(txt,timeout){
   clearInterval(timer);
   const i=st.r.length,q=G.qs[i],hit=timeout?null:match(q,txt),d=hit?depthOf(hit.p):0;
   st.r.push(d);save();
   if(d)camera(total(),'dive');
   const pick=a=>a[(i+total())%a.length];
-  card.innerHTML=hit?`<div class="fb ok"><b>+${fmt(d)} മീ</b><p>${pick(QUIPS_OK)} ${hit.p<=5?'ഇത് അധികമാരും പറയാത്ത ഉത്തരമാണ്.':hit.p>=20?'ശരി, പക്ഷേ എല്ലാവരും ഇതുതന്നെ പറയും.':''}</p></div>`
+  card.innerHTML=hit?`<div class="fb ok"><b>+${fmt(d)} മീ</b><p>${pick(QUIPS_OK)} ${hit.p<=1?'ഇത് അധികമാരും പറയാത്ത ഉത്തരമാണ്.':hit.p>=6?'ശരി, പക്ഷേ ഒരുപാട് പേർ ഇതുതന്നെ പറയും.':''}</p></div>`
     :`<div class="fb no"><b>${timeout?'സമയം തീർന്നു':'0 മീ'}</b><p>${timeout?'കാക്ക കാത്തുനിന്നു മടുത്തു.':pick(QUIPS_NO)}</p></div>`;
   setTimeout(i+1<G.qs.length?ask:surface,hit?2100:1500);
 }
