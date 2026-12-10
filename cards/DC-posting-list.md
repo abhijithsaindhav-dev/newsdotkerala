@@ -126,3 +126,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## Batch 2026-12-10 15:09
+
+### 20261210-38
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-38.jpg
+
+ജഡ്ജിമാർക്കും യുപിഎസ്‌സി മാതൃകയിൽ ദേശീയ പരീക്ഷ വേണം: ചീഫ് ജസ്റ്റിസ് സൂര്യകാന്ത്
+
+അഖിലേന്ത്യാ ജുഡീഷ്യൽ സർവീസ് രൂപീകരിക്കാൻ 'സമയമായി'; സംസ്ഥാനങ്ങളെ ബോധ്യപ്പെടുത്താനാണ് കോടതിയുടെ ശ്രമം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261210-35
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-35.jpg
+
+തിരുപ്പറങ്കുണ്ഡ്രം ദർഗയിൽ ഉറൂസിന് അനുമതി; കൊടിയേറ്റം മരച്ചുവട്ടിൽ പാടില്ലെന്ന് സുപ്രീം കോടതി
+
+ദർഗ പരിസരത്തിനുള്ളിൽ സിആർപിഎഫുമായി ആലോചിച്ച് കൊടി ഉയർത്താം; മൃഗബലിക്കും മാംസാഹാരത്തിനും വിലക്ക്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
