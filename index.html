@@ -166,6 +166,10 @@ a:hover .art img{transform:none}
 .mr{counter-reset:n}.mr a::before{font:700 30px/1 Outfit,sans-serif;color:var(--red)}
 .band{background:var(--cream);color:var(--ink);border-top:3px solid var(--red);margin:44px 0 0;padding:28px 0 8px}
 .band .sec-h{border-top:0;padding-top:0}.band .sec-h h2{color:var(--ink)}.band .meta,.band .dek{color:var(--mute)}.band .cat{color:var(--redink)}.band .sec-h a{color:var(--redink)}
+.kakka{display:flex;align-items:center;gap:16px;margin:28px 0 0;padding:14px 20px;border-radius:12px;background:linear-gradient(90deg,#3fb7c9,#0f5f86 55%,#0b2a52);color:#fff;text-decoration:none}
+.kakka svg{width:76px;flex:none}.kakka span{flex:1}.kakka b{display:block;font:800 24px/1.15 "Anek Malayalam",sans-serif}.kakka small{display:block;font-size:15px;opacity:.9}
+.kakka em{font-style:normal;font-weight:700;background:var(--red);padding:10px 16px;border-radius:8px;white-space:nowrap}
+@media(max-width:600px){.kakka{flex-wrap:wrap}.kakka svg{width:56px}.kakka em{width:100%;text-align:center}}
 .band .sub{font-size:14px;color:var(--mute);font-weight:400;font-family:Manjari,sans-serif}
 .row{grid-template-columns:1fr 120px}.row .art{aspect-ratio:3/2;order:2}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
@@ -253,6 +257,7 @@ function home(){
   <div class="list"><h3>പ്രധാന വാർത്തകൾ</h3>${top.slice(1,2).map(s=>card(s,{cls:'first'})).join('')}${top.slice(2,6).map(trow).join('')}</div>
   </section>
   </div>${of('iffk',used).length?`<section class="band"><div class="wrap"><div class="sec-h"><h2>IFFK 2026 <span class="live">LIVE</span> <span class="sub">31-ാമത് കേരള രാജ്യാന്തര ചലച്ചിത്രമേള</span></h2><a href="/section/iffk">എല്ലാ IFFK വാർത്തകളും →</a></div><div class="grid">${sect('iffk',4,s=>card(s))}</div></div></section>`:''}<div class="wrap">
+  <a class="kakka" href="/kakka"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="36" y="30" width="22" height="50" rx="10" fill="#d8392b"/><ellipse cx="72" cy="64" rx="38" ry="26" fill="#1b1d22"/><ellipse cx="98" cy="46" rx="22" ry="20" fill="#1b1d22"/><path d="M116 44 l22 6 l-22 6z" fill="#3a3d44"/><rect x="86" y="32" width="30" height="20" rx="8" fill="#ffd23f" stroke="#2a2d34" stroke-width="2"/><rect x="90" y="36" width="22" height="12" rx="5" fill="#9fe3f2"/><circle cx="104" cy="42" r="3.4" fill="#111"/><path d="M62 88 l-6 20 l-14 6 h20 l6-24z" fill="#2f86c9"/></svg><span><b>കാക്കത്തൊള്ളായിരം</b><small>ഇന്നത്തെ കളി: ആരും പറയാത്ത ശരിയുത്തരം പറയൂ, കാക്കയെ കടലിന്റെ ആഴത്തിലേക്ക് മുക്കൂ.</small></span><em>കളിക്കൂ →</em></a>
   <section class="sec">${secH('കേരളം','kerala')}<div class="split"><div class="grid">${sect('kerala',6,s=>card(s))}</div><aside>${mostRead()}</aside></div></section>
   <section class="sec"><div class="duo"><div>${secH('ദേശീയം','national')}${sect('national',4,row)}</div><div>${secH('ബിസിനസ്','business')}${sect('business',4,row)}</div></div></section>
   <section class="sec">${secH('ലോകം','world')}<div class="grid">${sect('world',4,s=>card(s))}</div></section>
@@ -286,7 +291,7 @@ function story(s){
 const notFound=()=>`<div class="wrap"><div class="story"><h1>ഈ വാർത്ത കണ്ടെത്താനായില്ല</h1><p class="dek"><a href="/" style="color:var(--redink);font-weight:700">ഹോം പേജിലേക്ക് മടങ്ങുക →</a></p></div></div>`;
 
 const navs=document.getElementById('navs');
-navs.innerHTML=`<a href="/" data-k="">ഹോം</a>`+Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}" data-k="${k}">${v}${k==='iffk'?'<span class="live">LIVE</span>':''}</a>`).join('');
+navs.innerHTML=`<a href="/" data-k="">ഹോം</a>`+Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}" data-k="${k}">${v}${k==='iffk'?'<span class="live">LIVE</span>':''}</a>`).join('')+`<a href="/kakka" class="game">കളി<span class="live">പുതിയത്</span></a>`;
 document.getElementById('flinks').innerHTML=Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}">${v}</a>`).join('');
 const main=document.getElementById('main');
 
@@ -343,7 +348,7 @@ const prog=document.getElementById('prog');addEventListener('scroll',()=>{const 
 /* Same-site links change the address without a full reload. */
 document.addEventListener('click',e=>{
   const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target)return;
-  const u=new URL(a.href,location.href);if(u.origin!==location.origin||u.hash)return;
+  const u=new URL(a.href,location.href);if(u.origin!==location.origin||u.hash||u.pathname.startsWith('/kakka'))return;
   e.preventDefault();if(u.pathname!==location.pathname)history.pushState(null,'',u.pathname);route();
 });
 
