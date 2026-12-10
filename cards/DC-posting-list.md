@@ -150,3 +150,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-10 18:09
+
+### 20261210-40
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-40.jpg
+
+ഡീലിമിറ്റേഷൻ ഭരണഘടനാ ഭേദഗതി അംഗീകരിക്കണമെന്ന പ്രമേയം നിയമസഭ തള്ളി; യുഡിഎഫും എൽഡിഎഫും ഒറ്റക്കെട്ട്
+
+132-ാം ഭേദഗതി ബില്ലിന് അംഗീകാരം തേടിയുള്ള കേന്ദ്രത്തിന്റെ സ്റ്റാറ്റ്യൂട്ടറി പ്രമേയം മൂന്ന് ബിജെപി അംഗങ്ങളുടെ പിന്തുണയോടെയും പരാജയപ്പെട്ടു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261210-43
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-43.jpg
+
+തെലങ്കാനയിൽ നിപ: അഞ്ചു മരണം, 692 പേർ നിരീക്ഷണത്തിൽ; ജഗിത്യാലിൽ കള്ളിന് ഒരാഴ്ച വിലക്ക്
+
+ആശുപത്രി ജീവനക്കാരുടെ അവധി റദ്ദാക്കി; കേന്ദ്രത്തിന്റെ പ്രതികരണ സംഘവും സ്ഥലത്ത്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
