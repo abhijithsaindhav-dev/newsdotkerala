@@ -78,3 +78,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
 ```
+
+## 2026-12-10 09:09 batch (IG_TOKEN not set; post manually)
+
+### 20261210-25
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-25.jpg
+
+കസ്റ്റഡി പീഡനവും വ്യാജ ഏറ്റുമുട്ടലും 'രാജ്യവിരുദ്ധം': ജസ്റ്റിസ് ഉജ്ജൽ ഭുയാൻ
+
+വികസിത രാജ്യമെന്ന ലക്ഷ്യത്തെ ഇത്തരം പ്രവണതകൾ തകർക്കുമെന്ന് സുപ്രീം കോടതി ജഡ്ജി; അസം സർക്കാരിനും വിമർശനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261210-26
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-26.jpg
+
+എയർ ഇന്ത്യയ്ക്ക് ആദ്യ എ350-1000; ഇന്ത്യയിൽ ഈ വിമാനം സ്വീകരിക്കുന്ന ആദ്യ എയർലൈൻ
+
+വിടി-ജെആർപി ടുളൂസിൽനിന്ന് ഡൽഹിയിലെത്തി; രണ്ടാമത്തെ വിമാനം ഈയാഴ്ച എത്തുമെന്ന് കമ്പനി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
