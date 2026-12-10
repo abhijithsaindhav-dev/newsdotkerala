@@ -174,3 +174,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-10 21:09
+
+### 20261210-44
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-44.jpg
+
+Caption:
+ശബരിമല: ബുക്കിങ്ങോ പാസോ ഇല്ലാത്തവരെ കടത്തിവിടരുതെന്ന് ഹൈക്കോടതി; തിരക്കേറിയാൽ സ്പോട്ട് ബുക്കിങ് നിർത്തണം
+
+പ്രതിദിന പരിധിയായ 90,000 എത്തുമ്പോൾ സ്പോട്ട് ബുക്കിങ് നിയന്ത്രിക്കാനോ നിർത്താനോ പൊലീസിനും ദേവസ്വം ബോർഡിനും നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261210-45
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-45.jpg
+
+Caption:
+വനിതാ സംവരണ ഭരണഘടനാ ഭേദഗതി: 14 സംസ്ഥാനങ്ങളുടെ അംഗീകാരം ഉടൻ; നിയമമാകാൻ അടുത്തയാഴ്ച വരെ കാത്തിരിപ്പ്
+
+പാർലമെന്റ് പാസാക്കിയ ബില്ലിന് ഇതുവരെ പത്തോളം സംസ്ഥാനങ്ങൾ അംഗീകാരം നൽകി; ചില നിയമസഭകൾ ഇന്നും നാളെയും ചേരും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
