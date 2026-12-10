@@ -291,7 +291,7 @@ function story(s){
 const notFound=()=>`<div class="wrap"><div class="story"><h1>ഈ വാർത്ത കണ്ടെത്താനായില്ല</h1><p class="dek"><a href="/" style="color:var(--redink);font-weight:700">ഹോം പേജിലേക്ക് മടങ്ങുക →</a></p></div></div>`;
 
 const navs=document.getElementById('navs');
-navs.innerHTML=`<a href="/" data-k="">ഹോം</a>`+Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}" data-k="${k}">${v}${k==='iffk'?'<span class="live">LIVE</span>':''}</a>`).join('')+`<a href="/kakka" class="game">കളി<span class="live">പുതിയത്</span></a>`;
+navs.innerHTML=`<a href="/" data-k="">ഹോം</a>`+Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}" data-k="${k}">${v}${k==='iffk'?'<span class="live">LIVE</span>':''}</a>`).join('')+`<a href="/kakka" class="game">Game<span class="live">NEW</span></a>`;
 document.getElementById('flinks').innerHTML=Object.entries(CATS).map(([k,v])=>`<a href="/section/${k}">${v}</a>`).join('');
 const main=document.getElementById('main');
 
