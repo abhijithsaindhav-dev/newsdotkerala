@@ -102,3 +102,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 12:09 batch (2026-12-10)
+
+### 20261210-32
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-32.jpg
+
+ഐസെൻകോട്ട് സർക്കാരിന് ഇന്ന് നെസറ്റിൽ വിശ്വാസവോട്ട്; നെതന്യാഹു പുറത്തേക്ക്?
+
+ഒക്ടോബർ തിരഞ്ഞെടുപ്പിൽ ആർക്കും ഭൂരിപക്ഷമില്ല; ഒരു വോട്ടിന്റെ മാർജിൻ പോലും നിർണായകം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261210-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261210-30.jpg
+
+ശബരിമല കാനനപാതയിൽ റീൽസ് വേണ്ട: തീർഥാടകർക്ക് വനംവകുപ്പിന്റെ കർശന നിർദേശം
+
+വഴി വിട്ട് വനത്തിൽ കയറരുത്, വന്യജീവികളെ ശല്യപ്പെടുത്തരുത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
