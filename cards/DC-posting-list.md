@@ -369,3 +369,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-11 21:04 batch
+
+### 20261211-46
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-46.jpg
+
+Caption:
+ട്രാൻസ്ജെൻഡർ അഭിഭാഷകയുടെ തോക്ക് ലൈസൻസ് അപേക്ഷ: രണ്ടു മാസത്തിനകം തീരുമാനിക്കണമെന്ന് ഹൈക്കോടതി
+
+എറണാകുളം ജില്ലാ കലക്ടർക്കാണ് ജസ്റ്റിസ് മുരളി പുരുഷോത്തമൻ നിർദേശം നൽകിയത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261211-47
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-47.jpg
+
+Caption:
+ദക്ഷിണ കൊറിയയിൽ ചീഫ് ജസ്റ്റിസ് ചോ ഹീ-ഡേയ്ക്കെതിരായ ഇംപീച്ച്മെന്റ് പ്രമേയം പാസായി; ചരിത്രത്തിലാദ്യം
+
+169 വോട്ടിന് പ്രമേയം പാസായി; ചോയുടെ അധികാരങ്ങൾ ഭരണഘടനാ കോടതി തീരുമാനിക്കുംവരെ മരവിപ്പിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
