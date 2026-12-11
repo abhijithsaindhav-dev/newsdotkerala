@@ -345,3 +345,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-11 18:12 batch
+
+### 20261211-40
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-40.jpg
+
+നെല്ല് സംഭരണത്തിൽ ഗുരുതര ക്രമക്കേടുകൾ: സപ്ലൈകോയ്ക്കെതിരെ സിഎജി റിപ്പോർട്ട്
+
+ഒരേ ഭൂമിക്ക് ഒന്നിലധികം രജിസ്ട്രേഷൻ, അർഹതയില്ലാത്തവർക്ക് 49.56 കോടി രൂപയുടെ ബോണസ്; റിപ്പോർട്ട് നിയമസഭയിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261211-43
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-43.jpg
+
+ഡിജിറ്റൽ യൂറോയ്ക്ക് യൂറോപ്യൻ യൂണിയനിൽ ധാരണ; യുഎസ് പേയ്മെന്റ് സംവിധാനങ്ങളെ ആശ്രയിക്കുന്നത് കുറയ്ക്കും
+
+യൂറോപ്യൻ പാർലമെന്റിന്റെയും അംഗരാജ്യങ്ങളുടെയും ഔപചാരിക അംഗീകാരം അടുത്ത വർഷം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
