@@ -317,3 +317,31 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-11 15:04
+
+### 20261211-39
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-39.jpg
+
+Caption:
+
+മോഹൻലാലിന്റെ ‘അതിമനോഹരം’ ക്രിസ്മസ് റിലീസ്: ഡിസംബർ 24-ന് തിയേറ്ററുകളിൽ
+
+തരുൺ മൂർത്തി സംവിധാനം ചെയ്യുന്ന പൊലീസ് ചിത്രത്തിന്റെ ടീസർ ഡിസംബർ മൂന്നിന് പുറത്തിറങ്ങിയിരുന്നു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261211-34
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-34.jpg
+
+Caption:
+
+ശബരിമലയിൽ വ്യാഴാഴ്ച അർധരാത്രി വരെ ദർശനം നടത്തിയത് 80,658 പേർ; തീർഥാടക തിരക്ക് കുറയുന്നു
+
+വെള്ളിയാഴ്ച പുലർച്ചെ മുതൽ വലിയ നടപ്പന്തലിൽ നീണ്ട നിര കാണാമായിരുന്നെന്നും റിപ്പോർട്ട്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
