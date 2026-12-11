@@ -200,3 +200,72 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-11 06:00 (auto-posting unavailable: IG_TOKEN not set)
+
+### 20261211-06
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-06.jpg
+
+പ്രധാനമന്ത്രി മോദി ഇന്ന് കാനഡയിൽ; ഒട്ടാവയിൽ കാർണിയുമായി ചർച്ച നാളെ
+
+2015-നു ശേഷം ഇന്ത്യൻ പ്രധാനമന്ത്രിയുടെ ആദ്യ ഉഭയകക്ഷി കാനഡ സന്ദർശനം; വ്യാപാര കരാർ പ്രധാന അജൻഡ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261211-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-01.jpg
+
+മദ്യനയത്തിൽ യുഡിഎഫ് യോഗത്തിൽ സമവായമില്ല; രണ്ടാഴ്ചയ്ക്കകം തീരുമാനമെന്ന് മുഖ്യമന്ത്രി
+
+ഡ്രൈ ഡേ ഒഴിവാക്കുന്നതിൽ ഘടകകക്ഷികൾക്കിടയിൽ ഭിന്നത; ഹൈക്കോടതി നൽകിയ സമയപരിധി ഡിസംബർ 23.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261211-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-02.jpg
+
+ഗുരുവായൂർ ഫ്ലാറ്റ് സ്ഫോടനം: പിഎൻജി പൈപ്പ്ലൈൻ ജോലിയിൽ സുരക്ഷാ വീഴ്ച; ആറുപേർ കസ്റ്റഡിയിൽ
+
+ഡിസംബർ നാലിലെ സ്ഫോടനത്തിൽ മൂന്നുപേർ മരിച്ച കേസിൽ കരാർ ജീവനക്കാരും അദാനി ഗ്യാസ് ഉദ്യോഗസ്ഥനും പിടിയിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261211-13
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-13.jpg
+
+യുഎസിൽ ഷട്ട്ഡൗൺ ഭീഷണി ഒഴിയുന്നു: മാർച്ച് 19 വരെ ധനാനുമതി; ഹൗസ് ബിൽ പാസാക്കി
+
+344–74 വോട്ടിന് പാസായ ബിൽ സെനറ്റിൽ ഇന്ന് വോട്ടിനിടും; സമയപരിധി ഇന്ന് അർധരാത്രി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261211-17
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-17.jpg
+
+വനിതാ ടെസ്റ്റ്: ഹർമൻപ്രീതിന് സെഞ്ചുറി; രണ്ടാം ദിനം ഇന്ത്യ 388/6, ലീഡ് 112
+
+മന്ദാനയ്ക്കും റിച്ച ഘോഷിനും അർധസെഞ്ചുറി; കയ്റ്റ്ലിൻ വിൻഗാർഡ് ദക്ഷിണാഫ്രിക്കയുടെ പ്രധാന ബൗളർ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+### 20261211-08
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-08.jpg
+
+യുപി തിരഞ്ഞെടുപ്പ് പ്രചാരണത്തിന് രാഹുൽ ഗാന്ധി ഇന്ന് മഥുരയിൽ; കോൺഗ്രസിന്റെ ‘ഹഖ് കി ലഡായി’ തുടങ്ങുന്നു
+
+2027-ലെ നിയമസഭാ തിരഞ്ഞെടുപ്പിനുള്ള കോൺഗ്രസിന്റെ ആദ്യ പൊതുയോഗം; സമാജ്‌വാദി പാർട്ടിയുമായുള്ള സീറ്റ് ചർച്ച തീർന്നിട്ടില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
