@@ -293,3 +293,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 12:04 batch (IG_TOKEN not set)
+
+### 20261211-27
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-27.jpg
+
+സ്പോർട്സ് കൗൺസിലുകൾ ഇനിയില്ല: ആറു മണിക്കൂർ ചർച്ചയ്ക്കു ശേഷം കായിക ബിൽ നിയമസഭ പാസാക്കി
+
+സ്പോർട്സ് കൗൺസിലും കായിക ഡയറക്ടറേറ്റും ലയിപ്പിച്ച് ‘കേരള സ്പോർട്സ് അതോറിറ്റി’; പ്രതിപക്ഷം സഭ ബഹിഷ്കരിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261211-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-30.jpg
+
+ഡോണെറ്റ്സ്ക് പിടിച്ചെടുക്കുംവരെ യുദ്ധം: സമയപരിധി പറയാതെ പുടിൻ
+
+സെലെൻസ്കിയെ കാണാൻ തയ്യാറെന്നും എന്നാൽ റഷ്യയിൽ വച്ചുമാത്രമെന്നും റഷ്യൻ പ്രസിഡന്റ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
