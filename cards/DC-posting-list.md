@@ -269,3 +269,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 
+
+## 2026-12-11 09:10
+
+### 20261211-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-21.jpg
+
+ഗുകേഷിനെ വീഴ്ത്തി ഉസ്ബെക്കിസ്ഥാന്റെ സിന്ദറോവ് ലോക ചെസ് ചാംപ്യൻ; 7.5–5.5
+
+14 ഗെയിം മത്സരത്തിൽ ഒരു ഗെയിം ബാക്കിനിൽക്കെ കിരീടം; 19-ാമത് ലോക ചാംപ്യൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+### 20261211-23
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261211-23.jpg
+
+ഉക്രെയ്ൻ കേന്ദ്രബാങ്ക് ഗവർണർ ആന്ദ്രി പിഷ്ണി രാജിവച്ചു; സെലെൻസ്കിയുമായി ഭിന്നത
+
+ഡിസംബർ 22 മുതൽ രാജി പ്രാബല്യത്തിൽ; സ്ഥാപനത്തിന്റെ സ്വാതന്ത്ര്യം സംരക്ഷിക്കണമെന്ന് ഗവർണർ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
