@@ -541,3 +541,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-12 18:04
+
+### 20261212-44
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-44.jpg
+
+മൂന്നാറിലെ ഗതാഗതക്കുരുക്കിന് പരിഹാരം ഉറപ്പ്: നിയമസഭയിൽ പൊതുമരാമത്ത് മന്ത്രിയുടെ ഉറപ്പ്
+
+മണിക്കൂറുകൾ നീളുന്ന കുരുക്കിൽ ദേവികുളം എംഎൽഎയുടെ ചോദ്യം; മേൽപ്പാലം പദ്ധതി ഇപ്പോഴും കടലാസിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261212-45
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-45.jpg
+
+മയാമി ജി20 ഉച്ചകോടി 14-ന്: മോദിയും ഷി ജിൻപിങ്ങും ട്രംപും പങ്കെടുക്കും
+
+ഡോറൽ റിസോർട്ടിൽ രണ്ടു ദിവസത്തെ ഉച്ചകോടി; ഇന്ത്യ–യുഎസ് വ്യാപാര ചർച്ചകൾ ശ്രദ്ധാകേന്ദ്രം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
