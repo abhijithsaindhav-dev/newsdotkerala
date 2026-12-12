@@ -469,3 +469,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-12 09:04
+
+### 20261212-26
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-26.jpg
+
+ഡീലിമിറ്റേഷൻ നീക്കത്തിനെതിരെ രാജ്യവ്യാപക പ്രക്ഷോഭത്തിന് കോൺഗ്രസ്
+
+കെ.സി. വേണുഗോപാൽ പ്രഖ്യാപിച്ചു; തിരഞ്ഞെടുപ്പ് നേട്ടത്തിനുള്ള നീക്കമെന്ന് ആരോപണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261212-25
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-25.jpg
+
+വ്യാപാര കരാർ 'അന്തിമ രൂപത്തിലേക്ക്': ടൊറന്റോയിലെ പ്രവാസി റാലിയിൽ മോദി
+
+ഇന്ത്യ–കാനഡ ബന്ധത്തിൽ പുതിയ ഊർജമെന്ന് പ്രധാനമന്ത്രി; ഇന്ന് ഒട്ടാവയിൽ കാർണിയുമായി ചർച്ച
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
