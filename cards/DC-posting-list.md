@@ -517,3 +517,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-12 15:04
+
+### 20261212-41
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-41.jpg
+
+കെജി-ഡി6 വാതക തർക്കം: 16,371 കോടി രൂപ നൽകി ഒത്തുതീർപ്പാക്കാൻ റിലയൻസ്
+
+ഒരു പതിറ്റാണ്ടിലേറെ നീണ്ട വാതക 'മൈഗ്രേഷൻ' തർക്കത്തിൽ മധ്യസ്ഥതയിലൂടെ ധാരണ; തുക രണ്ടു ഗഡുക്കളായി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+
+### 20261212-43
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-43.jpg
+
+അമേരിക്കയുടെ സാമ്പത്തിക സമ്മർദം 'മനുഷ്യദുരിതത്തിനു വേണ്ടി': ബെസന്റിനെതിരെ ഇറാൻ വിദേശകാര്യമന്ത്രി
+
+ഇറാനിൽ 'എണ്ണ കടലിൽ ഇല്ല' എന്ന യുഎസ് ട്രഷറി സെക്രട്ടറിയുടെ അവകാശവാദത്തിനു പിന്നാലെ അരാഗ്ചിയുടെ വിമർശനം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
