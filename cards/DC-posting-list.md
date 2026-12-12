@@ -493,3 +493,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-12 12:04
+
+### 20261212-35
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-35.jpg
+
+സ്വർണവില തിരിച്ചുകയറി: പവന് 680 രൂപ കൂടി 94,920 രൂപ
+
+ഇന്നലത്തെ കനത്ത ഇടിവിനു പിന്നാലെ ആവശ്യക്കാർ കൂടിയതോടെ വില വീണ്ടും ഉയർന്നു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+
+### 20261212-36
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-36.jpg
+
+ബ്ലാസ്റ്റേഴ്സിന് തിങ്കളാഴ്ച പഞ്ചാബ് എഫ്സി പരീക്ഷ; വീണ്ടും കലൂരിൽ
+
+ഡൽഹിയോടേറ്റ സമനിലയ്ക്കു ശേഷം ഹോം മത്സരത്തിൽ ജയം തേടി മഞ്ഞപ്പട.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
