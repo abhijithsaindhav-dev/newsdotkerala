@@ -565,3 +565,28 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-12 21:04
+
+### 20261212-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-47.jpg
+
+'സീത–രാവണൻ' പരസ്യവിവാദം: ഫർണിച്ചർ ഷോറൂമുകൾക്കും ഉടമയ്ക്കും പോലീസ് സംരക്ഷണം നൽകാൻ ഹൈക്കോടതി
+
+എട്ടു ഷോറൂമുകളിലും ഉടമയുടെ വീട്ടിലും ക്രമസമാധാനം ഉറപ്പാക്കണമെന്ന് ഇടക്കാല ഉത്തരവ്; ഹർജി ഫെബ്രുവരി 9-ന് വീണ്ടും പരിഗണിക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261212-48
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-48.jpg
+
+വടക്കൻ യെമനിൽ ഹൂതി നിയന്ത്രണത്തിലുള്ള ജയിലിനു നേരെ വ്യോമാക്രമണം: മരണം 41 കടന്നെന്ന് ഹൂതികൾ
+
+സൗദിയാണ് ആക്രമണം നടത്തിയതെന്ന് ഹൂതികൾ; ആരോപണം സ്വതന്ത്രമായി സ്ഥിരീകരിക്കാനായിട്ടില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
