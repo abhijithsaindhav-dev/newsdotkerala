@@ -395,3 +395,77 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-12 06:04 batch
+
+### 20261212-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-01.jpg
+
+Caption:
+തിരക്ക് 90,000 കടന്നാൽ ശബരിമലയിൽ സ്പോട്ട് ബുക്കിങ് താൽക്കാലികമായി നിർത്താം: ഹൈക്കോടതി
+
+വെർച്വൽ ക്യൂവിൽ അനുവദിച്ച തീയതിയിൽ മാത്രം പ്രവേശനം; ഡിസംബർ 15-ന് നടപടി റിപ്പോർട്ട് നൽകണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261212-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-02.jpg
+
+Caption:
+മോദി–കാർണി ചർച്ച ഇന്ന് ഒട്ടാവയിൽ; വ്യാപാര കരാർ പ്രഖ്യാപിച്ചേക്കും
+
+2030-ഓടെ വ്യാപാരം 70 ബില്യൺ കനേഡിയൻ ഡോളറാക്കുകയാണ് ലക്ഷ്യം; ഖലിസ്ഥാൻ വിഷയത്തിൽ പ്രതിഷേധം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261212-11
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-11.jpg
+
+Caption:
+വണ്ടല്ലൂർ മൃഗശാലയിൽനിന്ന് ചാടിയ കടുവയ്ക്കായി തിരച്ചിൽ തുടരുന്നു; മയക്കുവെടി ഏറ്റിട്ടും രക്ഷപ്പെട്ടു
+
+ഡ്രോണുകളും ആനകളും ഉപയോഗിച്ച് തിരച്ചിൽ; കൊല്ലാനുള്ള ഉത്തരവ് കോടതി തടഞ്ഞു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261212-14
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-14.jpg
+
+Caption:
+പുതുവത്സരത്തിനും ഓർത്തഡോക്സ് ക്രിസ്മസിനും വെടിനിർത്തൽ: പുടിൻ സമ്മതിച്ചെന്ന് ട്രംപ്; 3,404 തടവുകാരെ കൈമാറും
+
+ഡിസംബർ 31–ജനുവരി 2, ജനുവരി 6–8 തീയതികളിൽ വെടിനിർത്തൽ; ക്രെംലിൻ പറയുന്നത് 'നിർദേശിച്ചു' എന്ന്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261212-19
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-19.jpg
+
+Caption:
+'എഐ സിനിമയെ കൊല്ലുമ്പോൾ ഇന്ത്യ വെള്ളിത്തിരയെ സംരക്ഷിക്കുന്നു': ഐഎഫ്എഫ്കെ വേദിയിൽ മഖ്മൽബഫ്
+
+ആജീവനാന്ത പുരസ്കാരം ഏറ്റുവാങ്ങി ഇറാനിയൻ സംവിധായകൻ; സമ്മാനിച്ചത് മന്ത്രി പി.സി. വിഷ്ണുനാഥ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+
+### 20261212-24
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261212-24.jpg
+
+Caption:
+ശ്രീലങ്കയ്ക്കെതിരായ ഏകദിന പരമ്പരയ്ക്ക് നാളെ തുടക്കം; ഗില്ലിന് കീഴിൽ രോഹിതും കോഹ്‌ലിയും
+
+ആദ്യ മത്സരം വിശാഖപട്ടണത്ത് ഉച്ചയ്ക്ക് 2 മണിക്ക്; ഡിസംബർ 16-ന് ബെംഗളൂരു, 19-ന് അഹമ്മദാബാദ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
