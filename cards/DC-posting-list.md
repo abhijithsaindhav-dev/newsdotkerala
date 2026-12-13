@@ -670,3 +670,31 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+## 2026-12-13 09:04
+
+### 20261213-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-21.jpg
+
+```
+റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം: കേന്ദ്ര നിർദേശം അംഗീകരിച്ച് സർക്കാർ; വിമർശിച്ച് എൽഡിഎഫ്
+
+അധിക അരിവിഹിതം ലഭിക്കാനാണ് തീരുമാനമെന്ന് സർക്കാർ; 'അരിയാണ് പ്രധാനം' എന്ന് ചെന്നിത്തല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261213-23
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-23.jpg
+
+```
+വണ്ടല്ലൂർ മൃഗശാലയിൽനിന്ന് ചാടിയ കടുവയെ ജീവനോടെ പിടികൂടി
+
+ഒൻപതു ദിവസത്തെ തിരച്ചിലിനൊടുവിൽ കടുവ പിടിയിൽ; ആരോഗ്യസ്ഥിതി തൃപ്തികരമെന്ന് വനംമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
