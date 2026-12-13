@@ -727,3 +727,31 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
 
+
+## 2026-12-13 15:04 batch
+
+### 20261213-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-36.jpg
+
+```
+വനിതാ സംവരണ ഭരണഘടനാ ഭേദഗതിക്ക് രാഷ്ട്രപതിയുടെ അംഗീകാരം
+
+ലോക്‌സഭയിലും രാജ്യസഭയിലും പാസായ ബില്ലിന് പാതിയിലേറെ സംസ്ഥാനങ്ങളുടെ അംഗീകാരവും ലഭിച്ചിരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261213-37
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-37.jpg
+
+```
+കാളിഘട്ടിലെ വീടിന്റെ ഭൂമിത്തർക്കം: രേഖകൾ പുറത്തെടുത്ത് മമത; സുവേന്ദുവിന്റെ ആരോപണം തള്ളി
+
+പോർട്ട് ട്രസ്റ്റ് ഭൂമി കൈയേറിയെന്ന മുഖ്യമന്ത്രിയുടെ ആരോപണം അടിസ്ഥാനരഹിതമെന്ന് മമത ബാനർജി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
