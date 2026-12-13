@@ -590,3 +590,83 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-13 06:33 batch (IG_TOKEN not set: not auto-posted)
+
+### 20261213-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-01.jpg
+
+```
+ഇന്ത്യ–കാനഡ വ്യാപാര കരാർ ചർച്ചകൾ പൂർത്തിയായി: മോദി–കാർണി കൂടിക്കാഴ്ചയിൽ പ്രഖ്യാപനം
+
+95 ശതമാനത്തിലേറെ വ്യാപാരത്തിൽ തീരുവ ഒഴിവാക്കുകയോ കുറയ്ക്കുകയോ ചെയ്യും; കരാർ 2027-ൽ ഒപ്പിടാൻ ലക്ഷ്യം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261213-04
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-04.jpg
+
+```
+ഐഎഫ്എഫ്കെയിൽ മമ്മൂട്ടി–അടൂർ ചിത്രം 'പടയാത്ര'യുടെ പ്രീമിയർ ബഹളത്തിൽ; ഡെലിഗേറ്റുകൾക്ക് പ്രവേശനം കിട്ടിയില്ല
+
+അധിക പ്രദർശനം ഒരുക്കുമെന്ന് ചലച്ചിത്ര അക്കാദമി; ചിത്രം 2027 ജനുവരി 8-ന് തിയറ്ററുകളിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+```
+
+### 20261213-17
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-17.jpg
+
+```
+യുക്രെയ്നിൽ രണ്ട് അവധിക്കാല വെടിനിർത്തലുകൾ; 3,404 തടവുകാരെ കൈമാറും
+
+ഡിസംബർ 31–ജനുവരി 2, ജനുവരി 6–8 തീയതികളിൽ വെടിനിർത്തൽ; യുദ്ധത്തിലെ ഏറ്റവും വലിയ തടവുകാരുടെ കൈമാറ്റമെന്ന് സെലെൻസ്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261213-20
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-20.jpg
+
+```
+വിജയ് ഹസാരെ ട്രോഫി: കേരള ടീമിൽ സഞ്ജു സാംസണില്ല; കൃഷ്ണ പ്രസാദ് ക്യാപ്റ്റൻ
+
+16 അംഗ ടീമിൽ മുഹമ്മദ് അസ്ഹറുദ്ദീൻ വൈസ് ക്യാപ്റ്റൻ; അസുഖം കാരണമെന്ന് റിപ്പോർട്ടുകൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+```
+
+### 20261213-07
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-07.jpg
+
+```
+കോഴിക്കോട് ബീച്ചിൽ സുരക്ഷ ശക്തമാക്കാൻ കലക്ടറുടെ നിർദേശം; ഭക്ഷണശാലകൾ ദിവസവും ആറു മണിക്കൂർ അടയ്ക്കണം
+
+ഹൈമാസ്റ്റ് വിളക്കുകളും സിസിടിവിയും വേഗത്തിൽ സ്ഥാപിക്കും; രാത്രി ലൈഫ് ഗാർഡുകളെ നിയോഗിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261213-18
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-18.jpg
+
+```
+ജി20 ഉച്ചകോടിക്ക് നാളെ മയാമിയിൽ തുടക്കം: ഷി ജിൻപിങ് യുഎസിൽ; വ്യാപാര തടസ്സങ്ങൾ ആഴ്ചകൾക്കകം നീങ്ങുമെന്ന് റൂബിയോ
+
+ട്രംപ് ആതിഥേയൻ; മോദി മൂന്നു സെഷനുകളിലും സംസാരിക്കുമെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
