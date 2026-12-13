@@ -755,3 +755,31 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 ```
+
+## 21:04 batch
+
+### 20261213-48
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-48.jpg
+
+```
+മാള ജൂത ശ്മശാനത്തിലെ കാർണിവലിന് ഹൈക്കോടതി സ്റ്റേ; ജനുവരി 6 വരെ നിയന്ത്രണം
+
+മാള പഞ്ചായത്തിനും മുസിരിസ് പ്രോജക്ട്സിനും താൽക്കാലിക വിലക്ക്; ഹർജി നൽകിയത് എറണാകുളം സ്വദേശി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261213-49
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-49.jpg
+
+```
+പാർലമെന്റ് ആക്രമണത്തിന് 25 വർഷം: രക്തസാക്ഷികൾക്ക് ആദരമർപ്പിച്ച് നേതാക്കൾ
+
+പ്രധാനമന്ത്രിയും രാഷ്ട്രപതിയും ഉപരാഷ്ട്രപതിയും സ്പീക്കറും രാഹുൽ ഗാന്ധിയും ചടങ്ങിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
