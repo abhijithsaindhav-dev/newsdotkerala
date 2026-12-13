@@ -698,3 +698,32 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 ```
+
+## 2026-12-13 12:04 batch
+
+### 20261213-34
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-34.jpg
+
+```
+ഗുരുവായൂർ സ്ഫോടനം: സുരേഷ് ഗോപിയെ തള്ളി മന്ത്രി മുരളീധരൻ; വാൽവ് തുറന്നതിലെ പിഴവെന്ന് വിശദീകരണം
+
+ദുരൂഹതയില്ല, ഉത്തരവാദികൾ മറുപടി പറയണം; ചിലർ നടത്തുന്നത് തറ രാഷ്ട്രീയമെന്ന് ആരോഗ്യ-ദേവസ്വം മന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261213-29
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261213-29.jpg
+
+```
+ബെൽജിയം പ്രധാനമന്ത്രി ബാർട്ട് ഡി വെവർ രാജിവച്ചു; ബജറ്റ് തർക്കത്തിൽ സഖ്യം തകർന്നു
+
+അഞ്ചു കക്ഷി സഖ്യത്തിലെ ചർച്ചകൾ പരാജയപ്പെട്ടു; കാവൽ സർക്കാരായി തുടരാൻ രാജാവിന്റെ നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
