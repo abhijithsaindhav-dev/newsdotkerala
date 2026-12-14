@@ -837,3 +837,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 18:04 batch
+
+### 20261214-20
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-20.jpg
+
+മയിൽപ്പീലി സ്കോളർഷിപ്പ് പരീക്ഷ: ഫലം പ്രസിദ്ധീകരിക്കാൻ ഹൈക്കോടതിയുടെ അനുമതി
+
+ഫലം തടഞ്ഞുവച്ചാൽ പരീക്ഷയെഴുതിയ ആയിരക്കണക്കിനു കുട്ടികൾക്ക് അനീതിയാകുമെന്ന് കോടതി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261214-23
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-23.jpg
+
+ഗാൻസു ഭൂചലനം: മരണം 62 ആയി; ഇരുനൂറോളം പേർ ചികിത്സയിൽ
+
+മഞ്ഞും കൊടുംതണുപ്പും രക്ഷാപ്രവർത്തനത്തിനു തടസ്സം; ദേശീയ അടിയന്തര പ്രതികരണം രണ്ടാം തലത്തിലേക്ക്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
