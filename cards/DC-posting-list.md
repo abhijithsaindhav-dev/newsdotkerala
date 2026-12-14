@@ -811,3 +811,29 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 ```
+
+## 15:04 IST batch (IG_TOKEN not set)
+
+### 20261214-14
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-14.jpg
+
+Caption:
+കൊച്ചിയിൽ എംബിബിഎസ് വിദ്യാർഥിക്കു നേരെ സീനിയർമാരുടെ ആക്രമണം: ഏഴു പേർ അറസ്റ്റിൽ, ഒൻപതു പേർക്ക് സസ്പെൻഷൻ
+
+ആക്രമണം നടന്നത് റാഗിങ് നിരോധന നിയമം നിയമസഭ പാസാക്കിയ ദിവസം; കോളജ് പറയുന്നത് വ്യക്തിപരമായ തർക്കമെന്ന്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261214-17
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-17.jpg
+
+Caption:
+കുവൈത്തിലെ അലി അൽ സാലിം വ്യോമത്താവളം ആക്രമിച്ചെന്ന് ഇറാൻ; ഡ്രോണുകൾ തടഞ്ഞെന്ന് കുവൈത്ത്
+
+'അപകടകരമായ വർധന' എന്ന് കുവൈത്ത് വിദേശകാര്യ മന്ത്രാലയം; ആളപായം റിപ്പോർട്ട് ചെയ്തിട്ടില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
