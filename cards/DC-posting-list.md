@@ -783,3 +783,31 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 ```
+
+## Run 12:04 (2026-12-14)
+
+### 20261214-08
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-08.jpg
+
+```
+പശ്ചിമ ബംഗാളിൽ കൽക്കരിഖനിയിൽ മീഥെയ്ൻ സ്ഫോടനം: രണ്ടു മരണം, അൻപതോളം പേർ കുടുങ്ങിയതായി സംശയം
+
+അസൻസോളിലെ ചിനകുരി ഖനിയിൽ രക്ഷാപ്രവർത്തനം തുടരുന്നു; വ്യോമസേനയും എൻഡിആർഎഫും രംഗത്ത്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261214-12
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-12.jpg
+
+```
+വ്യാജ ടിക്കറ്റുമായി ദിവസവും രണ്ടായിരത്തോളം പേർ പമ്പയിൽ; ആധാർ നിർബന്ധമാക്കാൻ ആലോചന
+
+വെർച്വൽ ക്യൂ തട്ടിപ്പിൽ പരിശോധന കർശനമാക്കി; അന്തർസംസ്ഥാന സംഘമെന്ന് പോലീസിന് സംശയം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
