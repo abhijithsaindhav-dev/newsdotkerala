@@ -861,3 +861,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-14 21:04
+
+### 20261214-25
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-25.jpg
+
+കേരള ബ്ലാസ്റ്റേഴ്സ് വിൽപന ഇടപാട് പൊളിഞ്ഞു: അൽ ഫുർസാനുമായുള്ള കരാർ റദ്ദായെന്ന് മാഗ്നം സ്പോർട്സ്
+
+പണം നൽകുന്നതിൽ വീഴ്ച വരുത്തിയെന്ന് ആരോപണം; നിയമനടപടിക്ക് ഒരുങ്ങി ക്ലബ് ഉടമകൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+### 20261214-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261214-28.jpg
+
+ഡീലിമിറ്റേഷൻ 2029-ലെ തിരഞ്ഞെടുപ്പിനുള്ള രാഷ്ട്രീയ ആയുധമെന്ന് ജയറാം രമേശ്
+
+ബിൽ പിന്തുണച്ച കക്ഷികൾക്ക് ഇന്ത്യ സഖ്യത്തിൽ തുടരാനാകില്ലെന്നും കോൺഗ്രസ് നേതാവ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
