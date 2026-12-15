@@ -1044,3 +1044,32 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+
+## Run 18:04 (2026-12-15)
+
+### 20261215-42
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-42.jpg
+
+```
+ചീനാകുരി ഖനി: 40 മണിക്കൂർ പിന്നിട്ടിട്ടും കുടുങ്ങിയവരെ കണ്ടെത്താനായില്ല; വായുസഞ്ചാരം 27-ാം തട്ടുവരെ
+
+അൻപതിലേറെ തൊഴിലാളികൾ ഭൂഗർഭത്തിൽ; നാല് രക്ഷാപ്രവർത്തകർ ആശുപത്രിയിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261215-43
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-43.jpg
+
+```
+ന്യൂയോർക്ക് ജെഎഫ്‌കെ വിമാനത്താവളത്തിൽ രണ്ടു വിമാനങ്ങളുടെ വാലുകൾ കൂട്ടിയിടിച്ചു; മൂന്നുപേർക്ക് നിസ്സാര പരുക്ക്
+
+എൽ അൽ, എൻഡവർ എയർ വിമാനങ്ങളിലെ 310 യാത്രക്കാരെ ഇറക്കി; ടെൽ അവീവ് സർവീസ് റദ്ദാക്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
