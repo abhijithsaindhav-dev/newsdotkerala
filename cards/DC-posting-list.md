@@ -885,3 +885,83 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-15 06:04
+
+### 20261215-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-01.jpg
+
+```
+ഇന്ത്യ–യുഎസ് വ്യാപാര കരാർ ചർച്ചകൾ പൂർത്തിയായി: 'ചരിത്രപരമായ വിജയ'മെന്ന് പീയൂഷ് ഗോയൽ
+
+ഫാർമ, സ്മാർട്ട്ഫോൺ, വാഹന ഘടകങ്ങൾ തുടങ്ങിയ മേഖലകൾക്ക് നേട്ടമുണ്ടാകുമെന്ന് കേന്ദ്ര വാണിജ്യമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261215-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-02.jpg
+
+```
+കൊച്ചി മെഴ്സിഡീസ് അപകടം: ജഡ്ജിക്കു നൽകിയ മുൻകൂർ ജാമ്യത്തിനെതിരായ ഹർജിയിൽ സുപ്രീം കോടതി നോട്ടീസ്
+
+മരിച്ചയാളുടെ ഭാര്യയും മക്കളും നൽകിയ ഹർജി; ജനുവരി 19-ന് വീണ്ടും പരിഗണിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261215-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-03.jpg
+
+```
+ജി20 വേദിയിൽ താരിഫിനെച്ചൊല്ലി ട്രംപും ഷി ജിൻപിങ്ങും നേർക്കുനേർ
+
+താരിഫ് സമ്പദ്‌വ്യവസ്ഥയ്ക്ക് കുതിപ്പേകിയെന്ന് ട്രംപ്; സംരക്ഷണവാദം ഗുണം ചെയ്യില്ലെന്ന് ഷി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261215-04
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-04.jpg
+
+```
+ഹോർമുസ്: യുഎസ് ഉപരോധം തകർക്കാൻ ഒരുങ്ങിയെന്ന് ഇറാൻ; സാധ്യതയില്ലെന്ന് യുഎസ് വിദഗ്ധർ
+
+ഉപരോധത്തിൽ വഴിതിരിച്ചുവിട്ടത് 163 കപ്പലുകളെന്ന് സെൻട്രൽ കമാൻഡ്; ടാങ്കറുകൾക്കു നേരെ ആക്രമണ അവകാശവാദങ്ങൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+```
+
+### 20261215-08
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-08.jpg
+
+```
+ബ്ലാസ്റ്റേഴ്സ്–പഞ്ചാബ് എഫ്സി ഗോൾരഹിത സമനില; അവസാനനിമിഷം പെനൽറ്റി നിഷേധിച്ചെന്ന് പരാതി
+
+പോയിന്റ് പട്ടികയിൽ ആറാം സ്ഥാനത്ത്; അടുത്ത മത്സരം 20-ന് ഒഡീഷയ്ക്കെതിരെ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+```
+
+### 20261215-21
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-21.jpg
+
+```
+ഐഎഫ്എഫ്കെ അഞ്ചാം ദിനം: കാൻ ഗ്രാൻപ്രി ചിത്രം 'മിനോട്ടോർ', 'ഗബ്ബേ', 'ലെഫ്റ്റ്ഓവർ' പ്രദർശനത്തിന്
+
+ഏതാനും ചിത്രങ്ങളുടെ പ്രദർശനസമയത്തിൽ മാറ്റം; അന്തിമ ഷെഡ്യൂൾ iffk.in-ൽ പരിശോധിക്കണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+```
