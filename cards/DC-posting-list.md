@@ -965,3 +965,31 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
 ```
+
+## 09:04 run (IG_TOKEN not set; post manually)
+
+### 20261215-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-24.jpg
+
+```
+ഒമാൻ തീരത്ത് യുഎഇ പതാകയുള്ള ഉരുവിനു നേരെ ആക്രമണം; രണ്ട് ഇന്ത്യൻ ജീവനക്കാരെ കാണാതായി
+
+11 ഇന്ത്യക്കാരുണ്ടായിരുന്ന കപ്പലിലെ ആറു പേരെ രക്ഷപ്പെടുത്തി; മൂന്നു പേർക്ക് പരിക്ക്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+```
+
+### 20261215-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-28.jpg
+
+```
+സുരക്ഷാ ഉറപ്പുകൾ: കൂടുതൽ ചർച്ചകൾ ഒരുക്കാൻ നിർദേശിച്ച് സെലൻസ്കി
+
+ബ്രസൽസിൽ യുഎസ്–യൂറോപ്യൻ പ്രതിനിധികളുമായി സാങ്കേതിക ചർച്ച; ഉറപ്പുകൾക്ക് യുഎസ് പിന്തുണ നിയമപരമായി ഉറപ്പാക്കണമെന്ന് യുക്രെയ്ൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
