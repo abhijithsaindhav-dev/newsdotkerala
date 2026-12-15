@@ -1018,3 +1018,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-15 15:04
+
+### 20261215-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-36.jpg
+
+Caption:
+സിഎംആർഎൽ–എക്സാലോജിക് കേസ്: വിജിലൻസ് അന്വേഷണത്തിനുള്ള സ്റ്റേ ജനുവരി 13 വരെ നീട്ടി
+
+പിണറായി വിജയൻ, വീണ, മുഹമ്മദ് റിയാസ് എന്നിവർക്കെതിരായ അന്വേഷണത്തിനുള്ള ഇടക്കാല സ്റ്റേ ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച് നീട്ടി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261215-38
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-38.jpg
+
+Caption:
+ഹോർമുസ് കടലിടുക്കിൽ ഖത്തറിന്റെ എൽഎൻജി കപ്പലിൽ അജ്ഞാത വസ്തു പതിച്ചു; എൻജിൻ റൂമിൽ തീ
+
+നഖീലാത്തിന്റെ 'അൽ ഖർസാ'യ്ക്ക് തിങ്കളാഴ്ചയാണ് കേടുപാട്; ജീവനക്കാർക്ക് പരിക്കില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
