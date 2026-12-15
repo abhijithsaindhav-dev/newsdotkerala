@@ -1073,3 +1073,16 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+## 2026-12-15 21:04
+
+### 20261215-45
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-45.jpg
+
+ഗുരുവായൂർ ക്ഷേത്രത്തിൽ സമഗ്ര സുരക്ഷാ ഓഡിറ്റിന് ഹൈക്കോടതി നിർദേശം; അഗ്നിരക്ഷാ സംവിധാനം അപര്യാപ്തമെന്ന് റിപ്പോർട്ട്
+
+തൃശൂർ ജില്ലാ കലക്ടർ ഓഡിറ്റിന് നേതൃത്വം നൽകണം; നടപടി റിപ്പോർട്ടുകൾ ഡിസംബർ 23-ന് പരിഗണിക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
