@@ -993,3 +993,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+
+## 2026-12-15 12:04
+
+### 20261215-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-29.jpg
+
+ശബരിമല: പിൽഗ്രിം സേവനങ്ങളുടെ ഡിജിറ്റലൈസേഷൻ വേഗത്തിലാക്കാൻ ഹൈക്കോടതി നിർദേശം
+
+ആധാർ അടിസ്ഥാനമാക്കിയുള്ള ബുക്കിങ് സംവിധാനത്തിന് പദ്ധതിയെന്ന് ദേവസ്വം ബോർഡ്; ഹർജി ജനുവരി 20-ന്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261215-35
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261215-35.jpg
+
+ജി20: 'തർക്കത്തിന് രണ്ടു പക്ഷമുണ്ട്' എന്ന് ട്രംപ്; യൂറോപ്യൻ നേതാക്കൾ പുടിനെ ചോദ്യം ചെയ്തു
+
+വീഡിയോ വഴി പങ്കെടുത്ത പുടിൻ സമാധാന ചർച്ചയ്ക്ക് തയ്യാറെന്ന് അറിയിച്ചു; ഉപാധി യുക്രെയ്ൻ തള്ളി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
