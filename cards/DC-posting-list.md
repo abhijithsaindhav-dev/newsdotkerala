@@ -1220,3 +1220,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-16 15:04
+
+### 20261216-34
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-34.jpg
+
+പീരുമേട്ടിൽ കാണാതായ രണ്ടുവയസ്സുകാരനായി നാലാം ദിവസവും തിരച്ചിൽ; ബന്ധുക്കളെ ചോദ്യം ചെയ്ത് പൊലീസ്
+
+അമ്മയുടെ മൊഴികളിൽ വൈരുധ്യമെന്ന് പൊലീസ്; വന്യമൃഗ സാന്നിധ്യമില്ലെന്ന് വനംവകുപ്പ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261216-35
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-35.jpg
+
+കെ.കെ. മുഹമ്മദിനെ ക്ഷണിച്ചത് ബിജെപിയോടുള്ള വിധേയത്വമെന്ന് സിപിഎം; സർക്കാരിനു പങ്കില്ലെന്ന് മുഖ്യമന്ത്രിയുടെ ഓഫീസ്
+
+കേരളം–നളന്ദ ഡയലോഗിൽനിന്ന് ഡിവൈഎഫ്ഐ പ്രതിഷേധത്തെത്തുടർന്ന് പുരാവസ്തു ഗവേഷകൻ പിന്മാറിയിരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
