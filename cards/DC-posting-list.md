@@ -1086,3 +1086,89 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 06:04 — 2026-12-16
+
+### 20261216-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-01.jpg
+
+Caption:
+```
+ഇന്ത്യ–യൂറോപ്യൻ യൂണിയൻ സ്വതന്ത്ര വ്യാപാര കരാർ ഇന്ന് ബ്രസൽസിൽ ഒപ്പുവയ്ക്കും
+
+പ്രധാനമന്ത്രി മോദിയും ഉർസുല വോൺ ഡെർ ലെയനും ചേർന്ന് ഒപ്പിടും; ഇന്ത്യയുടെ 99 ശതമാനത്തിലേറെ കയറ്റുമതിക്കും മുൻഗണനാ പ്രവേശനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261216-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-02.jpg
+
+Caption:
+```
+സിഎംആർഎൽ–എക്സാലോജിക് കേസ്: മൂന്ന് ഉദ്യോഗസ്ഥർക്ക് ഇഡി അറസ്റ്റിൽനിന്ന് ഹൈക്കോടതിയുടെ ഇടക്കാല സംരക്ഷണം
+
+വ്യാഴാഴ്ച ചോദ്യം ചെയ്യലിന് ഹാജരാകണം; മുൻകൂർ ജാമ്യഹർജികൾ 18-ന് വീണ്ടും പരിഗണിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261216-03
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-03.jpg
+
+Caption:
+```
+തീർഥാടകരോട് മര്യാദയോടെ പെരുമാറണമെന്ന് ശബരിമലയിലെ പൊലീസിന് ദേവസ്വം മന്ത്രിയുടെ കർശന നിർദേശം
+
+മോശം പെരുമാറ്റം അനുവദിക്കില്ല; ദർശനം ബുക്ക് ചെയ്തവർക്കു മാത്രമെന്ന് ദേവസ്വം ബോർഡ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261216-07
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-07.jpg
+
+Caption:
+```
+റഷ്യ–ഉക്രൈൻ: ഇരുഭാഗത്തുനിന്നും 500 വീതം യുദ്ധത്തടവുകാരെ കൈമാറി; യുദ്ധത്തിലെ ഏറ്റവും വലിയ കൈമാറ്റത്തിന് തുടക്കം
+
+ബെലാറൂസ് അതിർത്തിയിൽ ആദ്യഘട്ടം പൂർത്തിയായി; ഇന്ന് രണ്ടാംഘട്ടം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261216-09
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-09.jpg
+
+Caption:
+```
+എഐ സുരക്ഷാ സംവിധാനം ഷി ജിൻപിങ്ങുമായി ചർച്ച ചെയ്യുന്നുവെന്ന് ട്രംപ്; ചൈന സമ്മതിച്ചാൽ മാത്രം നിയന്ത്രണം
+
+ജി20 ഉച്ചകോടിയിൽ ഇരുനേതാക്കളുടെയും നാലാം കൂടിക്കാഴ്ച; ചർച്ചകൾ സ്തംഭിച്ചെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261216-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-21.jpg
+
+Caption:
+```
+ഐഎഫ്എഫ്കെ ആറാം ദിനം: 'ഫ്യോർഡ്', 'ഹോപ്', 'സെൽവി' ഉൾപ്പെടെ ചിത്രങ്ങൾ
+
+'പടയാത്ര'യുടെ പ്രദർശനം ശ്രീ പത്മനാഭ തിയറ്ററിൽ രാവിലെ 11.15-ന്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+```
