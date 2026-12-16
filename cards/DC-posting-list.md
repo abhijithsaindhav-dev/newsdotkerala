@@ -1196,3 +1196,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-16 12:04
+
+### 20261216-28
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-28.jpg
+
+തലസ്ഥാനത്തെ വെള്ളക്കെട്ടിന് ശാശ്വത പരിഹാരം: സമഗ്ര ഡ്രെയിനേജ് പദ്ധതി വേണമെന്ന് മുഖ്യമന്ത്രി
+
+പദ്ധതി തയ്യാറാക്കിയാൽ സർക്കാർ ആവശ്യമായ സാമ്പത്തിക സഹായം നൽകുമെന്ന് വി.ഡി. സതീശൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261216-29
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-29.jpg
+
+ശബരിമലയിൽ അരവണ വിൽപ്പന 62 കോടി കടന്നു; ഒരാൾക്ക് 30 ടിൻ മാത്രം
+
+വീണ്ടും നിയന്ത്രണം കടുപ്പിച്ച് ദേവസ്വം ബോർഡ്; ഉയർന്ന വരുമാനം മുൻവർഷത്തേക്കാൾ ആറു കോടി അധികം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
