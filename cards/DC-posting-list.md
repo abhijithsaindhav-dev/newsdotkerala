@@ -1271,3 +1271,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-16 21:04
+
+### 20261216-44
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-44.jpg
+
+അട്ടപ്പാടിക്ക് സമഗ്ര വികസന പാക്കേജ്; മേൽനോട്ടം മുഖ്യമന്ത്രിയുടെ ഓഫീസിന്
+
+പോഷകാഹാരം, ആരോഗ്യം, റോഡ്, ഭൂമി വിതരണം തുടങ്ങിയവ ഉൾപ്പെടുന്ന പദ്ധതി ഉടൻ നടപ്പാക്കുമെന്ന് മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261216-45
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-45.jpg
+
+രോഹിത്തിന് 179; ശ്രീലങ്കയ്ക്കെതിരെ രണ്ടാം ഏകദിനത്തിൽ ഇന്ത്യ 397/8
+
+122 പന്തിൽ 16 ഫോറും 11 സിക്സും; ഗില്ലിനും ഇഷാൻ കിഷനും അർധ സെഞ്ചുറി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
