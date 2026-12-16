@@ -1244,3 +1244,30 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+
+## 2026-12-16 18:04
+
+### 20261216-40
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-40.jpg
+
+Caption:
+ശബരിമല: പണ്ടിത്താവളത്ത് ഒരു ഓഫ്റോഡ് ആംബുലൻസ് കൂടി; ഹൃദ്രോഗ ചികിത്സാ കേന്ദ്രത്തിന് വേഗം വേണമെന്ന് ഹൈക്കോടതി
+
+മുൻ സഹസ് കാർഡിയോളജി കേന്ദ്രത്തിന്റെ കെട്ടിടം ഉപയോഗിക്കാൻ ദേവസ്വം ബോർഡിന് നിർദേശം; ഹർജി 22-ന് വീണ്ടും പരിഗണിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261216-39
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-39.jpg
+
+Caption:
+ചീനാകുരി ഖനി ദുരന്തം: മരണം 18 ആയി; നാൽപതോളം തൊഴിലാളികൾ ഇപ്പോഴും കുടുങ്ങിക്കിടക്കുന്നു
+
+എട്ടു മൃതദേഹങ്ങൾ പുറത്തെടുത്തു; വിഷവാതകം രക്ഷാപ്രവർത്തനത്തിന് തടസ്സം, രണ്ടു കമ്പനി ജീവനക്കാർ അറസ്റ്റിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
