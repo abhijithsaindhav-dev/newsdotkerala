@@ -1172,3 +1172,27 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
 ```
+
+## 2026-12-16 09:04
+
+### 20261216-23
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-23.jpg
+
+വിദ്യ ബാലകൃഷ്ണൻ എംഎൽഎയെ സ്വകാര്യ ബസിൽ ഇറക്കിവിട്ടെന്ന പരാതി: നിയമോപദേശം തേടി പൊലീസ്
+
+ശുചിമുറി സൗകര്യത്തിന് ബസ് നിർത്താൻ ആവശ്യപ്പെട്ടപ്പോൾ ഇറക്കിവിട്ടെന്നാണ് പരാതി; ജീവനക്കാർ ആരോപണം നിഷേധിച്ചു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261216-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261216-24.jpg
+
+വെനസ്വേലയിൽ ചരിത്രത്തിലെ ഏറ്റവും വലിയ പൊതുമാപ്പ്: 1,200 പേർക്ക് മാപ്പ് നൽകി ഡെൽസി റോഡ്രിഗസ്
+
+ഇടക്കാല പ്രസിഡന്റ് പ്രഖ്യാപിച്ച മാപ്പ് 300-ലേറെ തടവുകാർക്ക് മോചനം നൽകും; ശേഷിക്കുന്നവർക്ക് പ്രൊബേഷൻ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
