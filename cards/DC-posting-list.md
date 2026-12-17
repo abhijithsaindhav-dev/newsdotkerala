@@ -1424,3 +1424,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-17 15:04
+
+### 20261217-33
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-33.jpg
+
+മെസി പരിപാടി കേസ്: റിപ്പോർട്ടർ ടിവി ഓഫീസിലും മുൻ കായികമന്ത്രി അബ്ദുറഹിമാന്റെ വീട്ടിലും ഇഡി റെയ്ഡ്
+
+കള്ളപ്പണം വെളുപ്പിക്കൽ അന്വേഷണത്തിന്റെ ഭാഗമായി സംസ്ഥാനത്ത് ഒൻപതിടത്താണ് എൻഫോഴ്‌സ്‌മെന്റ് ഡയറക്ടറേറ്റ് പരിശോധന നടത്തിയത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-37.jpg
+
+ഫിലിപ്പീൻസ് വൈസ് പ്രസിഡന്റ് സാറ ഡ്യൂട്ടേർട്ടെയെ ഇംപീച്ച്മെന്റ് വിചാരണയിൽ സെനറ്റ് കുറ്റക്കാരിയായി വിധിച്ചു
+
+പദവിയിൽനിന്ന് നീക്കി, പൊതുപദവികൾ വഹിക്കുന്നതിൽനിന്ന് സ്ഥിരമായി വിലക്കിയെന്ന് റിപ്പോർട്ടുകൾ; വോട്ടുനില സംബന്ധിച്ച് ചെറിയ വ്യത്യാസം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
