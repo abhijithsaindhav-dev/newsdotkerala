@@ -1295,3 +1295,84 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+
+## 2026-12-17 06:04 batch
+
+### 20261217-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-01.jpg
+
+Caption:
+
+ഗുരുവായൂർ ഫ്ലാറ്റ് സ്ഫോടനം: പ്രകൃതിവാതക ചോർച്ചയെന്ന് പിഎൻജിആർബി പ്രാഥമിക റിപ്പോർട്ട്
+
+അവസാന വാൽവ് ഇല്ലാതിരുന്നതും യോഗ്യതയില്ലാത്ത തൊഴിലാളികളും കാരണമായെന്ന് മന്ത്രി ചെന്നിത്തല; അന്തിമ റിപ്പോർട്ട് 30 ദിവസത്തിനകം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-12
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-12.jpg
+
+Caption:
+
+മോസ്കോയിലേക്കില്ലെന്ന് സെലൻസ്കി; ത്രിരാഷ്ട്ര കൂടിക്കാഴ്ചയും മുന്നണി മരവിപ്പിക്കലും നിർദേശിച്ചു
+
+'പുടിൻ കരാർ ആഗ്രഹിക്കുന്നു, സെലൻസ്കി ആഗ്രഹിക്കുന്നില്ല' എന്ന ട്രംപിന്റെ പ്രസ്താവന യുക്രൈൻ പ്രസിഡന്റ് തള്ളി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261217-17
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-17.jpg
+
+Caption:
+
+ബെംഗളൂരു ഏകദിനത്തിൽ ഇന്ത്യക്ക് 96 റൺസ് ജയം; പരമ്പര 1–1
+
+രോഹിത് ശർമ 179 (122 പന്ത്); വെല്ലലാഗെയുടെ 94 പാഴായി; നിർണായക മൂന്നാം മത്സരം ശനിയാഴ്ച അഹമ്മദാബാദിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+### 20261217-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-02.jpg
+
+Caption:
+
+തിരുവനന്തപുരം മൃഗശാല മാറ്റാനുള്ള നീക്കത്തിൽ ഉറച്ച് മുഖ്യമന്ത്രി; എതിർപ്പുമായി സിപിഎം
+
+ഭൂമി വിൽക്കാൻ പദ്ധതിയില്ലെന്ന് സതീശൻ; റിയൽ എസ്റ്റേറ്റ് താൽപര്യമെന്ന് ഇടതുപക്ഷത്തിന്റെ ആരോപണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-16
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-16.jpg
+
+Caption:
+
+മോഹൻലാലിന്റെ 'അതിമനോഹര'ത്തിന് യു/എ 16+ സർട്ടിഫിക്കറ്റ്; ദൈർഘ്യം ഏകദേശം 179 മിനിറ്റ്
+
+തരുൺ മൂർത്തി ചിത്രം ഡിസംബർ 24-ന് ലോകമെങ്ങും തിയറ്ററുകളിൽ; ട്രെയിലർ 17-ന് എത്തുമെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261217-19
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-19.jpg
+
+Caption:
+
+ഐഎഫ്എഫ്കെ ഏഴാം ദിനം: 77 ചിത്രങ്ങൾ; വനിതാ സംവിധായകരുടെ 24 ചിത്രങ്ങൾ
+
+ആറാം ദിനത്തിൽ ജോസഫീൻ, ഷെയർ ഓഫ് സാൻഡ്സ് എന്നിവയുടെ പ്രദർശനത്തിൽ മാറ്റം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
