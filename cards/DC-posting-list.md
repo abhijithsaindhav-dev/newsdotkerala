@@ -1448,3 +1448,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-17 18:04
+
+### 20261217-41
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-41.jpg
+
+ഇന്ത്യ–ബെൽജിയം ബന്ധം തന്ത്രപ്രധാന പങ്കാളിത്തത്തിലേക്ക്; മോദി–ഡി വെവർ ചർച്ച
+
+വ്യാപാരം, പ്രതിരോധം, ഊർജം, ഭീകരവിരുദ്ധ സഹകരണം എന്നിവയിൽ ധാരണ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261217-40
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-40.jpg
+
+ആസം ഖാന്റെ ശിക്ഷ സ്റ്റേ ചെയ്യാതെ സുപ്രീം കോടതി; ഹൈക്കോടതി ജനുവരിയോടെ തീർപ്പാക്കണം
+
+ഇരട്ട പാൻ കാർഡ് കേസിലെ ശിക്ഷയ്ക്കെതിരായ ഹർജിയിൽ ഇടപെടാൻ കോടതി വിസമ്മതിച്ചു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
