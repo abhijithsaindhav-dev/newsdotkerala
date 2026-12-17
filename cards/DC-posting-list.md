@@ -1376,3 +1376,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+
+## 2026-12-17 09:04
+
+### 20261217-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-21.jpg
+
+ടി.പി. ചന്ദ്രശേഖരൻ വധക്കേസ്: പ്രതികളുടെ ജാമ്യാപേക്ഷയെ സുപ്രീം കോടതിയിൽ ശക്തമായി എതിർക്കാൻ സംസ്ഥാന സർക്കാർ
+
+കെ.എം. നടരാജ് സർക്കാരിനായി ഹാജരാകും; 13 വർഷം ജയിലിൽ കഴിഞ്ഞെന്ന് പ്രതികൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-22.jpg
+
+ജിബൂട്ടി തീരത്ത് ടാങ്കർ കപ്പൽ ആക്രമണത്തിൽ മുങ്ങി; നാലു ജീവനക്കാരെ കാണാനില്ല
+
+സൗദിയിലെ ജസാനിൽ വൈദ്യുതി നിലയത്തിനു നേരെയും ആക്രമണം; ഹൂതികളെന്ന് സൂചന
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
