@@ -1400,3 +1400,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 2026-12-17 12:04
+
+### 20261217-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-28.jpg
+
+ശബരിമല വെർച്വൽ ക്യൂ: ഒരേ ഐപി വിലാസത്തിൽ നിരവധി ബുക്കിങ്; ക്രമക്കേടെന്ന് എസ്ഐടി ഇടക്കാല റിപ്പോർട്ട്
+
+നാലു സംസ്ഥാനങ്ങളിലെ ട്രാവൽ ഏജൻസികൾ സോഫ്റ്റ്‌വെയറിലെ പഴുതുകൾ ഉപയോഗിച്ചെന്ന് ഹൈക്കോടതിയിൽ റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-29.jpg
+
+പരിസ്ഥിതിക്കു ദോഷകരമായ പദ്ധതികൾ അനുവദിക്കില്ലെന്ന് മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ
+
+മനോരമ ന്യൂസ് ന്യൂസ്മേക്കർ വേദിയിലാണ് പ്രഖ്യാപനം; തീരുമാനങ്ങൾ പാരിസ്ഥിതിക പരിഗണനയിലായിരിക്കുമെന്ന് മുഖ്യമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
