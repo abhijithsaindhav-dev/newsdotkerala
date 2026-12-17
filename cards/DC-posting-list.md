@@ -1472,3 +1472,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## Batch 21:04 (D 2026-12-17)
+
+### 20261217-44
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-44.jpg
+
+ട്രാൻസ് സ്ത്രീക്കെതിരായ ബലാത്സംഗക്കേസ്: പൊലീസ് ഉദ്യോഗസ്ഥന്റെ മുൻകൂർ ജാമ്യം ഹൈക്കോടതി തള്ളി
+
+നിയമപരമായി സ്ത്രീയായി അംഗീകരിക്കപ്പെട്ട ട്രാൻസ് സ്ത്രീക്കെതിരായ കുറ്റകൃത്യത്തിനും ബിഎൻഎസ് ബലാത്സംഗ വകുപ്പ് ബാധകമെന്ന് കോടതി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261217-46
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261217-46.jpg
+
+ഹോർമുസിൽ രണ്ടു ടാങ്കറുകൾ കടൽക്കുഴിബോംബിൽ തട്ടി തീപിടിച്ചെന്ന് ഇറാൻ; സ്ഥിരീകരണമില്ല
+
+'പുതിയ നിയന്ത്രണ ഘട്ട'ത്തിന്റെ ഭാഗമെന്ന് റെവല്യൂഷണറി ഗാർഡ്; യുഎസ് സെൻട്രൽ കമാൻഡ് മുൻപ് സമാന അവകാശവാദങ്ങൾ തള്ളിയിരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
