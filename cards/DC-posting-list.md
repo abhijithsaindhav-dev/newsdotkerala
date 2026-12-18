@@ -1623,3 +1623,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-18 15:04
+
+### 20261218-40
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-40.jpg
+
+ചീനാകുരി ഖനി ദുരന്തം: മരണം 42 ആയി; ഇരുപതോളം തൊഴിലാളികൾ ഇപ്പോഴും കുടുങ്ങിക്കിടക്കുന്നതായി ആശങ്ക
+
+ഖനി ഉടമകൾ ഒൻപതു മൃതദേഹങ്ങൾ കൂടി കണ്ടെത്തിയെന്ന് അറിയിച്ചു; മൂന്ന് ഉദ്യോഗസ്ഥർ അറസ്റ്റിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261218-42
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-42.jpg
+
+എപ്സ്റ്റീൻ ഫയൽ ബിൽ നിയമമായി: ട്രംപിന്റെ വീറ്റോ ഹൗസും സെനറ്റും തള്ളി
+
+ഹൗസ് 415–5, സെനറ്റ് 98–1 വോട്ടിനാണ് വീറ്റോ മറികടന്നത്; രണ്ടാം ടേമിലെ ആദ്യ വീറ്റോ തള്ളൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
