@@ -1671,3 +1671,16 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-18 21:04
+
+- 20261218-50: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-50.jpg
+
+31-ാമത് ഐഎഫ്എഫ്കെയ്ക്ക് കൊടിയിറക്കം: ബ്രസീലിയൻ ചിത്രം 'ഗുഗൂസ് വേൾഡി'ന് സുവർണ ചകോരം
+
+നിശാഗന്ധിയിലെ സമാപന ചടങ്ങിൽ പുരസ്കാരങ്ങൾ പ്രഖ്യാപിച്ചു; മലയാള ചിത്രം 'ചെവിട്ടോർമ'യ്ക്കും തമിഴ് ചിത്രം 'സെൽവി'ക്കും ഒന്നിലേറെ പുരസ്കാരങ്ങൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
