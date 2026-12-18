@@ -1571,3 +1571,30 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 
+
+
+## Batch 09:04 (2026-12-18)
+
+### 20261218-27
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-27.jpg
+
+Caption:
+സപ്ലൈകോയെ പ്രൊഫഷണൽ മാനേജ്മെന്റിലുള്ള ലാഭകരമായ സ്ഥാപനമാക്കും: മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ
+
+വിപണി ഇടപെടലിലൂടെ വിലക്കയറ്റം പിടിച്ചുനിർത്താനായെന്നും മുഖ്യമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261218-28
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-28.jpg
+
+Caption:
+ചീനാകുരി ഖനി ദുരന്തം: 18 മൃതദേഹങ്ങൾ കൂടി കണ്ടെത്തി, മരണം 36 ആയി
+
+തിരച്ചിൽ തുടരുന്നു; തിരക്കിട്ടുള്ള രക്ഷാപ്രവർത്തനം അരുതെന്ന് ഖനി വിദഗ്ധൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
