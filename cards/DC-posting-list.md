@@ -1496,3 +1496,78 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 2026-12-18 06:04 (morning edition; IG_TOKEN not set)
+
+### 20261218-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-01.jpg
+
+Caption:
+ശബരിമലയിൽ തിരക്ക് നിയന്ത്രണാതീതം: ദർശനത്തിന് പത്തു മണിക്കൂറിലേറെ കാത്തിരിപ്പ്; നടപ്പന്തലിൽ ബാരിക്കേഡ് ചാടിക്കടന്ന് തീർഥാടകർ
+
+പ്രതിദിനം ഒരു ലക്ഷത്തോളം പേർ എത്തുന്നു; സ്പോട്ട് ബുക്കിങ് 19,000 ആയി പരിമിതപ്പെടുത്തി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261218-08
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-08.jpg
+
+Caption:
+ബ്രസൽസിൽ മോദി–സെലൻസ്കി കൂടിക്കാഴ്ച; ഇന്ത്യ സന്ദർശിക്കാൻ യുക്രെയ്ൻ പ്രസിഡന്റിന് ക്ഷണം
+
+ഈ വർഷത്തെ രണ്ടാമത്തെ കൂടിക്കാഴ്ച; സമാധാന ശ്രമങ്ങളിൽ ഇന്ത്യയുടെ നിലപാട് ന്യായമെന്ന് സെലൻസ്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261218-14
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-14.jpg
+
+Caption:
+സാറ ഡ്യൂട്ടേർട്ടെയുടെ ശിക്ഷാവിധി: ഭരണഘടന വിജയിച്ചെന്ന് മാർക്കോസ്; സഹോദരി ഇമീ മാർക്കോസ് കുറ്റക്കാരിയാക്കുന്നതിനെ എതിർത്തു
+
+15–4 വോട്ടിന് ശിക്ഷ; പകരക്കാരനെ പ്രസിഡന്റ് കോൺഗ്രസ് അംഗങ്ങളിൽനിന്ന് നാമനിർദേശം ചെയ്യണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261218-19
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-19.jpg
+
+Caption:
+മോഹൻലാലിന്റെ 'അതിമനോഹര'ത്തിന്റെ ട്രെയിലർ പുറത്ത്; ചിത്രം ക്രിസ്മസ് തലേന്ന് തിയേറ്ററുകളിൽ
+
+തരുൺ മൂർത്തി ഒരുക്കുന്ന പൊലീസ് ചിത്രത്തിൽ മോഹൻലാൽ എസ്ഐ ലവലജൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261218-24
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-24.jpg
+
+Caption:
+ഐഎഫ്എഫ്കെയ്ക്ക് ഇന്ന് സമാപനം: ഒൻപത് പുരസ്കാരങ്ങൾ, 20 ലക്ഷം രൂപയുടെ സുവർണ ചകോരം
+
+വൈകിട്ട് ആറിന് നിശാഗന്ധിയിൽ ചടങ്ങ്; മുഖ്യമന്ത്രി ഉദ്ഘാടനം ചെയ്യും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+
+### 20261218-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-02.jpg
+
+Caption:
+മെസി പരിപാടി കേസ്: ഇഡി റെയ്ഡിനു പിന്നിൽ മുഖ്യമന്ത്രിയെന്ന് മുൻ മന്ത്രി അബ്ദുറഹിമാൻ; രാഷ്ട്രീയ പ്രേരിതമെന്ന് ആരോപണം
+
+ഒൻപത് കേന്ദ്രങ്ങളിലായിരുന്നു വ്യാഴാഴ്ച പരിശോധന; ആരോപണങ്ങൾ നിഷേധിച്ച് മുൻ കായികമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
