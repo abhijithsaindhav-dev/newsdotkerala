@@ -1598,3 +1598,28 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## 2026-12-18 12:04
+
+### 20261218-34
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-34.jpg
+
+ശബരിമലയിൽ സ്പോട്ട് ബുക്കിങ് പ്രതിദിനം 19,000 ആയി നിയന്ത്രിച്ചു; തിരക്ക് വിലയിരുത്താൻ മുഖ്യമന്ത്രിയുടെ അവലോകന യോഗം
+
+വെർച്വൽ ക്യൂ സ്ലോട്ടിൽ മാത്രം എത്തണമെന്ന് തീർഥാടകരോട് ദേവസ്വം ബോർഡ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261218-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-36.jpg
+
+വൈദ്യുതാഘാത മരണം തടയാൻ സ്വീകരിച്ച നടപടികൾ അറിയിക്കണം: കെഎസ്ഇബിയോട് ഹൈക്കോടതി
+
+2022–2025 കാലത്ത് 239 വൈദ്യുതാഘാത മരണമെന്ന് ഹർജിക്കാരൻ; ഹർജി സ്വമേധയാ കേസിനൊപ്പം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
