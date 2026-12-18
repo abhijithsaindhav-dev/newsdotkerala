@@ -1647,3 +1647,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-18 18:04
+
+### 20261218-45
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-45.jpg
+
+മാനസികാരോഗ്യ കേന്ദ്രങ്ങളുടെ പേര് 'ആർഐഎംബിഎസ്' എന്നാക്കണമെന്ന് ഹൈക്കോടതി
+
+പുതിയ വിജ്ഞാപനം പുറപ്പെടുവിച്ച് ഡിസംബർ 23-ന് കോടതിയിൽ സമർപ്പിക്കാൻ സർക്കാരിന് നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261218-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261218-47.jpg
+
+ക്രിമിയ പാലത്തിനു നേരെ വീണ്ടും ആക്രമണം; ഗതാഗതം നിർത്തിവച്ചു
+
+മൂന്നു ദിവസത്തിനിടെ മൂന്നാമത്തെ ആക്രമണമെന്ന് റിപ്പോർട്ട്; യുക്രെയ്ൻ ഏറ്റെടുത്തിട്ടില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
