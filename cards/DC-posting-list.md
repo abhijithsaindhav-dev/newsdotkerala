@@ -1868,3 +1868,30 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 21:04 batch (IG_TOKEN not set; post manually)
+
+### 20261219-47
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-47.jpg
+
+Caption:
+സൗദിയിലെ ജസാനിൽ വൈദ്യുതി നിലയങ്ങൾ ആക്രമിച്ചെന്ന് ഹൂതികൾ; ഒരു ആക്രമണം സ്ഥിരീകരിച്ച് സൗദി
+
+വിതരണ കേന്ദ്രത്തിൽ പ്രൊജക്റ്റൈൽ പതിച്ച് ട്രാൻസ്ഫോർമറിന് തീപിടിച്ചു; മറ്റ് അവകാശവാദങ്ങൾക്ക് സ്ഥിരീകരണമില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261219-48
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-48.jpg
+
+Caption:
+യുണൈറ്റഡ് ഹെൽത്ത്കെയർ സിഇഒ വധം: ലൂയി മാൻജിയോണിക്ക് 35 വർഷത്തിലേറെ തടവ്
+
+ജീവപര്യന്തം ആവശ്യപ്പെട്ട പ്രോസിക്യൂഷൻ വാദം ജഡ്ജി തള്ളി; സംസ്ഥാന കോടതിയിലെ കൊലക്കേസ് വിചാരണ ബാക്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
