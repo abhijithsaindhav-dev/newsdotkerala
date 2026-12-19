@@ -1844,3 +1844,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## Run 18:04 (IG_TOKEN not set)
+
+### 20261219-43
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-43.jpg
+
+മദ്യനയം: കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ മുഖ്യമന്ത്രിയും വി.എം. സുധീരനും തമ്മിൽ വാക്പോര്
+
+പാർട്ടിയിൽ ചർച്ച ചെയ്ത ശേഷം വേണമായിരുന്നു യുഡിഎഫിൽ എന്ന് സുധീരൻ; അത്തരം കീഴ്‌വഴക്കമില്ലെന്ന് സതീശൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261219-45
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-45.jpg
+
+വ്യാപാരക്കമ്മി പരിഹരിച്ചില്ലെങ്കിൽ ദക്ഷിണ കൊറിയയിൽനിന്ന് സൈന്യത്തെ പിൻവലിക്കുമെന്ന് ട്രംപ്
+
+മാർ-എ-ലാഗോയിൽ പ്രസിഡന്റ് ലീ ജെ മ്യുങ്ങുമായുള്ള കൂടിക്കാഴ്ചയിലാണ് പ്രഖ്യാപനം; പ്രതിരോധച്ചെലവ് കൂട്ടുമെന്ന് ലീ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
