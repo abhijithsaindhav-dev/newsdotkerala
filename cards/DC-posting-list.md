@@ -1771,3 +1771,28 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+
+## 2026-12-19 09:04
+
+### 20261219-25
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-25.jpg
+
+സിനിമാ നിർമാണ സബ്സിഡി ഉയർത്താൻ സർക്കാർ; വിദേശത്ത് ചിത്രം പ്രദർശിപ്പിക്കാൻ യാത്രാ സഹായവും പരിഗണനയിൽ
+
+നിലവിൽ അഞ്ചു ലക്ഷം രൂപയുള്ള സബ്സിഡി കൂട്ടാനാണ് ആലോചനയെന്ന് സാംസ്കാരിക–ടൂറിസം മന്ത്രി പി.സി. വിഷ്ണുനാഥ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261219-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-28.jpg
+
+പൊതുമേഖലാ ബാങ്കുകളിലെ വിദേശ നിക്ഷേപ പരിധി 49 ശതമാനമാക്കാൻ ബിൽ; ശീതകാല സമ്മേളനത്തിൽ അവതരിപ്പിക്കുമെന്ന് റിപ്പോർട്ട്
+
+നിലവിലെ 20 ശതമാനം പരിധി ഉയർത്തും; ഓരോ ബാങ്ക് ബോർഡിലും ഒരു വനിതാ ഡയറക്ടർ നിർബന്ധമാക്കാനും നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
