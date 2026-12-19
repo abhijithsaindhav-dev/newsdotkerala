@@ -1820,3 +1820,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-19 15:04
+
+### 20261219-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-37.jpg
+
+ശബരിമലയിൽ 28 കിലോമീറ്റർ വാഹനക്കുരുക്ക്; പതിനെട്ടാംപടിയിൽ 14 മണിക്കൂർ വരെ കാത്തിരിപ്പ്
+
+വെള്ളിയാഴ്ച ഒരു ലക്ഷത്തോളം തീർഥാടകരെത്തി; ബുക്കിങ് ഇല്ലാത്തവരെ കടത്തിവിടരുതെന്ന് നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261219-38
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-38.jpg
+
+മാധ്യമം സമരം: കെയുഡബ്ല്യുജെ സംസ്ഥാന സമ്മേളനത്തിൽ മുഖ്യമന്ത്രിയും യൂണിയൻ പ്രസിഡന്റും തമ്മിൽ വാഗ്വാദം
+
+സമരം 108 ദിവസം പിന്നിട്ടു; മൂന്നുതവണ ഇടപെട്ടെന്ന് വി.ഡി. സതീശൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
