@@ -1796,3 +1796,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Business
+
+## 12:04 batch
+
+### 20261219-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-30.jpg
+
+കേരള കോൺഗ്രസ് ചെയർമാൻ പി.ജെ. ജോസഫിന് കാബിനറ്റ് റാങ്ക് ലഭിച്ചേക്കും; ബോർഡ്, കോർപറേഷൻ അധ്യക്ഷ പദവികൾ യുഡിഎഫ് അന്തിമമാക്കുന്നു
+
+കാർഷിക മേഖലയുമായി ബന്ധപ്പെട്ട പദവിയാണ് പരിഗണനയിലെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261219-32
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-32.jpg
+
+ലെബനനിൽനിന്ന് യുനിഫിൽ ഘട്ടംഘട്ടമായി പിൻവാങ്ങും; പ്രമേയം യുഎൻ രക്ഷാസമിതി പാസാക്കി
+
+13 രാജ്യങ്ങൾ അനുകൂലിച്ചു; റഷ്യയും ചൈനയും വിട്ടുനിന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
