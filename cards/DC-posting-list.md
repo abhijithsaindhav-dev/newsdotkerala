@@ -1684,3 +1684,90 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+
+
+## 06:04 batch (2026-12-19) — IG_TOKEN not set, post manually
+
+### 20261219-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-01.jpg
+
+Caption:
+```
+ശബരിമലയിൽ തിരക്ക് തുടരുന്നു: നിലയ്ക്കലിൽ ആയിരങ്ങൾ കുടുങ്ങി; വ്യാഴാഴ്ച ദർശനം നടത്തിയത് 87,063 പേർ
+
+നിലയ്ക്കലിലും ചെങ്ങന്നൂരിലും സ്പോട്ട് ബുക്കിങ് നിർത്തി; മണ്ഡലപൂജ 27-ന്, മുഖ്യമന്ത്രി അവലോകന യോഗത്തിൽ പങ്കെടുക്കുമെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261219-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-02.jpg
+
+Caption:
+```
+ഐഎഫ്എഫ്കെയ്ക്ക് തിരുവനന്തപുരത്ത് സ്ഥിരം വേദി; കൊച്ചിയിൽ ജെ.സി. ഡാനിയേൽ ഫിലിം സിറ്റിയെന്ന് മുഖ്യമന്ത്രി
+
+സമാപന ചടങ്ങിൽ ചലച്ചിത്ര വികസന കോർപറേഷന്റെ നിർമാണ സബ്സിഡി ഇരട്ടിയാക്കുമെന്നും പ്രഖ്യാപനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #IFFK #IFFK2026
+```
+
+### 20261219-07
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-07.jpg
+
+Caption:
+```
+പ്രധാനമന്ത്രിക്കെതിരായ പരാമർശം: പവൻ ഖേരയുടെ ഹർജി സുപ്രീം കോടതി തള്ളി; വിചാരണ എട്ടു മാസത്തിനകം
+
+ക്രിമിനൽ നടപടികളിൽ ഇടപെടാൻ വിസമ്മതിച്ച് ജസ്റ്റിസ് നരസിംഹ ഉൾപ്പെട്ട ബെഞ്ച്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261219-13
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-13.jpg
+
+Caption:
+```
+സ്വർണവില പവന് 200 രൂപ കുറഞ്ഞ് 93,400 രൂപയായെന്ന് റിപ്പോർട്ട്; എംസിഎക്സിലും ഇടിവ്
+
+ഗ്രാമിന് 11,675 രൂപ; ഫെബ്രുവരി ഡെലിവറി ഫ്യൂച്ചേഴ്സ് 10 ഗ്രാമിന് 1,25,800 രൂപയായി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+```
+
+### 20261219-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-21.jpg
+
+Caption:
+```
+2027 ജനുവരി ഒന്നു മുതൽ യുഎഇയിൽ പുതിയ നിയമങ്ങൾ: 15 വയസ്സിൽ താഴെയുള്ളവർക്ക് സമൂഹമാധ്യമ വിലക്ക്, വാഹന പരിധി
+
+ഒരാൾക്ക് അഞ്ചു വാഹനങ്ങൾ വരെ, ഒൻപതു മണിക്കൂറിലേറെ തുടർച്ചയായി ഡ്രൈവിങ് പാടില്ല; ഇ–സ്കൂട്ടറിന് പെർമിറ്റ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+```
+
+### 20261219-16
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261219-16.jpg
+
+Caption:
+```
+ഫ്രാൻസിൽ 2027-ലെ ബജറ്റ് പാസായി; ലെകോർനു സർക്കാർ അവിശ്വാസ പ്രമേയങ്ങളെ അതിജീവിച്ചു
+
+ഭരണഘടനാ കൗൺസിലിന്റെ പരിശോധനയ്ക്കു ശേഷമേ ബജറ്റ് നിയമമാകൂ; തീവ്ര വലതുപക്ഷ പാർട്ടിക്ക് നൽകിയ വിട്ടുവീഴ്ചകൾ വിമർശിക്കപ്പെടുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
