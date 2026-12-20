@@ -1895,3 +1895,71 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 
+
+## 2026-12-20 06:04
+
+### 20261220-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-01.jpg
+
+ശബരിമല പ്രതിസന്ധി: മുഖ്യമന്ത്രി നേരിട്ട് ഇടപെടണമെന്ന് പിണറായി; ബുക്ക് ചെയ്യാത്തവർക്ക് പ്രവേശനമില്ലെന്ന് ദേവസ്വം മന്ത്രി
+
+ലഹ മുതൽ എരുമേലി വരെ വാഹനക്കുരുക്കും 10 മണിക്കൂറിലേറെ നീളുന്ന ക്യൂവും ചൂണ്ടിക്കാട്ടിയാണ് പ്രതിപക്ഷ നേതാവിന്റെ ആവശ്യം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261220-06
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-06.jpg
+
+ഗില്ലിനും കോഹ്‌ലിക്കും സെഞ്ചുറി; ശ്രീലങ്കയെ ഒൻപതു വിക്കറ്റിന് തോൽപിച്ച് ഇന്ത്യയ്ക്ക് ഏകദിന പരമ്പര (2-1)
+
+ഗിൽ 172*, കോഹ്‌ലി 107*; രണ്ടാം വിക്കറ്റിൽ 273 റൺസിന്റെ പുറത്താകാത്ത കൂട്ടുകെട്ട്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+### 20261220-07
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-07.jpg
+
+ഇസ്രയേൽ വിദേശകാര്യ മന്ത്രി ലാപിഡിന്റെ യുഎഇ സന്ദർശനം 'ശുഭസൂചന'യെന്ന് അൻവർ ഗർഗാഷ്
+
+പുതിയ സർക്കാർ അധികാരമേറ്റ ശേഷമുള്ള ആദ്യ വിദേശയാത്രയ്ക്ക് യുഎഇയെ തിരഞ്ഞെടുത്തു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261220-12
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-12.jpg
+
+മോഹൻലാലിന്റെ 'അതിമനോഹരം' അഡ്വാൻസ് ബുക്കിങ്ങിൽ രണ്ടു കോടി പിന്നിട്ടു; റിലീസ് ഡിസംബർ 24-ന്
+
+തരുൺ മൂർത്തി ചിത്രത്തിന്റെ ബുക്കിങ് വ്യാഴാഴ്ച വൈകിട്ട് തുടങ്ങി; കേരളത്തിൽനിന്നാണ് ഭൂരിഭാഗവും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261220-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-02.jpg
+
+ശബരിമല: ഇടുക്കി വനപാതയിലൂടെ എത്തിയത് 8,000-ലേറെ പേർ; അനുവദനീയ പരിധി 2,000
+
+ശേഷിക്കപ്പുറമാണ് തിരക്കെന്ന് എഡിജിപി; നിലയ്ക്കലും പമ്പയും രാവിലെ ഒൻപതോടെ നിറഞ്ഞു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261220-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-03.jpg
+
+പാർലമെന്റിന്റെ ശീതകാല സമ്മേളനം നാളെ തുടങ്ങും; 30 വരെ
+
+സമ്മേളന കാലയളവ് ചുരുക്കമെന്ന വിമർശനവുമായി കോൺഗ്രസ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
