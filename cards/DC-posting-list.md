@@ -1963,3 +1963,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 09:04 batch
+
+### 20261220-21
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-21.jpg
+
+ബോംബ് ഭീഷണിക്കിടെ ദിൽജിത് ദോസഞ്ജിന്റെ കൊൽക്കത്ത സംഗീതപരിപാടി; സോൾട്ട് ലേക്ക് സ്റ്റേഡിയത്തിൽ 3,500 സുരക്ഷാ ഉദ്യോഗസ്ഥർ
+
+പരിപാടി റദ്ദാക്കിയില്ലെങ്കിൽ സ്ഫോടനം ഉണ്ടാകുമെന്ന ഇ-മെയിൽ സന്ദേശങ്ങൾ ലഭിച്ചതിനു പിന്നാലെ കനത്ത സുരക്ഷയിലാണ് ശനിയാഴ്ച പരിപാടി നടന്നത്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261220-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-22.jpg
+
+കുടകിൽ നാലുപേരെ കൊന്ന കാട്ടാനയെ പിടികൂടി; ശരീരത്തിൽ വെടിയുണ്ട ഏറ്റ പാടുകൾ, അന്വേഷണത്തിന് ഉത്തരവ്
+
+21 മണിക്കൂർ നീണ്ട ദൗത്യത്തിനൊടുവിലാണ് ആനയെ പിടിച്ചത്; ഉണ്ടകളും പടക്കവും മൂലമുള്ള പരുക്കുകളെന്നു സംശയം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
