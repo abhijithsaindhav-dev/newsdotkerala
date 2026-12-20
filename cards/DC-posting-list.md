@@ -2035,3 +2035,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-20 18:04
+
+### 20261220-37
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-37.jpg
+
+Caption:
+ജിദ്ദയിലെ ഗ്യാസ് കമ്പനിക്കു നേരെ ഹൂതി ഡ്രോൺ ആക്രമണം; ചെങ്കടൽ തുറമുഖങ്ങൾ ലക്ഷ്യമിടുമെന്ന് ഭീഷണിക്കു പിന്നാലെ
+
+റാസ് ഈസ തുറമുഖത്തെ സഖ്യസേനാ ആക്രമണത്തിനു പിന്നാലെയാണ് ഹൂതികളുടെ തിരിച്ചടിയെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261220-38
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-38.jpg
+
+Caption:
+ചീനാകുരി ഖനി ദുരന്തം: 35 മൃതദേഹങ്ങൾ പുറത്തെടുത്തു, അറസ്റ്റ് എട്ടായി; കമ്പനി ഡയറക്ടർമാർ ഒളിവിൽ
+
+ഏഴു മൃതദേഹങ്ങൾ കൂടി ഖനിയിൽ കുടുങ്ങിക്കിടക്കുന്നു; സൈന്യത്തിന്റെ മുങ്ങൽ വിദഗ്ധരും രക്ഷാപ്രവർത്തനത്തിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
