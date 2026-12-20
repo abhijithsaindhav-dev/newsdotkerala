@@ -2061,3 +2061,28 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## 21:04 batch (2026-12-20)
+
+### 20261220-44
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-44.jpg
+
+കുവൈത്തിൽ സിം കാർഡിന് പരിധി: പ്രവാസികൾക്ക് ഒരു ഓപ്പറേറ്ററിൽ മൂന്ന്
+
+പൗരന്മാർക്ക് പത്ത്, സന്ദർശകർക്ക് രണ്ട്; തിരിച്ചറിയൽ പരിശോധനയും കർശനമാക്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261220-43
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-43.jpg
+
+ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ സൈബർ തട്ടിപ്പ്: 92.5 കോടി രൂപ ചോർത്തിയെന്ന് പുണെ പൊലീസ്
+
+ബിസിസിഐ ഉൾപ്പെടെയുള്ള അക്കൗണ്ടുകളിൽനിന്നാണ് പണം പോയത്; 1,100-ഓളം അക്കൗണ്ടുകളിലൂടെ കൈമാറ്റം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
