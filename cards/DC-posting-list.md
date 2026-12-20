@@ -2011,3 +2011,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-20 15:04
+
+### 20261220-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-29.jpg
+
+ലക്ഷദ്വീപിൽ ചരക്കുനീക്ക പ്രതിസന്ധി: ആൻഡ്രോത്തിൽ നിരോധനാജ്ഞ; കപ്പലുടമകളുടെ സമരം നാളെ മുതൽ
+
+ദ്വീപുകളിൽ അവശ്യസാധനക്ഷാമം രൂക്ഷം; ഹൈക്കോടതിയെ സമീപിക്കാനും ഉടമകൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261220-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-30.jpg
+
+തങ്ക അങ്കി ഘോഷയാത്ര 23-ന് ആറന്മുളയിൽനിന്ന്; 26-ന് സന്നിധാനത്ത്, മണ്ഡലപൂജ 27-ന്
+
+ഘോഷയാത്ര 26-ന് വൈകിട്ട് ആറിന് സന്നിധാനത്തെത്തും; ദീപാരാധന തങ്ക അങ്കി ചാർത്തി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
