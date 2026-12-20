@@ -1987,3 +1987,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 12:04 IST batch
+
+### 20261220-24
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-24.jpg
+
+മണ്ഡലപൂജ: ശബരിമലയിൽ 26, 27 തീയതികളിൽ സ്പോട്ട് ബുക്കിങ് ഇല്ല; ദർശനം 35,000 പേർക്ക്
+
+തിരക്ക് നിയന്ത്രിക്കാൻ കടുത്ത നടപടി; 25-ന് സ്പോട്ട് ബുക്കിങ്ങിനും നിയന്ത്രണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261220-25
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261220-25.jpg
+
+കേരളീയം ഉത്സവം രാജ്യത്തെ ഏറ്റവും വലിയ ഉത്സവമാക്കും: മുഖ്യമന്ത്രി സതീശൻ
+
+കോഴിക്കോട്ട് സംസ്ഥാന ഉത്സവം ഉദ്ഘാടനം ചെയ്തു; ആറായിരത്തോളം മത്സരാർഥികൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
