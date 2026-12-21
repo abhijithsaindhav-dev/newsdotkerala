@@ -2195,3 +2195,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 ```
+
+## 2026-12-21 12:04
+
+### 20261221-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-29.jpg
+
+ശബരിമല: സ്പോട്ട് ബുക്കിങ് മണിക്കൂർ സ്ലോട്ടുകളാക്കാൻ ഹൈക്കോടതിയെ സമീപിക്കാൻ സർക്കാർ; 500 അടിയന്തര വൊളന്റിയർമാർ
+
+പ്രതിദിനം 19,000 സ്പോട്ട് ബുക്കിങ് മണിക്കൂർ അടിസ്ഥാനത്തിൽ വിഭജിക്കാനാണ് നീക്കം; പമ്പയിലേക്കുള്ള വാഹനങ്ങൾ വീണ്ടും തടഞ്ഞു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261221-33
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-33.jpg
+
+ഗോപാൽഗഞ്ച് സംഘർഷം: ബംഗ്ലാദേശിൽ മരണം ഒൻപതായി, നൂറോളം പേർക്കു പരുക്ക്; ഹസീനയുടെ മടക്കത്തിൽ സുരക്ഷ കർശനം
+
+ഹസീന 12 പേർ കൊല്ലപ്പെട്ടെന്ന് അവകാശപ്പെട്ടു; അതിർത്തി സേനയിലെ സൈനിക ഉദ്യോഗസ്ഥർക്ക് അറസ്റ്റ് അധികാരം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
