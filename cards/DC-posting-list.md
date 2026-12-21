@@ -2167,3 +2167,31 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
 ```
 
+
+## Run 09:10
+
+### 20261221-21
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-21.jpg
+
+```
+വിഴിഞ്ഞം തുറമുഖ വികസനം: പുലിങ്കുടി ബീച്ചിലെ നിർമാണത്തിന് ഹൈക്കോടതിയുടെ അനുമതി
+
+അംഗീകൃത മാസ്റ്റർ പ്ലാൻ പ്രകാരമുള്ള രണ്ടും മൂന്നും ഘട്ട നിർമാണം തുടരാമെന്ന് കോടതി; പൊതുതാൽപര്യഹർജി തീർപ്പാക്കി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261221-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-22.jpg
+
+```
+താമരശ്ശേരി ചുരത്തിൽ മണിക്കൂറുകൾ നീണ്ട ഗതാഗതക്കുരുക്ക്; ക്രിസ്മസ്–പുതുവത്സര യാത്ര ദുഷ്കരമാകുമെന്ന ആശങ്ക
+
+കുടുങ്ങിയ കണ്ടെയ്നർ ലോറി ചുരത്തിൽ വാഹനങ്ങളെ മണിക്കൂറുകളോളം തടഞ്ഞു; ബദൽ റോഡുകൾ ഉപയോഗിക്കണമെന്ന് നിർദേശം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
