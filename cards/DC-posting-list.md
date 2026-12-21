@@ -2267,3 +2267,17 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## 2026-12-21 21:04
+
+### 20261221-50
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-50.jpg
+
+ശബരിമല: മകരവിളക്ക് സീസണിൽ ഡിസംബർ 30 മുതൽ സ്പോട്ട് ബുക്കിങ് ഇല്ല; ഇടക്കാല ഉത്തരവുമായി ഹൈക്കോടതി
+
+തിരക്ക് നിയന്ത്രണത്തിലെ വീഴ്ചകൾക്ക് പൊലീസ് ഉത്തരവാദിയെന്ന് കോടതി; വെർച്വൽ ക്യൂ സ്ലോട്ടുകൾ കൂട്ടാനും നിർദേശം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
