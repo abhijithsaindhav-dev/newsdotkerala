@@ -2219,3 +2219,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## Run 15:04
+
+### 20261221-36
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-36.jpg
+
+കണ്ടല ബാങ്ക്: സ്ഥിരനിക്ഷേപങ്ങൾ കാലാവധി ക്രമത്തിൽ തിരിച്ചുനൽകണമെന്ന് ഹൈക്കോടതി
+
+മുതിർന്ന പൗരന്മാരടക്കമുള്ള നിക്ഷേപകരുടെ ഹർജി തീർപ്പാക്കി; മുൻ വിധിയിലെ തിരിച്ചടവ് സംവിധാനം പാലിക്കാൻ നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261221-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-37.jpg
+
+റോഡ് സുരക്ഷാ ചട്ടങ്ങൾ മൂന്നു മാസത്തിനകം വിജ്ഞാപനം ചെയ്യണം; സംസ്ഥാനങ്ങൾക്കു സുപ്രീം കോടതി മുന്നറിയിപ്പ്
+
+പാലിച്ചില്ലെങ്കിൽ ചീഫ് സെക്രട്ടറിമാരെ വിളിച്ചുവരുത്തുമെന്നും കോടതിയലക്ഷ്യ നടപടിയുണ്ടാകുമെന്നും ബെഞ്ച്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
