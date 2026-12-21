@@ -2243,3 +2243,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-21 18:04
+
+### 20261221-41
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-41.jpg
+
+മെസി പരിപാടി കേസ്: അബ്ദുറഹിമാനെ അനിവാര്യമെങ്കിൽ മാത്രം അറസ്റ്റ് ചെയ്താൽ മതിയെന്ന് ഹൈക്കോടതി
+
+മുൻകൂർ ജാമ്യാപേക്ഷ ജനുവരി അഞ്ചിനു പരിഗണിക്കും; അറസ്റ്റിനു മുൻപ് ബിഎൻഎസ്എസ് 35(3) പ്രകാരം നോട്ടിസ് നൽകണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261221-42
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-42.jpg
+
+ഡൽഹി സംഗം വിഹാറിൽ ഡിടിസി ബസ് വാഹനങ്ങളിലേക്ക് പാഞ്ഞുകയറി ആറു മരണം; 30-ലേറെ പേർക്കു പരുക്ക്
+
+ഹംദർദ് ജംക്‌ഷനിലെ അപകടം; ബ്രേക്ക് തകരാറെന്ന് സംശയം, ഔദ്യോഗിക സ്ഥിരീകരണമില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
