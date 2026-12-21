@@ -2086,3 +2086,84 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Business
+
+## 2026-12-21 06:20 batch
+
+### 20261221-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-01.jpg
+
+```
+ശബരിമല: തീർഥാടകരുടെ സുരക്ഷയ്ക്ക് പൊലീസ് ശുപാർശകൾ നടപ്പാക്കാൻ ദേവസ്വം ബോർഡിനോട് ഹൈക്കോടതി
+
+ക്യൂവിൽ സിസിടിവി, കാത്തിരിപ്പ് 20 മിനിറ്റിലേറെയായാൽ അധിക ബസുകൾ ഉൾപ്പെടെയുള്ള നിർദേശങ്ങൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261221-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-03.jpg
+
+```
+പാർലമെന്റിന്റെ ശീതകാല സമ്മേളനത്തിന് ഇന്ന് തുടക്കം; ഏഴു സിറ്റിങ്, ആറു ബില്ലുകൾ
+
+എസ്ഐആർ, ആദിവാസി അവകാശം, ബാങ്കിങ് പരിഷ്കാരം എന്നിവയിൽ ചർച്ച വേണമെന്ന് പ്രതിപക്ഷം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261221-04
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-04.jpg
+
+```
+മദ്യനയം: യുഡിഎഫ് ഘടകകക്ഷി യോഗം ഇന്ന്; പിന്നാലെ പ്രഖ്യാപനം
+
+മുഖ്യമന്ത്രിയും എക്സൈസ് മന്ത്രിയും ചേർന്ന് പ്രഖ്യാപിക്കുമെന്ന് സൂചന; കോൺഗ്രസിൽ ഭിന്നത
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261221-09
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-09.jpg
+
+```
+ക്രിമിയ പാലത്തിന്റെ റെയിൽ ഭാഗത്തിനു നേരെ യുക്രെയ്ൻ മിസൈൽ ആക്രമണം; ഗതാഗതം നിലച്ചെന്ന് കീവ്
+
+ഇരുപതിലേറെ പ്രഹരമേറ്റെന്ന് യുക്രെയ്ൻ ജനറൽ സ്റ്റാഫ്; ഗുരുതര കേടുപാടില്ലെന്ന് റഷ്യൻ റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261221-18
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-18.jpg
+
+```
+'അതിമനോഹരം' ആദ്യ ദിന അഡ്വാൻസ് ബുക്കിങ്: കേരളത്തിൽ മാത്രം മൂന്ന്–നാല് കോടിയെന്ന് ട്രാക്കർമാർ
+
+തരുൺ മൂർത്തി–മോഹൻലാൽ ചിത്രം 24-ന് തിയറ്ററുകളിൽ; കണക്കുകൾ ട്രാക്കിങ് സൈറ്റുകൾക്കനുസരിച്ച് വ്യത്യസ്തം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+```
+
+### 20261221-19
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261221-19.jpg
+
+```
+ഐഎസ്എൽ: ഒഡിഷ എഫ്സി–ബ്ലാസ്റ്റേഴ്സ് ഗോൾരഹിത സമനില; കേരളം തോൽവിയറിയാതെ ഏഴു മത്സരം
+
+14 പോയിന്റുമായി ബ്ലാസ്റ്റേഴ്സ് ആറാം സ്ഥാനത്ത്; ഒഡിഷയുടെ തുടർച്ചയായ നാലു തോൽവിക്കു വിരാമം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+```
+
