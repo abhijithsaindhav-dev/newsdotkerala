@@ -2350,3 +2350,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-22 09:04
+
+### 20261222-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-22.jpg
+
+ശബരിമല സ്വർണക്കൊള്ള: എൻ. വാസു ഉൾപ്പെടെ നാലു പേരെ വിചാരണ ചെയ്യാൻ സർക്കാർ അനുമതി
+
+മുൻ ദേവസ്വം ബോർഡ് ഭാരവാഹികൾക്കെതിരെ അഴിമതി നിരോധന നിയമപ്രകാരം പ്രോസിക്യൂഷൻ അനുമതി; ഹൈക്കോടതിയെ അറിയിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-25
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-25.jpg
+
+ഇറാഖ് തീരത്ത് എണ്ണക്കപ്പലിനു നേരെ ഡ്രോൺ ആക്രമണം: 21 ഇന്ത്യൻ നാവികരും സുരക്ഷിതർ
+
+മാർഷൽ ഐലൻഡ്സ് പതാകയുള്ള എംടി എസ്എച്ച്ടി2-ൽ ആളപായമില്ലെന്ന് കേന്ദ്ര കപ്പൽ മന്ത്രി സർബാനന്ദ സോനോവാൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
