@@ -2403,3 +2403,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
 ```
+
+## 2026-12-22 15:04
+
+### 20261222-35
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-35.jpg
+
+ശബരിമലയിലെ തീർഥാടകരുടെ എണ്ണത്തിൽ തർക്കം: ആഭ്യന്തരമന്ത്രിയുടെയും ദേവസ്വം ബോർഡിന്റെയും കണക്കുകൾ തമ്മിൽ വൻ അന്തരം
+
+പ്രതിദിനം 30,000 മുതൽ 60,000 വരെ വ്യത്യാസം; ഹൈക്കോടതി പരിധി 90,000
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-37.jpg
+
+കുവൈത്തിലെ യുഎസ് പാട്രിയറ്റ് കേന്ദ്രത്തിനു നേരെ മിസൈലാക്രമണമെന്ന് ഇറാൻ; ആകാശത്തുവച്ചു തകർത്തെന്ന് കുവൈത്ത്
+
+അലി അൽ സാലിം വ്യോമത്താവളത്തിൽ ആക്രമണം നടത്തിയെന്ന് റെവല്യൂഷണറി ഗാർഡ്; നാശനഷ്ടം സ്ഥിരീകരിച്ചിട്ടില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
