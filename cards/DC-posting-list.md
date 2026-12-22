@@ -2374,3 +2374,32 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+
+## 2026-12-22 12:04
+
+### 20261222-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-28.jpg
+
+```
+കൈനകരി പഞ്ചായത്തിൽ യുഡിഎഫിന് ഭരണം നഷ്ടം; അവിശ്വാസത്തിനു തൊട്ടുമുൻപ് പ്രസിഡന്റ് രാജിവച്ചു
+
+അരനൂറ്റാണ്ടിനു ശേഷം പിടിച്ചെടുത്ത ഭരണമാണ് ഒരു വർഷത്തിനകം നഷ്ടമായത്; സ്വതന്ത്രർ നിർണായകം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261222-34
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-34.jpg
+
+```
+ക്രിസ്മസ് ബോക്സ് ഓഫിസ് പോരാട്ടം: 'അതിമനോഹര'ത്തിനു കേരളത്തിൽ 600-ലേറെ സ്ക്രീനുകൾ; എതിരാളി ഷാറൂഖിന്റെ 'കിങ്'
+
+രണ്ടു ചിത്രങ്ങളും 24-നു തിയറ്ററിൽ; ഏക മലയാള ക്രിസ്മസ് റിലീസായി മോഹൻലാൽ ചിത്രം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+```
