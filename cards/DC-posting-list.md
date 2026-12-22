@@ -2427,3 +2427,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 2026-12-22 18:04
+
+### 20261222-41
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-41.jpg
+
+പന്തളത്ത് വഴിമുട്ടി തീർഥാടകർ: ശബരിമല യാത്ര ഉപേക്ഷിച്ച് ഇരുമുടിക്കെട്ട് അഴിച്ച് മടക്കം
+
+തിരക്കു തുടരുന്നതിനിടെ മൂന്നു ദിവസത്തിനിടെ ആയിരത്തിലേറെ പേർ ദർശനം കിട്ടാതെ ഇരുമുടി അഴിച്ചെന്ന് ക്ഷേത്ര അധികൃതർ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-42
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-42.jpg
+
+യുഎസ്, ഇയു, കാനഡ വ്യാപാര കരാറുകൾ 'ഏറ്റവും നിർണായക തീരുമാനങ്ങളിൽ': രാജ്യസഭയിൽ ജയ്ശങ്കർ
+
+പ്രധാനമന്ത്രിയുടെ വിദേശസന്ദർശനത്തിന്റെ ഫലങ്ങൾ വിശദീകരിച്ച് വിദേശകാര്യമന്ത്രി; ചോദ്യങ്ങൾ അനുവദിച്ചില്ലെന്ന് കോൺഗ്രസ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
