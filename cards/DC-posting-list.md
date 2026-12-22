@@ -2281,3 +2281,72 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+
+## 2026-12-22 06:20
+
+### 20261222-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-01.jpg
+
+മദ്യനയത്തിന് യുഡിഎഫിന്റെ അംഗീകാരം: ഡ്രൈ ഡേ തുടരും; ബേക്കറികളിൽ ഡയറ്റ് ലിക്കർ ഇല്ല
+
+ത്രീ സ്റ്റാർ ബാറുകൾ ഇനി ഉണ്ടാകില്ല; അന്തിമ തീരുമാനത്തിന് മന്ത്രിസഭ ഇന്ന് ഓൺലൈനായി ചേരും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-02.jpg
+
+ക്രിസ്മസിനു മുൻപ് 25,000 ടൺ അരി; മോദിയുടെ ചിത്രത്തെച്ചൊല്ലി തർക്കം
+
+അന്നഭദ്രത പദ്ധതിയിൽ കിലോയ്ക്ക് 23.90 രൂപ നിരക്കിലാണ് അരി; റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വയ്ക്കണമെന്ന നിബന്ധനയിൽ വ്യക്തതയില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-03.jpg
+
+ഷാർജ എമിറേറ്റ്സ് റോഡിൽ ട്രക്ക് ബസിലിടിച്ച് 12 മരണം; മരിച്ചവരിൽ ഇന്ത്യൻ തൊഴിലാളികളും
+
+31 പേർക്കു പരുക്ക്; ആശുപത്രി അധികൃതരുമായി ബന്ധപ്പെട്ടെന്ന് ദുബായിലെ ഇന്ത്യൻ കോൺസുലേറ്റ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261222-05
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-05.jpg
+
+ബെയ്റൂത്ത് തുറമുഖ സ്ഫോടനം: കുറ്റപത്രം പുറപ്പെടുവിച്ച് ജഡ്ജി; മുൻ കരസേനാ മേധാവി കസ്റ്റഡിയിൽ
+
+2020-ലെ സ്ഫോടനത്തിനു കാരണം 'പിഴവുകളുടെ കൂമ്പാര'മെന്ന് ജഡ്ജി താരെക് ബിതാർ; മുൻ പ്രസിഡന്റ് ഔണിന്റെ കേസ് പാർലമെന്റിനു കൈമാറി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261222-19
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-19.jpg
+
+മമ്മൂട്ടിയുടെ 'മട്ടാഞ്ചേരി മാഫിയ'യുടെ ചിത്രീകരണം കൊച്ചിയിൽ തുടങ്ങി
+
+ഖാലിദ് റഹ്മാൻ സംവിധാനം; 'ഉണ്ട'യ്ക്കു ശേഷം മമ്മൂട്ടി–ഖാലിദ് റഹ്മാൻ കൂട്ടുകെട്ടിലെ രണ്ടാം ചിത്രം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261222-04
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-04.jpg
+
+സുപ്രീം കോടതിക്ക് ഇന്ന് രണ്ടു പുതിയ ജഡ്ജിമാർ; അംഗബലം 38 ആകും
+
+നിയമനത്തോടെ അനുവദനീയമായ 38 ജഡ്ജിമാരുടെ അംഗബലത്തിലേക്ക് കോടതി എത്തും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
