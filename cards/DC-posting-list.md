@@ -2451,3 +2451,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## 2026-12-22 21:04
+
+### 20261222-49
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-49.jpg
+
+ശബരിമല: ഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിങ് ഇല്ല; വെർച്വൽ ക്യൂ പാസ് നിർബന്ധമെന്ന് പൊലീസ്
+
+പ്രതിദിന പരിധി 90,000; ഹൈക്കോടതി ഉത്തരവിനെ തുടർന്നാണ് നടപടിയെന്ന് പൊലീസ്. ചില റിപ്പോർട്ടുകളിൽ തീയതി ഡിസംബർ 30.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261222-50
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261222-50.jpg
+
+കാസർകോട്ട് 84 ലക്ഷം രൂപയുടെ സ്വർണവുമായി രണ്ടു ബന്ധുക്കൾ പിടിയിൽ; സ്വർണം കാറിലെ വൈപ്പർ ഫ്ലൂയിഡ് ടാങ്കിൽ
+
+തട്ടിക്കൊണ്ടുപോകൽ പരാതിയിൽ നടത്തിയ പരിശോധനയിലാണ് 722 ഗ്രാം സ്വർണം കണ്ടെത്തിയതെന്ന് റിപ്പോർട്ട്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
