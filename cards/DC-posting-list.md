@@ -2575,3 +2575,27 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 ```
+
+## Batch 2026-12-23 12:04
+
+### 20261223-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-30.jpg
+
+ശബരിമല: തമിഴ്നാട്, കർണാടക അതിർത്തികളിൽ തീർഥാടക വാഹനങ്ങൾക്കു നിയന്ത്രണം; വഴിയിൽ ആയിരങ്ങൾ കുടുങ്ങിക്കിടക്കുന്നു
+
+അടിയന്തര നടപടികൾക്കിടയിലും ഗതാഗതക്കുരുക്കിനു കുറവില്ല; ഹൈക്കോടതി നാളെ സ്ഥിതി വിലയിരുത്തും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261223-31
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-31.jpg
+
+ഹോളിവുഡ് ഇതിഹാസം ക്ലിന്റ് ഈസ്റ്റ്‌വുഡ് അന്തരിച്ചു; 96 വയസ്സായിരുന്നു
+
+ഓസ്കർ ജേതാവായ നടൻ-സംവിധായകന്റെ അന്ത്യം കാലിഫോർണിയയിലെ വസതിയിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
