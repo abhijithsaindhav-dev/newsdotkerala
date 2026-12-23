@@ -2476,3 +2476,72 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+
+## 2026-12-23 06:04 (IG_TOKEN not set; post manually)
+
+### 20261223-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-03.jpg
+
+പാരാ അത്‌ലറ്റുകൾക്കായി തിരുവനന്തപുരത്ത് അഞ്ചേക്കറിൽ കായിക സമുച്ചയം: മുഖ്യമന്ത്രി
+
+പതിനാറാമത് സംസ്ഥാന പാരാ അത്‌ലറ്റിക് ചാംപ്യൻഷിപ് ഉദ്ഘാടനം ചെയ്തു സംസാരിക്കവെ വി.ഡി. സതീശന്റെ പ്രഖ്യാപനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261223-12
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-12.jpg
+
+ഐസൻകോട്ടിനെ 'മഹാനായ ജനറൽ' എന്നു വിശേഷിപ്പിച്ച് ട്രംപ്; ഇറാനെതിരെ ഉടൻ ആക്രമണ പദ്ധതിയില്ല
+
+മാർ-എ-ലാഗോയിൽ ഇസ്രയേൽ പ്രധാനമന്ത്രിയുമായി ആദ്യ കൂടിക്കാഴ്ച; നെതന്യാഹു സർക്കാരിനെ അട്ടിമറിക്കാൻ ശ്രമിക്കുന്നെന്നു വിമർശനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261223-10
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-10.jpg
+
+വാരാണസിയിൽ പ്രധാനമന്ത്രി: കണ്ണാശുപത്രി ഉദ്ഘാടനം, വനിതകൾക്ക് 10,000 രൂപ ആദ്യ ഗഡു
+
+നാരി സമ്മാൻ പരിപാടിയിൽ 2,500 പെൺകുട്ടികൾക്ക് സ്കൂട്ടർ; ക്ഷീരകർഷകർക്ക് 105 കോടി രൂപയുടെ ബോണസ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261223-18
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-18.jpg
+
+ക്രിസ്മസ് പോരാട്ടം: 'അതിമനോഹര'ത്തിനും ഷാറൂഖിന്റെ 'കിങ്ങി'നും നാളെ റിലീസ്
+
+കേരളത്തിൽ 600-ലേറെ സ്ക്രീനുകളിൽ മോഹൻലാൽ ചിത്രം; 'കിങ്ങി'നു ദേശീയ ശൃംഖലകളിൽ 1.25 ലക്ഷത്തിലേറെ ടിക്കറ്റ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261223-08
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-08.jpg
+
+ചീനാകുരി ഖനി ദുരന്തം: മരണസംഖ്യ 50 ആയെന്നു റിപ്പോർട്ട്; എട്ടു പേരെ കണ്ടെത്താനുണ്ട്
+
+വെള്ളവും വിഷവാതകവും പുറന്തള്ളാൻ 350 മീറ്റർ ആഴത്തിൽ കുഴൽക്കിണർ തയാറാക്കുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261223-20
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-20.jpg
+
+വിജയ് ഹസാരെ: കേരളം നാളെ ബംഗാളിനെതിരെ
+
+കർണാടകയോടേറ്റ ആറു വിക്കറ്റ് തോൽവിക്കു ശേഷമുള്ള മത്സരം; വ്യാഴാഴ്ച രാവിലെ ആരംഭിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
