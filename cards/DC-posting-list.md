@@ -2623,3 +2623,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-23 21:04 (IG_TOKEN not set; post manually; cards have no photo because Wikimedia returned 429)
+
+### 20261223-48
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-48.jpg
+
+പുതിയ മദ്യനയത്തിന് മന്ത്രിസഭയുടെ അംഗീകാരം: ത്രീ സ്റ്റാർ ബാറുകൾക്ക് പുതിയ ലൈസൻസില്ല, ഡ്രൈ ഡേ തുടരും
+
+ബെവ്കോ, കൺസ്യൂമർഫെഡ് എന്നിവയുടെ പുതിയ ഔട്ട്ലെറ്റുകളും ഇല്ല; നയം 2028 ഫെബ്രുവരി വരെ പ്രാബല്യത്തിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261223-49
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-49.jpg
+
+ശബരിമലയിൽ ദേവസ്വം ജീവനക്കാരുടെ കർപ്പൂരാഴി ഘോഷയാത്ര വെള്ളിയാഴ്ചത്തേക്കു മാറ്റി
+
+ഗതാഗതക്കുരുക്കും തിരക്കും കാരണമാണ് ഇന്നത്തെ ചടങ്ങ് ഡിസംബർ 25-ലേക്കു മാറ്റിയത്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
