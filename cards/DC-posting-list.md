@@ -2545,3 +2545,33 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-23 09:04
+
+### 20261223-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-21.jpg
+
+Caption:
+```
+ശബരിമലയിലെ തിരക്ക്: ചീഫ് സെക്രട്ടറിക്കും ഡിജിപിക്കും മനുഷ്യാവകാശ കമ്മിഷന്റെ നോട്ടിസ്
+
+തീർഥാടകരുടെ സുരക്ഷ സംബന്ധിച്ച് രണ്ടാഴ്ചയ്ക്കകം നടപടി റിപ്പോർട്ട് നൽകണമെന്ന് എൻഎച്ച്ആർസി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261223-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-22.jpg
+
+Caption:
+```
+2018-ലെ ശബരിമല പരാമർശക്കേസ്: രാഹുൽ ഈശ്വറിനെതിരായ കേസ് ഹൈക്കോടതി റദ്ദാക്കി
+
+സ്ത്രീപ്രവേശനത്തെ എതിർത്തുള്ള പരാമർശം പ്രതിഷേധത്തിന്റെ പ്രകടനം മാത്രമെന്ന് കോടതി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
