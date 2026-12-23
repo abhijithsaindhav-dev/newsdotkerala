@@ -2599,3 +2599,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+## 2026-12-23 18:04
+
+### 20261223-40
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-40.jpg
+
+എഡിജിപി എം.ആർ. അജിത് കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചു; വകുപ്പുതല അന്വേഷണം തുടരും
+
+മന്ത്രിസഭാ യോഗത്തിനു ശേഷം മുഖ്യമന്ത്രി വി.ഡി. സതീശനാണ് തീരുമാനം അറിയിച്ചത്; നിലവിൽ പുതിയ പോസ്റ്റിങ് നൽകിയിട്ടില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261223-41
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261223-41.jpg
+
+ശബരിമലയിൽ തിരക്കു കുറഞ്ഞു: ഉച്ചവരെ 53,504 തീർഥാടകർ; ചൊവ്വാഴ്ച ഒരു ലക്ഷം കടന്നിരുന്നു
+
+ദിവസങ്ങൾ നീണ്ട കുരുക്കിനു ശേഷം സന്നിധാനത്ത് ആശ്വാസം; നിലയ്ക്കലിലേക്കുള്ള റോഡിൽ വാഹനനിര തുടരുന്നു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
