@@ -2810,3 +2810,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-24 18:04
+
+### 20261224-44
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-44.jpg
+
+ജിഎസ്ടി ഭേദഗതി ബില്ലുകൾ ലോക്സഭ പാസാക്കി; ജിഎസ്ടി ഉദ്യോഗസ്ഥരുടെ അറസ്റ്റ് അധികാരം ഒഴിവാക്കും
+
+പ്രോസിക്യൂഷൻ പരിധി ഒരു കോടിയിൽനിന്ന് അഞ്ചു കോടിയാക്കി ഉയർത്താനും ബില്ലുകൾ വ്യവസ്ഥ ചെയ്യുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261224-45
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-45.jpg
+
+ഐക്യരാഷ്ട്രസഭയെ നയിക്കുന്ന ആദ്യ വനിത: കാതറിൻ പൊള്ളാർഡ് കെയർടേക്കർ സെക്രട്ടറി ജനറൽ
+
+ഗുട്ടെറസിന്റെ കാലാവധി ഡിസംബർ 31-നു തീരും; ജനുവരി ഒന്നു മുതൽ ഫെബ്രുവരി 28 വരെയാണു ചുമതല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
