@@ -2760,3 +2760,30 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## Run 12:04 (2026-12-24)
+
+### 20261224-30
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-30.jpg
+
+Caption:
+ശബരിമല പാതയിൽ 20 കിലോമീറ്റർ വാഹനക്കുരുക്ക്; എരുമേലിയിൽ തീർഥാടകർ റോഡിൽ കുത്തിയിരുന്നു
+
+എരുമേലിയിൽനിന്നു പമ്പയിലേക്കുള്ള വാഹനനീക്കത്തിനു പൊലീസ് നിയന്ത്രണം; ഭക്ഷണവും സൗകര്യങ്ങളും ഇല്ലെന്നു പരാതി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261224-33
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-33.jpg
+
+Caption:
+രാജിവച്ച മന്ത്രിമാർ തുടരണമെന്നു മലേഷ്യൻ രാജാവ്; അൻവർ സർക്കാരിനു താൽക്കാലിക ആശ്വാസം
+
+ഉംനോ മന്ത്രിമാരുടെ രാജിക്കത്തുകൾ ഫലത്തിൽ തള്ളി; ഭരണ സ്ഥിരതയ്ക്കാണു നടപടിയെന്നു കൊട്ടാരം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
