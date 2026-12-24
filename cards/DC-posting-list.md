@@ -2787,3 +2787,26 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-24 15:04
+
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-36.jpg
+Caption:
+വീണ ജോർജിനെതിരായ ആക്രമണക്കേസ്: കെഎസ്‌യു പ്രവർത്തകരെ കുടുക്കാൻ കള്ളമൊഴി; മൂന്നു പൊലീസുകാർക്കു സസ്പെൻഷൻ
+
+പ്രത്യേക അന്വേഷണസംഘത്തിന്റെ റിപ്പോർട്ടിനെത്തുടർന്നാണ് ഡിജിപിയുടെ നടപടി; വിരമിച്ച എസ്ഐക്കെതിരെയും നടപടിക്കു നീക്കം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-37.jpg
+Caption:
+ലക്ഷദ്വീപിൽ ചരക്കുനീക്ക പ്രതിസന്ധി: കടമത്തിൽ ഹർത്താൽ; അറസ്റ്റുകൾക്കെതിരെ പ്രതിഷേധം
+
+നിർമാണസാമഗ്രികളുമായി കപ്പലുകൾ അടുക്കുന്നതിനുള്ള നിയന്ത്രണത്തിനെതിരെ ദ്വീപുകളിൽ പ്രതിഷേധം വ്യാപിക്കുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
