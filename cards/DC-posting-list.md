@@ -2647,3 +2647,90 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 06:04 batch (2026-12-24)
+
+### 20261224-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-02.jpg
+
+Caption:
+```
+ശബരിമലയിൽ തിരുപ്പതി മാതൃകയിൽ മുൻകൂർ ബുക്കിങ് പരിഗണനയിൽ: മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ
+
+തിരക്ക് 'അപ്രതീക്ഷിത കുതിപ്പ്' മൂലമെന്നും വീഴ്ചയില്ലെന്നും മുഖ്യമന്ത്രി; കൂടുതൽ ക്രമീകരണങ്ങൾ രണ്ടു ദിവസത്തിനകം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261224-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-01.jpg
+
+Caption:
+```
+ശബരിമലയിൽ ഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിങ് ഹൈക്കോടതി തടഞ്ഞു; പ്രതിദിനം 90,000 പേർക്കു മാത്രം പ്രവേശനം
+
+വെർച്വൽ ക്യൂ രജിസ്ട്രേഷൻ നിർബന്ധമാക്കി; ഒഴിവാകുന്ന സ്ലോട്ടുകൾ വെർച്വൽ ക്യൂവിലേക്കു മാറ്റാനും നിർദേശം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261224-06
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-06.jpg
+
+Caption:
+```
+വ്യാപാര കരാറുകൾ കർഷകർക്ക് 100 ലക്ഷം കോടി രൂപയുടെ വിപണി തുറക്കുമെന്നു പ്രധാനമന്ത്രി
+
+ദേശീയ കർഷക ദിനത്തിൽ ഹാപൂരിലെ റാലിയിൽ കോൺഗ്രസിനെയും സമാജ്‌വാദി പാർട്ടിയെയും വിമർശിച്ച് മോദി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261224-19
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-19.jpg
+
+Caption:
+```
+മോഹൻലാലിന്റെ 'അതിമനോഹരം' ഇന്നു തിയറ്ററുകളിൽ; 600-ലേറെ സ്ക്രീനുകൾ
+
+തരുൺ മൂർത്തി ചിത്രത്തിന് കേരളത്തിൽ അഞ്ചു കോടിയിലേറെ രൂപയുടെ മുൻകൂർ ബുക്കിങ്; ക്രിസ്മസ് റിലീസ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+```
+
+### 20261224-11
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-11.jpg
+
+Caption:
+```
+റഷ്യ–യുക്രെയ്ൻ ക്രിസ്മസ് വെടിനിർത്തൽ നിലവിൽ; ഡിസംബർ 26 വരെ
+
+മൂന്ന് 48 മണിക്കൂർ വെടിനിർത്തലുകളിൽ ആദ്യത്തേത്; കീവ് തിരിച്ചും നിർത്തണമെന്നു റഷ്യ; സ്വാഗതം ചെയ്ത് മാർപാപ്പ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261224-21
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-21.jpg
+
+Caption:
+```
+ഇന്ത്യ–ശ്രീലങ്ക രണ്ടാം ട്വന്റി20 ഇന്നു കട്ടക്കിൽ; പരമ്പരയിൽ ഇന്ത്യ 1–0 മുന്നിൽ
+
+ജയിച്ചാൽ ഇന്ത്യയ്ക്കു പരമ്പര ഉറപ്പ്; ബാരാബതി സ്റ്റേഡിയത്തിൽ വൈകിട്ട് ഏഴിന്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
+```
+
