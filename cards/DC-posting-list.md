@@ -2734,3 +2734,29 @@ Caption:
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
 ```
 
+
+## 24 Dec 2026 09:04
+
+### 20261224-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-22.jpg
+
+Caption:
+ശബരിമലയിൽ കേന്ദ്രസേന വേണ്ടെന്നു മുഖ്യമന്ത്രി; 18 പടി കയറ്റം വേഗത്തിലാക്കാനാകില്ലെന്നു സതീശൻ
+
+പടികയറ്റത്തിന്റെ വേഗം കൂട്ടണമെന്ന ബിജെപി വാദത്തെ മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ തള്ളി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261224-26
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-26.jpg
+
+Caption:
+അസിം പ്രേംജിക്ക് 2026-ലെ ഇന്ദിരാ ഗാന്ധി സമാധാന പുരസ്കാരം
+
+ഒരു കോടി രൂപയും പ്രശസ്തിപത്രവും അടങ്ങുന്നതാണ് പുരസ്കാരം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
