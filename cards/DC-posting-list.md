@@ -2834,3 +2834,28 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-24 21:04
+
+### 20261224-49
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-49.jpg
+
+സന്നിധാനത്തെ തിരക്കു നിയന്ത്രിക്കാൻ എഡിജിപി പി. വിജയൻ നേരിട്ട്; ദ്രുതകർമ സേനയെ വിന്യസിച്ചു, തീർഥാടകരോടു പമ്പയിലേക്കു മടങ്ങാൻ നിർദേശം
+
+സന്നിധാനത്ത് ഇപ്പോഴും 40,000-ത്തോളം പേർ; നിലയ്ക്കലിലും പമ്പയിലും സമാന എണ്ണം തീർഥാടകരെന്നു റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261224-50
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261224-50.jpg
+
+വടക്കുപടിഞ്ഞാറൻ പാക്കിസ്ഥാനിൽ സംസ്കാരച്ചടങ്ങിനിടെ ചാവേർ സ്ഫോടനം: മരണം 27
+
+ഖൈബർ ജില്ലയിലെ ഖംബർ ഖേൽ ഗ്രാമത്തിൽ സമാധാന സമിതി മധ്യസ്ഥന്റെ ശവസംസ്കാര പ്രാർഥനയ്ക്കിടെയാണ് ആക്രമണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
