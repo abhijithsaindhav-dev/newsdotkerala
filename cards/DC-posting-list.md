@@ -2978,3 +2978,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-25 15:04 batch
+
+### 20261225-41
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-41.jpg
+
+ശബരിമല സ്വർണക്കൊള്ള: ദ്വാരപാലക കേസിൽ 17 പ്രതികൾക്കെതിരെ കരട് കുറ്റപത്രം തയാറെന്ന് എസ്ഐടി
+
+396 സാക്ഷികളും 416 രേഖകളും; 2025-ലെ സ്വർണപ്പാളി കേസിൽ ജനുവരി 15-നകം അന്വേഷണം പൂർത്തിയാക്കണം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-42
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-42.jpg
+
+ശബരിമലയിൽ സ്പോട്ട് ബുക്കിങ് ഇന്നു മുതൽ ഇല്ല; 24,000 സ്ലോട്ടുകൾ വെർച്വൽ ക്യൂവിലേക്ക്
+
+ഡിസംബർ 26 മുതൽ രണ്ടു ഘട്ടങ്ങളായി ഓൺലൈനായി ബുക്ക് ചെയ്യാം; ജനുവരി 11–14 സ്ലോട്ടുകളും തുറക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
