@@ -2928,3 +2928,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+
+## 09:04 batch (2026-12-25)
+
+### 20261225-26
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-26.jpg
+
+ഓട്ടോ, ടാക്സി നിരക്കുകൾ ജനുവരി 1 മുതൽ കൂടും; ഓട്ടോയ്ക്കു മിനിമം 40 രൂപയാകുമെന്നു ശുപാർശ
+
+സർക്കാർ നിയോഗിച്ച സമിതിയുടെ ശുപാർശ പ്രകാരമുള്ള പുതിയ നിരക്കുകൾ പുതുവർഷം മുതൽ പ്രാബല്യത്തിൽ വരുമെന്നാണ് സൂചന.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-27
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-27.jpg
+
+കൊച്ചിയിലെ ഒൻപതു റോഡുകളിൽ സുരക്ഷാ പരിശോധന നടത്താൻ ഹൈക്കോടതി; മൂന്നാഴ്ചയ്ക്കകം റിപ്പോർട്ട്
+
+റോഡ് സുരക്ഷ സംബന്ധിച്ച സ്വമേധയാ എടുത്ത ഹർജിയിലാണു നടപടി; കേസ് ജനുവരി ആറിനു വീണ്ടും പരിഗണിക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
