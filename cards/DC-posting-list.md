@@ -3002,3 +3002,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-25 18:04
+
+### 20261225-46
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-46.jpg
+
+ഒഡീഷയിൽ 11,220 കോടിയുടെ രണ്ടു പുതിയ റെയിൽ പാതകൾക്കു കേന്ദ്രമന്ത്രിസഭയുടെ അംഗീകാരം
+
+താൽച്ചർ കൽക്കരി മേഖലയിൽ 163 കിലോമീറ്റർ പാത; റെയിൽവേയിലെ ആദ്യ പിപിപി ഹൈബ്രിഡ് ആന്വിറ്റി പദ്ധതി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261225-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-47.jpg
+
+ഫിൻലൻഡിൽ വെടിവച്ചിട്ടത് റഷ്യൻ ക്രൂസ് മിസൈലെന്നു പ്രസിഡന്റ്; 'ഗൗരവമേറിയ സംഭവം'
+
+ഡിസംബർ 23-ലെ സംഭവം: ലക്ഷ്യം ഫിൻലൻഡ് ആയിരുന്നെന്നതിനു സൂചനയില്ലെന്ന് സ്റ്റബ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
