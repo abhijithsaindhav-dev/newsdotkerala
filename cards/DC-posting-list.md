@@ -2859,3 +2859,72 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-25 06:04 (token missing: post manually)
+
+### 20261225-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-01.jpg
+
+ശബരിമല പ്രതിസന്ധിക്കു പിന്നിൽ ഗൂഢാലോചനയെന്നു സംശയം: പിണറായി; തിരക്കു ശേഷിക്കപ്പുറമെന്നു സതീശൻ
+
+പ്രതിപക്ഷ നേതാവ് സർക്കാരിനെ കുറ്റപ്പെടുത്തി; പ്രതിദിനം ഒരു ലക്ഷത്തിലേറെ പേർ ദർശനം നടത്തിയെന്നു മുഖ്യമന്ത്രിയുടെ മറുപടി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-02.jpg
+
+ലക്ഷദ്വീപ് ചരക്കുനീക്ക നിയന്ത്രണം പിൻവലിക്കണം: പ്രധാനമന്ത്രിക്കു മുഖ്യമന്ത്രിയുടെ കത്ത്
+
+ബേപ്പൂർ, മംഗളൂരു തുറമുഖങ്ങളിൽ നാല്പതോളം പായ്ക്കപ്പലുകൾ കുടുങ്ങിയെന്നു റിപ്പോർട്ട്; ദ്വീപുകളിൽ അറസ്റ്റുകൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-03.jpg
+
+മൂന്നാറിൽ ട്രെക്കിങ് ജീപ്പിനു മുകളിലേക്കു കൂറ്റൻ പാറ ഉരുണ്ടുവീണു; ഒൻപതു വിനോദസഞ്ചാരികൾ അദ്ഭുതകരമായി രക്ഷപ്പെട്ടു
+
+വട്ടവടയ്ക്കടുത്തു പഴത്തോട്ടത്താണു സംഭവം; ജീപ്പിന്റെ മുൻഭാഗം തകർന്നു, യാത്രക്കാർക്കു പരുക്കില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-12
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-12.jpg
+
+ഒമാൻ തീരത്തു ടാങ്കറിനു നേരെ പ്രൊജക്ടൈൽ ആക്രമണം: രണ്ട് ഇന്ത്യൻ നാവികരെ കാണാതായി
+
+നിക്കരാഗ്വ പതാകയുള്ള എംടി അൽ താർഫിലെ മൂന്നു പേർക്കു പരുക്ക്; ഒമാൻ കോസ്റ്റ് ഗാർഡ് തിരച്ചിൽ തുടരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261225-14
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-14.jpg
+
+മെറ്റയുടെ എഐ സ്മാർട്ട് ഗ്ലാസുകളുടെ വിൽപന നെതർലൻഡ്സിൽ നിർത്തിവയ്ക്കാൻ കോടതി ഉത്തരവ്
+
+സ്വകാര്യതാ ലംഘന ആശങ്ക; എഐ പരിശീലനത്തിനു ഡച്ച് പൗരന്മാരുടെ റെക്കോർഡിങ്ങുകൾ ഉപയോഗിക്കുന്നതിനും വിലക്ക്; അപ്പീൽ നൽകുമെന്നു മെറ്റ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261225-25
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-25.jpg
+
+ഇഷാൻ കിഷന്റെ 82; ശ്രീലങ്കയെ 30 റൺസിനു തോൽപിച്ച് ഇന്ത്യയ്ക്കു ട്വന്റി20 പരമ്പര
+
+ബാരാബതി സ്റ്റേഡിയത്തിൽ 191/8; ശ്രീലങ്ക 161/7; പരമ്പരയിൽ 2–0 ലീഡ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
