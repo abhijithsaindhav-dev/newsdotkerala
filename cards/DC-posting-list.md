@@ -3026,3 +3026,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-25 21:04
+
+### 20261225-49
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-49.jpg
+
+ഡിജിറ്റൽ പണമിടപാട് പരാജയപ്പെട്ടാൽ റീഫണ്ട് വൈകിയാൽ ദിവസം 100 രൂപ നഷ്ടപരിഹാരം: ആർബിഐ ചട്ടം
+
+പണം തിരികെ ലഭിക്കാൻ വൈകുന്ന ഓരോ ദിവസത്തിനും ഉപയോക്താവിന്റെ അക്കൗണ്ടിൽ ബാങ്ക് തുക നൽകണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261225-50
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-50.jpg
+
+കനത്ത മഞ്ഞുവീഴ്ച: ശ്രീനഗർ വിമാനത്താവളത്തിലെ എല്ലാ സർവീസുകളും ഇന്നു റദ്ദാക്കി
+
+മഞ്ഞുവീഴ്ച ഡിസംബർ 27 വരെ തുടരുമെന്നു കാലാവസ്ഥാ കേന്ദ്രം; യാത്രക്കാർ വിമാനക്കമ്പനികളെ ബന്ധപ്പെടണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
