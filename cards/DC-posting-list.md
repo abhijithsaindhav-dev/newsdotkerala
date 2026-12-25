@@ -2953,3 +2953,28 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+
+## Batch 12:04 (not posted: IG_TOKEN not set)
+
+### 20261225-31
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-31.jpg
+
+ഷാഫി പറമ്പിൽ എംപിയെ മർദിച്ച സംഭവം: ഇൻസ്പെക്ടർ അഭിലാഷ് ഡേവിഡിനു സസ്പെൻഷൻ
+
+പേരാമ്പ്ര സംഘർഷത്തിനിടെ എംപിക്കു മർദനമേറ്റ കേസിൽ ക്രൈംബ്രാഞ്ച് അന്വേഷണത്തിനു പിന്നാലെയാണു നടപടി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261225-32
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261225-32.jpg
+
+ശബരിമല തീർഥാടകരുടെ ടെംപോ ട്രാവലർ ഇടുക്കിയിൽ കൊക്കയിലേക്കു മറിഞ്ഞു; 19 പേർക്കു പരുക്ക്
+
+ഹൈദരാബാദിൽ നിന്നുള്ള സംഘത്തിലെ നാലു പേരുടെ നില ഗുരുതരം; പെരുവന്താനത്ത് പുലർച്ചെയാണ് അപകടം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
