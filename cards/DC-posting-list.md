@@ -3167,3 +3167,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## Batch 15:04
+
+### 20261226-35
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-35.jpg
+
+സൗദി ടൂറിസ്റ്റ് വീസയുടെ താമസകാലാവധി 90 ദിവസമാക്കി; ജിസിസി താമസക്കാർക്കു തൊഴിൽ നിബന്ധനയില്ല
+
+ഒറ്റത്തവണ പ്രവേശന ടൂറിസ്റ്റ് വീസയിൽ ഇനി മൂന്നു മാസം വരെ തങ്ങാം; പ്രവാസികൾക്ക് അപേക്ഷിക്കാൻ എളുപ്പമാകും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261226-39
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-39.jpg
+
+നിർമിതബുദ്ധിയുടെ അപകടത്തിനെതിരെ ഉണർവു വേണമെന്നു ലിയോ മാർപാപ്പ; ക്രിസ്മസ് സന്ദേശത്തിൽ ഉക്രെയ്ൻ, ഗാസ പരാമർശം
+
+'ഉർബി എത് ഓർബി' ആശീർവാദത്തിൽ മനുഷ്യന്റെ അന്തസ്സ് സംരക്ഷിക്കണമെന്ന് ആഹ്വാനം; യുദ്ധത്തിലെ സാധാരണക്കാരുടെ ദുരിതം ചൂണ്ടിക്കാട്ടി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
