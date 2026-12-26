@@ -3191,3 +3191,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-26 18:04 (IG_TOKEN not set; photo cards not rendered: Wikimedia rate limit)
+
+### 20261226-41
+Card URL (render later): https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-41.jpg
+
+Caption:
+ഹസീന ഡിസംബർ 28-നു കരമാർഗം ബംഗ്ലാദേശിലേക്കു മടങ്ങുമെന്ന് അവാമി ലീഗ്; യാത്രാരേഖയില്ലാതെ സാധ്യമല്ലെന്ന് സർക്കാർ
+
+വധശിക്ഷ വിധിച്ചിട്ടുള്ള ഹസീന ബെനാപോൾ–പെട്രാപോൾ അതിർത്തി വഴി മടങ്ങുമെന്നാണ് അനുയായികളുടെ പ്രഖ്യാപനം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261226-46
+Card URL (render later): https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-46.jpg
+
+Caption:
+കിറ്റെക്സ് ഗ്രൂപ്പിന്റെ അപ്പീൽ ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച് ഫയലിൽ സ്വീകരിച്ചു
+
+ഓഹരി ഉടമയുടെ പരാതിയിലെ സാമ്പത്തിക ക്രമക്കേട് ആരോപണത്തിൽ സെബിയുടെ പരിശോധന സ്വതന്ത്രമായിരിക്കണമെന്നു കോടതി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
