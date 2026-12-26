@@ -3050,3 +3050,72 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+
+## 2026-12-26 06:04
+
+### 20261226-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-01.jpg
+
+ശബരിമലയിൽ മണ്ഡലപൂജ ദർശനത്തിനു നിയന്ത്രണം: ഇന്ന് 30,000, നാളെ 35,000 പേർക്കു മാത്രം
+
+സ്പോട്ട് ബുക്കിങ് ഇല്ല; വെർച്വൽ ക്യൂ സ്ലോട്ട് ഉറപ്പാക്കിയവർക്കു മാത്രം പ്രവേശനം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261226-07
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-07.jpg
+
+മുഖ്യസെക്രട്ടറിമാരുടെ ആറാമത് ദേശീയ സമ്മേളനത്തിനു പ്രധാനമന്ത്രി അധ്യക്ഷത വഹിക്കും; ഡൽഹിയിൽ രണ്ടു ദിവസം
+
+'വികസിത ഭാരതം 2047'-നു വേണ്ടിയുള്ള 'വികസിത സംസ്ഥാനം' ഉൾപ്പെടെ നാലു വിഷയങ്ങൾ ചർച്ചയാകും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261226-11
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-11.jpg
+
+ഇൻഡിഗോയുടെ റിയാദ് സർവീസ് ജനുവരി 15 വരെ നിർത്തി; ദമാം ജനുവരി 7-നു പുനരാരംഭിക്കും
+
+ഇത്തിഹാദ് അബുദാബി–റിയാദ്, ദമാം സർവീസുകൾ ജനുവരി 20 വരെയെങ്കിലും ഇല്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261226-15
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-15.jpg
+
+യുക്രെയ്നു പാട്രിയറ്റ് മിസൈലുകൾ നാറ്റോ സഖ്യകക്ഷികൾ വഴി; ചെലവ് യൂറോപ്പിനെന്നു ട്രംപ്
+
+എണ്ണമോ എത്തിക്കുന്ന തീയതിയോ വ്യക്തമാക്കിയില്ല; ക്രിസ്മസ് വെടിനിർത്തൽ പൊതുവേ പാലിക്കപ്പെടുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261226-20
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-20.jpg
+
+'അതിമനോഹരം' രണ്ടാം ദിനം 9.45 കോടി: മലയാളത്തിലെ മൂന്നാമത്തെ വലിയ രണ്ടാം ദിന കലക്‌ഷൻ
+
+രണ്ടു ദിവസം കൊണ്ട് ഇന്ത്യയിൽ 18.95 കോടി നെറ്റ് എന്നു സാക്നിൽക്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261226-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-22.jpg
+
+ഇന്ത്യൻ വനിതകൾക്കു ദക്ഷിണാഫ്രിക്കയ്ക്കെതിരെ ഇന്ന് ആദ്യ ട്വന്റി20; മന്ദാന ക്യാപ്റ്റൻ
+
+രാത്രി 9.30-ന് ബെനോനിയിൽ മത്സരം; പരമ്പരയിലെ അടുത്ത രണ്ടു കളി 29, 30 തീയതികളിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
