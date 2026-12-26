@@ -3217,3 +3217,28 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 21:04 run (2026-12-26)
+
+### 20261226-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-47.jpg
+
+റിപ്പോർട്ടർ ടിവി ലൈസൻസ് കേസ്: ഒരു മാസത്തെ സാവകാശ നിർദേശത്തിനു ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ചിന്റെ സ്റ്റേ
+
+ലൈസൻസ് പുതുക്കൽ നിഷേധിച്ചാൽ അപ്പീലിനു ചാനലിനു ഒരു മാസം അനുവദിച്ച സിംഗിൾ ബെഞ്ച് ഉത്തരവിലെ നിർദേശമാണു മരവിപ്പിച്ചത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261226-50
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-50.jpg
+
+മേഘാലയ ഖനി സ്ഫോടനം: ഖനി മാഫിയയെ സംരക്ഷിക്കുന്നെന്നു രാഹുൽ; നഷ്ടപരിഹാരം തേടി ഹിമന്ത
+
+ഈസ്റ്റ് ജയിന്തിയ ഹിൽസിലെ അനധികൃത ഖനിയിൽ കൊല്ലപ്പെട്ട എട്ടു തൊഴിലാളികളും അസം സ്വദേശികൾ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
