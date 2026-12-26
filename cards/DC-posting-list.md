@@ -3119,3 +3119,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-26 09:04
+
+### 20261226-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-24.jpg
+
+അഞ്ചുതെങ്ങിൽ എട്ടുവയസ്സുകാരന്റെ മരണം തെരുവുനായ്ക്കളുടെ കടിയേറ്റെന്നു പോസ്റ്റ്മോർട്ടം
+
+ആംബുലൻസ് അപകടമല്ല, കഴുത്തിലെ ആഴത്തിലുള്ള മുറിവാണു മരണകാരണം; നാട്ടുകാരുടെ പ്രതിഷേധം തുടരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261226-26
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-26.jpg
+
+മേഘാലയയിലെ അനധികൃത കൽക്കരി ഖനിയിൽ സ്ഫോടനം: അസം തൊഴിലാളികൾ മരിച്ചു, ചിലർ കുടുങ്ങിയതായി സംശയം
+
+ഈസ്റ്റ് ജയന്തിയ ഹിൽസിൽ ഡിസംബർ 24-നുണ്ടായ അപകടത്തിൽ മരണസംഖ്യ സംബന്ധിച്ചു റിപ്പോർട്ടുകൾ വ്യത്യസ്തം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
