@@ -3143,3 +3143,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## Batch 12:04 IST
+
+### 20261226-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-30.jpg
+
+ഡൽഹിയിൽ വായു 'വളരെ മോശം' തുടരുന്നു: പല കേന്ദ്രങ്ങളിലും എക്യുഐ 360-നു മുകളിൽ
+
+തലസ്ഥാനത്തു ശനിയാഴ്ചയും മലിനീകരണം രൂക്ഷം; ഞായറാഴ്ച മഴയ്ക്കു സാധ്യത.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261226-31
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261226-31.jpg
+
+ക്രിസ്മസ് വെടിനിർത്തൽ അവസാനിച്ച് ഒരു മണിക്കൂറിനകം കീവിൽ റഷ്യൻ മിസൈൽ ആക്രമണം
+
+വെടിനിർത്തൽ നീട്ടണമെന്ന ആവശ്യം റഷ്യ തള്ളി; നഗരത്തിലെ അടിസ്ഥാന സൗകര്യ കേന്ദ്രത്തിനു നാശം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
