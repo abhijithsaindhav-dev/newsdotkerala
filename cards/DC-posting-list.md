@@ -3382,3 +3382,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-27 18:04
+
+### 20261227-40
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-40.jpg
+
+ശബരിമലയിലേക്കു കടത്തിവിടണമെന്ന് ആവശ്യപ്പെട്ട് തീർഥാടകരുടെ റോഡ് ഉപരോധം; ചെങ്ങന്നൂരിൽ 16 കെഎസ്ആർടിസി ബസ് ഏർപ്പെടുത്തി
+
+പത്തനംതിട്ട ഇടത്താവളത്തിലും പന്തളത്തും ചെങ്ങന്നൂരിലും ഭക്തർ പ്രതിഷേധിച്ചു; തിരക്കുനിയന്ത്രണത്തിൽ പലർക്കും ദർശനം കിട്ടിയില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261227-42
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-42.jpg
+
+ഹിസ്ബുല്ല കമാൻഡറെ വധിച്ചതിനു പിന്നാലെ ബെക്കാ താഴ്‌വരയിൽ ഇസ്രയേൽ ആക്രമണം; 'അപകടകരമായ വർധന'യെന്നു ലെബനൻ പ്രസിഡന്റ്
+
+നബി ഷീതിലെ കെട്ടിടത്തിനു നേരെ രണ്ടു വ്യോമാക്രമണം; സെപ്റ്റംബറിനുശേഷം ആദ്യമായി ഒഴിപ്പിക്കൽ മുന്നറിയിപ്പ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
