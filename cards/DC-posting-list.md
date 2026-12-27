@@ -3358,3 +3358,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-27 15:04
+
+### 20261227-33
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-33.jpg
+
+പി.ജെ. ജോസഫിനു കാബിനറ്റ് റാങ്കോടെ കാർഷിക പദവി: സൂചന നൽകി മുഖ്യമന്ത്രി സതീശൻ
+
+തൊടുപുഴ കാർഷികമേളയിലെ പ്രസംഗത്തിലാണ് കേരള കോൺഗ്രസ് ചെയർമാന്റെ പുതിയ ചുമതലയെക്കുറിച്ചുള്ള സൂചന.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261227-34
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-34.jpg
+
+ശബരിമലയിൽ അയ്യപ്പവിഗ്രഹത്തിൽ തങ്കഅങ്കി ചാർത്തി; മണ്ഡലപൂജയ്ക്കു തിരക്കു തുടരുന്നു
+
+ഇന്ന് ദർശനത്തിനു 35,000 പേർക്കാണ് അനുമതി; തിരക്കിൽ തീർഥാടകർ പലയിടത്തും റോഡ് തടഞ്ഞു പ്രതിഷേധിച്ചു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
