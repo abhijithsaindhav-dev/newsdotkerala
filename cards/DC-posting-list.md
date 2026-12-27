@@ -3242,3 +3242,71 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 
+
+## 06:04 run (2026-12-27)
+
+### 20261227-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-01.jpg
+
+തദ്ദേശ ജനപ്രതിനിധികളുടെ ഓണറേറിയം 60% കൂട്ടി; ജനുവരി ഒന്നു മുതൽ പ്രാബല്യം
+
+പഞ്ചായത്ത് അംഗങ്ങൾക്ക് 8,000 രൂപയിൽനിന്ന് 12,800 രൂപയാകും; 23,612 ജനപ്രതിനിധികൾക്കു നേട്ടം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261227-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-02.jpg
+
+ശബരിമലയിൽ ഇന്നു മണ്ഡലപൂജ; രാത്രി നട അടയ്ക്കും, 30-നു വീണ്ടും തുറക്കും
+
+41 ദിവസത്തെ മണ്ഡലകാലത്തിനു സമാപനം; മകരവിളക്ക് ജനുവരി 14-ന്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261227-12
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-12.jpg
+
+മുഖ്യസെക്രട്ടറിമാരുടെ ദേശീയ സമ്മേളനം ഇന്നു സമാപിക്കും; അധ്യക്ഷത വഹിച്ച് പ്രധാനമന്ത്രി
+
+'വികസിത രാജ്യം' ലക്ഷ്യമിട്ട് സംസ്ഥാനങ്ങളുടെ വികസനം, ഖനനവരുമാനം, ഭരണത്തിൽ സാങ്കേതികവിദ്യ എന്നിവ ചർച്ചാവിഷയം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261227-15
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-15.jpg
+
+അബുദാബി–റിയാദ്, ദമാം വിമാനങ്ങൾ ജനുവരി 20 വരെ റദ്ദാക്കി ഇത്തിഹാദ്
+
+യാത്രക്കാർക്കും കാർഗോയ്ക്കും ബാധകം; ജിദ്ദ സർവീസുകൾ പതിവുപോലെ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261227-20
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-20.jpg
+
+'അതിമനോഹരം' മൂന്നാം ദിനം: ഇന്ത്യയിൽ 25 കോടി നെറ്റിനടുത്തെന്നു ട്രേഡ് കണക്ക്
+
+ലോകമെമ്പാടും രണ്ടു ദിവസംകൊണ്ട് 41–42 കോടി രൂപയെന്നു റിപ്പോർട്ടുകൾ; കേരളത്തിൽ കളക്ഷൻ ഇടിഞ്ഞത് നാലു ശതമാനം മാത്രം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261227-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-22.jpg
+
+ഇന്ത്യ–ശ്രീലങ്ക മൂന്നാം ട്വന്റി20 ഇന്നു പുണെയിൽ; പരമ്പര 2–0ന് ഇന്ത്യയ്ക്ക്
+
+ക്ലീൻ സ്വീപ്പ് ലക്ഷ്യമിട്ട് ഇന്ത്യ; ആശ്വാസ ജയം തേടി ശ്രീലങ്ക
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
