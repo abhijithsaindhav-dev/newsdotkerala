@@ -3310,3 +3310,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-27 09:04
+
+### 20261227-23
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-23.jpg
+
+എഡിജിപി എം.ആർ. അജിത്കുമാറിന്റെ സസ്പെൻഷൻ പിൻവലിച്ചതിൽ പ്രതിഷേധം; കോൺഗ്രസിലും ലീഗിലും അമർഷം
+
+യൂത്ത് കോൺഗ്രസും യൂത്ത് ലീഗും സർക്കാരിനെ വിമർശിച്ചു; പുനഃപരിശോധന ആവശ്യപ്പെട്ട് കെ. സുധാകരൻ മുഖ്യമന്ത്രിക്കു കത്തയച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261227-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-24.jpg
+
+റിയാദിൽ ഹൂതി മിസൈൽ ആക്രമണം: തകർന്ന മിസൈലിന്റെ അവശിഷ്ടം വീണ് രണ്ടു സ്ത്രീകൾ മരിച്ചു, 24 പേർക്കു പരുക്ക്
+
+സൗദി തലസ്ഥാനത്ത് ഒക്ടോബറിനു ശേഷമുള്ള ആദ്യ മരണം; യുഎഇയും ജിസിസിയും ആക്രമണത്തെ അപലപിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
