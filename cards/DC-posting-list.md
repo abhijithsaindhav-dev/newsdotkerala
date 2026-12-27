@@ -3406,3 +3406,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-27 21:04
+
+### 20261227-46
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-46.jpg
+
+ക്രിസ്മസ് വെടിനിർത്തൽ കഴിഞ്ഞ് ഒരു മണിക്കൂറിനകം കീവിൽ റഷ്യൻ മിസൈൽ ആക്രമണം; ഒരാൾ കൊല്ലപ്പെട്ടു
+
+13 പേർ ആശുപത്രിയിൽ; നഗരത്തിന്റെ ചില ഭാഗങ്ങളിൽ വെള്ളവും വൈദ്യുതിയും ചൂടും മുടങ്ങി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261227-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-47.jpg
+
+പുണെയിൽ സൂര്യവംശിയുടെ വെടിക്കെട്ട്: 25 പന്തിൽ 66; ഇന്ത്യ ശ്രീലങ്കയ്ക്കെതിരെ 259/6
+
+തിലക് വർമയ്ക്കും ശ്രേയസ് അയ്യർക്കും അർധസെഞ്ചുറി; ഒരോവറിൽ 33 റൺസ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
