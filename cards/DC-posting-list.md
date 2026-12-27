@@ -3334,3 +3334,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 12:04 batch (2026-12-27)
+
+### 20261227-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-29.jpg
+
+മൻ കി ബാത്തിന്റെ ഈ വർഷത്തെ അവസാന എപ്പിസോഡ്: കാർഷിക വളർച്ച 4.5%, നേട്ടങ്ങൾ എണ്ണിപ്പറഞ്ഞ് പ്രധാനമന്ത്രി
+
+141-ാം എപ്പിസോഡിൽ സമ്പദ്‌വ്യവസ്ഥ, കായികം, പൈതൃകം എന്നീ മേഖലകളിലെ 2026-ലെ നേട്ടങ്ങൾ മോദി എടുത്തുപറഞ്ഞു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261227-31
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261227-31.jpg
+
+ഹിസ്ബുല്ലയുടെ സൈനിക മേധാവി ബിലാൽ അബു ഈസ ഇസ്രയേൽ ആക്രമണത്തിൽ കൊല്ലപ്പെട്ടു; സ്ഥിരീകരിച്ച് സംഘടന
+
+ബെയ്റൂട്ടിനു തെക്ക് ദോഹത്ത് അൽ ഹൊസിലെ ആക്രമണത്തിലാണു മരണം; ഇസ്രയേൽ സൈന്യം ലക്ഷ്യമിട്ടതു 'ഉടനടിയുള്ള ഭീഷണി' ഒഴിവാക്കാനെന്ന്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
