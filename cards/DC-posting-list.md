@@ -3510,3 +3510,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
 ```
+
+## 2026-12-28 09:04
+
+### 20261228-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-22.jpg
+
+തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് പ്രസിഡന്റ് കെ. ജയകുമാർ അന്തരിച്ചു; ശബരിമലയിൽനിന്നു മടങ്ങുംവഴി കുഴഞ്ഞുവീണു
+
+മുൻ ചീഫ് സെക്രട്ടറിയും കവിയുമായ ജയകുമാറിനു ഞായറാഴ്ച രാത്രിയാണ് ഹൃദയസ്തംഭനം ഉണ്ടായത്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261228-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-24.jpg
+
+ഹസീന കൊൽക്കത്തയിലെത്തി, പെട്രാപോൾ അതിർത്തിയിലേക്ക്; വഴി നിയമപരമല്ലെന്ന് ധാക്ക
+
+ബംഗ്ലാദേശിലേക്കു കരമാർഗം മടങ്ങാനുള്ള നീക്കം; ബിഎസ്എഫ് നിരീക്ഷണം ശക്തമാക്കി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
