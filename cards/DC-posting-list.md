@@ -3618,3 +3618,31 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
 ```
+
+## 21:04 batch
+
+### 20261228-46
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-46.jpg
+
+```
+പ്രമുഖ സിനിമാ നിർമാതാവും വിതരണക്കാരനുമായ സിയാദ് കോക്കർ അന്തരിച്ചു
+
+കോക്കേഴ്സ് ഫിലിംസ് സ്ഥാപകൻ വിടവാങ്ങിയത് 74-ാം വയസ്സിൽ; അനുശോചിച്ച് മോഹൻലാലും പൃഥ്വിരാജും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+```
+
+### 20261228-47
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-47.jpg
+
+```
+മണ്ഡലകാലത്തിന് സമാധാനപരമായ സമാപനം; മണ്ഡലപൂജ സമയത്ത് മലകയറിയത് 45,371 പേർ
+
+വെർച്വൽ ക്യൂ ബുക്കിങ് 35,000 ആയിരുന്നെങ്കിലും ഞായറാഴ്ച കൂടുതൽ പേരെത്തി; നട 30-ന് വീണ്ടും തുറക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
