@@ -3430,3 +3430,83 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-28 06:15 IST batch
+
+### 20261228-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-01.jpg
+
+```
+വ്യാജ വെർച്വൽ ക്യൂ പാസ്: വണ്ടിപ്പെരിയാറിൽ രണ്ടു ടാക്സി ഡ്രൈവർമാർ അറസ്റ്റിൽ; 16 തമിഴ്നാട് തീർഥാടകർക്കെതിരെ കേസ്
+
+സത്രം വഴിയുള്ള യാത്രയ്ക്കായി വ്യാജ പാസ് വിറ്റെന്നാണ് പരാതി; ഒരു പാസിന് 4,000 രൂപ ഈടാക്കിയെന്നും റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261228-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-03.jpg
+
+```
+പുതുവത്സരം: ഫോർട്ട് കൊച്ചിയിൽ 1,300 പൊലീസുകാർ; 31-ന് ഉച്ചതിരിഞ്ഞു മൂന്നു മുതൽ വാഹന നിയന്ത്രണം
+
+കൊച്ചി നഗരത്തിൽ ആകെ 2,300 പേരെ വിന്യസിക്കും; വാട്ടർ മെട്രോ ഉൾപ്പെടെ ബോട്ട് സർവീസ് വൈകിട്ട് ഏഴിന് അവസാനിക്കും
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261228-09
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-09.jpg
+
+```
+കശ്മീരിൽ റെക്കോർഡ് മഞ്ഞും മഴയും: ഹിമപാതങ്ങളിലും മണ്ണിടിച്ചിലിലും മരണം 12
+
+സോനാമാർഗിൽ ഏകദേശം ഒൻപതടി മഞ്ഞ്; ശ്രീനഗറിൽ 1990-നു ശേഷമുള്ള ഏറ്റവും ഉയർന്ന ഡിസംബർ മഴ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261228-12
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-12.jpg
+
+```
+ഹസീന ഇന്ന് കരമാർഗം എത്തുമെന്ന് അവാമി ലീഗ്; ബെനാപോൾ അതിർത്തി കനത്ത സുരക്ഷയിൽ, വ്യാപാരം നിർത്തി
+
+ഇന്ത്യയിൽനിന്നു കൈമാറ്റം വഴിയേ മടക്കം സാധ്യമാകൂ എന്നു ബംഗ്ലാദേശ്; ഫരീദ്പുരിൽ 15,000 പേരുടെ റാലി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261228-15
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-15.jpg
+
+```
+റഷ്യൻ ആക്രമണങ്ങളിൽ യുക്രെയ്നിൽ 12 മരണം; ബ്രയാൻസ്കിൽ സ്വന്തം ബാലിസ്റ്റിക് മിസൈലുകൾകൊണ്ടു തിരിച്ചടിച്ചെന്നു സെലെൻസ്കി
+
+കഴിഞ്ഞയാഴ്ച 1,750-ലേറെ ആക്രമണ ഡ്രോണുകൾ റഷ്യ അയച്ചെന്ന് യുക്രെയ്ൻ പ്രസിഡന്റ്; അയൽരാജ്യങ്ങളിലും ഡ്രോൺ സാന്നിധ്യം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20261228-20
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-20.jpg
+
+```
+'അതിമനോഹരം' മൂന്നു ദിവസംകൊണ്ടു ലോകമെമ്പാടും 58 കോടി കടന്നെന്നു ട്രേഡ് കണക്ക്
+
+ഇന്ത്യയിൽ 27.40 കോടി നെറ്റ്, വിദേശത്ത് 26.60 കോടി; ഇന്ത്യയിൽ 'തുടരും' ചിത്രത്തെ മറികടന്നെന്നു റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+```
