@@ -3589,3 +3589,32 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+
+## Batch 18:04 (2026-12-28)
+
+### 20261228-42
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-42.jpg
+
+```
+ചിനകുരി ഖനി ദുരന്തം: രക്ഷാപ്രവർത്തനം 15-ാം ദിവസത്തിൽ; ഇരുപതോളം തൊഴിലാളികൾ ഇപ്പോഴും കുടുങ്ങിക്കിടക്കുന്നു
+
+വെള്ളം പമ്പ് ചെയ്തു കളയാൻ നാലാമത്തെ പമ്പ് സ്ഥാപിക്കാൻ ഇസിഎൽ; ഇതുവരെ 36 മൃതദേഹങ്ങൾ കണ്ടെടുത്തു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20261228-43
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-43.jpg
+
+```
+റിയാദിൽ പ്രതിരോധിച്ച മിസൈലിന്റെ അവശിഷ്ടം പാർപ്പിടമേഖലയിൽ വീണു: രണ്ടു മരണം, 24 പേർക്കു പരുക്ക്; ഇന്ത്യക്കാരും
+
+ഹൂതികളുടെ ക്രൂസ് മിസൈലാണെന്നു സൗദി സിവിൽ ഡിഫൻസ്; പരുക്കേറ്റവരിൽ എത്ര ഇന്ത്യക്കാർ എന്നു വ്യക്തമല്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+```
