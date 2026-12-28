@@ -3559,3 +3559,33 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-28 15:04
+
+### 20261228-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-36.jpg
+
+Caption:
+```
+കെ. ജയകുമാറിന്റെ മരണത്തിനു പിന്നാലെ സാമൂഹികമാധ്യമങ്ങളിൽ വർഗീയ അധിക്ഷേപം: കേസെടുക്കാൻ പൊലീസിനു നിർദേശം
+
+മുഖ്യമന്ത്രിയും ആഭ്യന്തര വകുപ്പും ഡിജിപിയോടും എഡിജിപിയോടും കർശന നടപടി ആവശ്യപ്പെട്ടു; അറസ്റ്റിനു സാധ്യതയെന്നും റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20261228-37
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-37.jpg
+
+Caption:
+```
+ക്യൂബയിൽ യുഎസ് 'കൃത്യതയാർന്ന ആക്രമണം': ഹവാന തുറമുഖത്തെ സൈനിക കേന്ദ്രം ലക്ഷ്യമിട്ടെന്നു ട്രംപ്
+
+ഡ്രോണുകൾ നിർമിക്കുന്ന കേന്ദ്രമെന്ന് ആരോപണം; കൂടുതൽ ആക്രമണമില്ലെന്ന് യുഎസ് ഉദ്യോഗസ്ഥൻ, തെളിവില്ലെന്നു ക്യൂബ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
