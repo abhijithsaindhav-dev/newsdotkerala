@@ -3534,3 +3534,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-28 12:04 IST
+
+### 20261228-30
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-30.jpg
+
+കെ. ജയകുമാറിന്റെ മരണം: സർക്കാരിനെതിരെ ആരോപണവുമായി ഇടതുനേതാക്കൾ; തള്ളി ദേവസ്വം മന്ത്രി
+
+ഭരണകൂടത്തിന്റെ സമ്മർദമാണു ദേവസ്വം ബോർഡ് പ്രസിഡന്റിന്റെ ജീവനെടുത്തതെന്നു വി. ശിവൻകുട്ടി; ആരോപണം അടിസ്ഥാനരഹിതമെന്നു കെ. മുരളീധരൻ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261228-32
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261228-32.jpg
+
+വിവാഹത്തിൽ പങ്കെടുത്തതിൽ മുഖ്യമന്ത്രിക്കെതിരെ വിമർശനം; സ്വന്തം പാർട്ടിയിൽനിന്നും സിപിഎമ്മിൽനിന്നും
+
+ഹൈക്കോടതി അഭിഭാഷകൻ കൃഷ്ണരാജിന്റെ മകന്റെ വിവാഹത്തിൽ സതീശൻ പങ്കെടുത്തതിനെച്ചൊല്ലി വിവാദം; യുഡിഎഫ് നേതാക്കൾ പ്രതിരോധിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
