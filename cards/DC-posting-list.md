@@ -3813,3 +3813,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 21:04 batch (2026-12-29)
+
+### 20261229-48
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-48.jpg
+
+ഹോർമുസിൽ ഖത്തറിന്റെ എൽഎൻജി കപ്പലിനു കേടുപാട്; മൂന്നു കപ്പലുകൾ കുഴിബോംബിൽ തട്ടിയെന്ന് ഇറാൻ
+
+ജീവനക്കാർക്കു പരിക്കില്ല; മൈൻ വിതറാൻ ശ്രമിച്ച ഇറാന്റെ ആളില്ലാ യാനം തകർത്തെന്ന് യുഎസ്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261229-49
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-49.jpg
+
+ലഹരി ഉപയോഗം അഞ്ചു മിനിറ്റിൽ അറിയാം: കേരളത്തിലെ ആദ്യ മൊബൈൽ ഡ്രഗ് ടെസ്റ്റിങ് യൂണിറ്റ് കൊച്ചിയിൽ
+
+ഓപ്പറേഷൻ തൂഫാന്റെ ഭാഗമായി ഉമിനീർ പരിശോധന; ഫോർട്ട് കൊച്ചിയിൽ ആഭ്യന്തര മന്ത്രി ഉദ്ഘാടനം ചെയ്തു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
