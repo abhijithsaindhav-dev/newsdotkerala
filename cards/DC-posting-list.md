@@ -3646,3 +3646,71 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
 ```
+
+## 06:04 batch (IG_TOKEN not set: post manually)
+
+### 20261229-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-01.jpg
+
+കെ. ജയകുമാറിന് ഇന്ന് വിട: സംസ്കാരം ശാന്തികവാടത്തിൽ ഔദ്യോഗിക ബഹുമതികളോടെ
+
+മുൻ ചീഫ് സെക്രട്ടറിയും ദേവസ്വം ബോർഡ് പ്രസിഡന്റുമായിരുന്ന കെ. ജയകുമാറിന്റെ സംസ്കാരം രാവിലെ 11-ന്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261229-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-02.jpg
+
+ശബരിമല സന്നിധാനത്ത് ഹൃദയചികിത്സാ കേന്ദ്രം വേണമെന്ന് ഹൈക്കോടതി; ഈ സീസണിൽ 143 ഹൃദയസ്തംഭനം, 38 മരണം
+
+ഡിസംബർ 27 വരെയുള്ള കണക്കുപ്രകാരം തീർഥാടകർക്കിടയിലെ ഹൃദയസ്തംഭന കേസുകൾ ചൂണ്ടിക്കാട്ടിയാണു കോടതിയുടെ ഇടപെടൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261229-09
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-09.jpg
+
+'വനവാസി' പരാമർശത്തിൽ ലോക്സഭയിൽ ബഹളം; ഗോത്രാവകാശ ചർച്ചയിൽ രാഹുൽ ഗാന്ധി–റിജിജു വാക്പോര്
+
+ഗോത്രാവകാശങ്ങളെക്കുറിച്ചുള്ള ചർച്ച ഇന്നു രാജ്യസഭയിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261229-16
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-16.jpg
+
+ക്യൂബയിലെ യുഎസ് ആക്രമണത്തെ അപലപിച്ച് ഗുട്ടെറസ്; അമേരിക്കയുമായുള്ള ബന്ധം ക്യൂബ വിച്ഛേദിച്ചു
+
+ആക്രമണം അന്താരാഷ്ട്ര നിയമത്തിന്റെ ലംഘനമെന്നു യുഎൻ സെക്രട്ടറി ജനറൽ; ജർമനി വിശദീകരണം തേടി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261229-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-22.jpg
+
+'അതിമനോഹരം' അഞ്ചാം ദിനം: ഇന്ത്യയിൽ 38 കോടി കടന്നു; തിങ്കളാഴ്ച കളക്ഷൻ പകുതിയായി
+
+ട്രേഡ് റിപ്പോർട്ടുകൾപ്രകാരം ലോകമെമ്പാടും 78 കോടി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+### 20261229-21
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-21.jpg
+
+സംസ്ഥാനത്തു സ്വർണവില പവന് 960 രൂപ കുറഞ്ഞ് 92,360 രൂപ
+
+ഗ്രാമിന് 120 രൂപ കുറഞ്ഞ് 11,545 രൂപയായി; ഡിസംബറിലെ ഉയർന്ന വില 96,800 രൂപ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
