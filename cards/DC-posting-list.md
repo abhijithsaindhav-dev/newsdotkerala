@@ -3789,3 +3789,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2026-12-29 18:04 (IG_TOKEN not set; post manually)
+
+### 20261229-44
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-44.jpg
+
+സെൻസെക്സ് 337 പോയിന്റ് ഇടിഞ്ഞ് 82,182-ൽ; നിഫ്റ്റി 25,275-ൽ ക്ലോസ് ചെയ്തു
+
+ബാങ്ക്, റിലയൻസ് ഓഹരികളിലെ വിൽപന വിപണിയെ താഴ്ത്തി; രൂപ 93.57-ൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
+
+### 20261229-46
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-46.jpg
+
+ദേശീയ ഉത്തേജകവിരുദ്ധ ഭേദഗതി ബിൽ ലോക്സഭയിൽ; മരുന്നു കടത്തിനു അഞ്ചു വർഷം വരെ തടവ്
+
+അത്‌ലീറ്റുകൾ പരിശോധനയിൽ പരാജയപ്പെട്ടാൽ ക്രിമിനൽ കേസില്ല; ബിൽ കഴിഞ്ഞയാഴ്ച രാജ്യസഭ പാസാക്കിയിരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
