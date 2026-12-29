@@ -3739,3 +3739,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2026-12-29 12:04
+
+### 20261229-33
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-33.jpg
+
+Caption:
+റെയിൽവേ ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി; അതിവേഗ റെയിലിന് നിയമചട്ടക്കൂട്
+
+സ്വകാര്യവൽക്കരണ ആശങ്ക തള്ളി വൈഷ്ണവ്; സമിതിയുടെ പരിശോധന വേണമെന്ന പ്രതിപക്ഷ ആവശ്യം അംഗീകരിച്ചില്ല.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261229-35
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-35.jpg
+
+Caption:
+റഷ്യൻ മിസൈൽ ഫിൻലൻഡിൽ കടന്നെന്ന് സമ്മതിച്ച് പുടിൻ; ക്ഷമ ചോദിച്ചതായി സ്റ്റബ്
+
+സാങ്കേതിക തകരാർ മൂലമുണ്ടായ 'അബദ്ധം' എന്നു വിശദീകരണം; വെടിവച്ചിടാൻ ഉത്തരവിട്ടെങ്കിലും വൈകിപ്പോയെന്നും പുടിൻ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
