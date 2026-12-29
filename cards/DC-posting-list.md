@@ -3714,3 +3714,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Business
+
+
+## 2026-12-29 09:04
+
+### 20261229-26
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-26.jpg
+
+പമ്പയിൽ ജലനിരപ്പ് പൂജ്യത്തിനു താഴെ; വരൾച്ചാ ആശങ്ക
+
+ആറന്മുള മാലക്കരയിലെ കേന്ദ്ര ജല കമ്മിഷൻ ഗേജിൽ ഞായറാഴ്ച രേഖപ്പെടുത്തിയത് −0.05 മീറ്റർ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261229-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-28.jpg
+
+മച്ചിലിൽ ഹിമപാതത്തിൽ നാലു സൈനികർ മരിച്ചു; കശ്മീരിൽ മഞ്ഞുമൂലമുള്ള മരണം 16 കടന്നു
+
+കുപ്‍വാര ജില്ലയിലെ മച്ചിൽ സെക്ടറിൽ ഞായറാഴ്ച ഉണ്ടായ ഹിമപാതത്തിൽ കരസേനാംഗങ്ങളുടെ മൃതദേഹങ്ങൾ കണ്ടെടുത്തു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
