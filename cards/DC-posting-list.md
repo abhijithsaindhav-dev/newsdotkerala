@@ -3765,3 +3765,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-29 15:04
+
+### 20261229-36
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-36.jpg
+
+അജിത്കുമാറിന് പിഎസ്‌സി വിജിലൻസ് വിഭാഗത്തിന്റെ ചുമതല; തസ്തിക എഡിജിപി റാങ്കിലേക്ക് ഉയർത്തി
+
+സസ്പെൻഷൻ പിൻവലിച്ച എഡിജിപി എം.ആർ. അജിത്കുമാറിനെ പൊലീസിൽ നിയമിക്കാതെ പിഎസ്‌സിയിലേക്കു മാറ്റി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261229-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261229-37.jpg
+
+ബോക്സിങ് ഡേ ടെസ്റ്റ്: സ്മിത്തിന്റെ അർധസെഞ്ചുറി; ഓസ്ട്രേലിയ 233/4, ലീഡ് 87
+
+ന്യൂസീലൻഡ് 374-നു പുറത്തായി; അവസാന ദിനത്തിലേക്കു കളി തുറന്ന നിലയിൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
