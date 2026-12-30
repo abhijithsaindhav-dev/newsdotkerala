@@ -3905,3 +3905,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+## 2026-12-30 09:04
+
+### 20261230-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-22.jpg
+
+ഹിമാലയൻ മേഖലയിൽ മഞ്ഞുവീഴ്ചയിൽ മരണം 28: സോനാമർഗിൽ കുടുങ്ങിയ ആയിരത്തിലേറെ പേരെ രക്ഷിച്ചു
+
+ഹിമപാതവും മണ്ണിടിച്ചിലും റോഡപകടങ്ങളും കശ്മീർ, ലഡാക്ക്, ഹിമാചലിൽ ജീവനെടുത്തു; മിനിമാർഗിൽ നാലു ദിവസത്തിനുശേഷം ഡ്രൈവറെ ജീവനോടെ കണ്ടെത്തി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261230-23
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-23.jpg
+
+ആനക്കാംപൊയിൽ–കള്ളാടി തുരങ്കപാത പുനരാരംഭിക്കണം: പദ്ധതിസ്ഥലത്തേക്കു പ്രതിഷേധമാർച്ച്
+
+ജൂലൈയിലെ മണ്ണിടിച്ചിലിനുശേഷം നിർത്തിവച്ച തുരങ്കപാത എത്രയും വേഗം പുനരാരംഭിക്കണമെന്ന് ജനകീയ ആക്‌ഷൻ കമ്മിറ്റി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
