@@ -3953,3 +3953,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-30 15:04 batch
+
+### 20261230-30
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-30.jpg
+
+പവൻ കപൂർ ഇന്ത്യയുടെ പുതിയ വിദേശകാര്യ സെക്രട്ടറിയായി ചുമതലയേറ്റു
+
+വിക്രം മിസ്രിയുടെ പിൻഗാമിയായി 1990 ബാച്ച് ഐഎഫ്എസ് ഉദ്യോഗസ്ഥൻ; കാലാവധി 2028 ഡിസംബർ വരെ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261230-32
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-32.jpg
+
+ഗ്രീസിൽ 15 വയസ്സിൽ താഴെയുള്ളവർക്കു സാമൂഹികമാധ്യമ വിലക്ക് ജനുവരി ഒന്നു മുതൽ
+
+ഇൻസ്റ്റഗ്രാം, ഫേസ്ബുക്ക്, ടിക് ടോക് തുടങ്ങിയവയ്ക്കു ബാധകം; പ്രായം ഉറപ്പാക്കേണ്ട ബാധ്യത പ്ലാറ്റ്ഫോമുകൾക്ക്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
