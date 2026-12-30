@@ -3929,3 +3929,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-30 12:04
+
+### 20261230-26
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-26.jpg
+
+ഹോർമുസ് മേഖലയിൽ ഡ്രോൺ ആക്രമണം: ഇന്ത്യൻ നാവികൻ കൊല്ലപ്പെട്ടു; 16 പേർ സുരക്ഷിതർ
+
+17 ഇന്ത്യക്കാർ ജോലി ചെയ്തിരുന്ന എംവി ഓഷ്യൻ ഫ്രീഡം ഖോർഫക്കാനിലേക്കു തിരിച്ചുവിട്ടു; ഒരുമാസത്തിനിടെ ഇന്ത്യൻ ജീവനക്കാരെ ബാധിക്കുന്ന അഞ്ചാമത്തെ ആക്രമണം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261230-27
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-27.jpg
+
+പ്രശാന്തിന്റെ സ്ഥിരനിയമനം റദ്ദാക്കും: ഉൾപ്പെടുത്തിയത് പിഴവെന്ന് ആരോഗ്യമന്ത്രി
+
+നവീൻ ബാബുവിനെതിരെ കൈക്കൂലി ആരോപിച്ച ടി.വി. പ്രശാന്ത് പരിയാരം മെഡിക്കൽ കോളജിലെ സ്ഥിരനിയമന പട്ടികയിൽ; പട്ടിക പുനഃപരിശോധിക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
