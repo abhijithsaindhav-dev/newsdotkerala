@@ -3977,3 +3977,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-30 18:04
+
+### 20261230-37
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-37.jpg
+
+എകെജി സെന്ററിന് 1.8 കോടി രൂപയുടെ നികുതി നോട്ടിസ്; ഭൂമി അളന്ന് റവന്യൂ വകുപ്പ്
+
+ബിജെപി ഭരിക്കുന്ന തിരുവനന്തപുരം കോർപറേഷൻ 15 ദിവസത്തെ സമയം നൽകി; കേരള സർവകലാശാല ഭൂമി കയ്യേറ്റ ആരോപണത്തിലും സർവേ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261230-39
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-39.jpg
+
+ഹസീനയുടെ തിരിച്ചുവരവ് ശ്രമം പാളി; ബംഗ്ലദേശിൽ രാജ്യവ്യാപക സുരക്ഷാ നടപടി, സൈന്യത്തെ വിന്യസിച്ചു
+
+സൈന്യം, പൊലീസ്, ഇന്റലിജൻസ് എന്നിവയുടെ സംയുക്ത ഓപ്പറേഷൻ; ഭീകരത ഇല്ലാതാക്കലാണ് ലക്ഷ്യമെന്ന് ആഭ്യന്തര മന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
