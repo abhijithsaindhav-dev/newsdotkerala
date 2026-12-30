@@ -3837,3 +3837,71 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2026-12-30 06:04
+
+### 20261230-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-01.jpg
+
+ശബരിമല നട ഇന്നു വൈകിട്ട് തുറക്കും; ആദ്യദിനം 30,000 പേർക്കു പ്രവേശനം, നാളെ മുതൽ 90,000
+
+മകരവിളക്ക് തീർഥാടനത്തിന്റെ രണ്ടാംഘട്ടം; സ്പോട്ട് ബുക്കിങ് ഇല്ല, വെർച്വൽ ക്യൂ ബുക്കിങ് ഉള്ളവർക്കു മാത്രം ദർശനം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261230-03
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-03.jpg
+
+എം.ആർ. അജിത്കുമാറിനെ തിരിച്ചെടുത്തതിൽ മുഖ്യമന്ത്രിയുടെ മൗനം; യുഡിഎഫിൽ അമർഷം, വിമർശിച്ച് സുധീരൻ
+
+അന്വേഷണം പൂർത്തിയാകും മുൻപുള്ള നടപടിയെന്ന് വി.എം. സുധീരൻ; തീരുമാനം പിൻവലിക്കില്ലെന്നു മുഖ്യമന്ത്രിയോടടുത്ത വൃത്തങ്ങൾ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261230-07
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-07.jpg
+
+ലക്ഷദ്വീപിൽ പ്രതിഷേധം വിദ്യാർഥികളിലേക്ക്: സ്കോളർഷിപ്പ് മുടങ്ങിയതിനെതിരെ കവരത്തിയിൽ 300 പേരുടെ പ്രകടനം
+
+ബിത്ര ദ്വീപിലെ ഭൂമി ഏറ്റെടുക്കൽ നീക്കത്തിലും എതിർപ്പ്; സമരങ്ങൾ നിരോധിച്ച് വിദ്യാഭ്യാസ വകുപ്പ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261230-10
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-10.jpg
+
+സൗദിയിൽ സിംഗിൾ എൻട്രി ടൂറിസ്റ്റ് വീസയുടെ കാലാവധി 90 ദിവസമാക്കി; ഗൾഫ് താമസക്കാർക്ക് ഇളവ്
+
+ഡിസംബർ 25 മുതൽ പ്രാബല്യം; ജിസിസി റസിഡൻസ് ഉള്ളവർക്കു പ്രത്യേക തൊഴിൽ വിഭാഗം വേണ്ട.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20261230-17
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-17.jpg
+
+ഹോർമുസിന്റെ ‘പൂർണനിയന്ത്രണം’ യുഎസിനെന്നു ട്രംപ്; ചർച്ചയ്ക്ക് ഉപാധികൾ ആവർത്തിച്ച് ഇറാൻ
+
+ഉപരോധവും നാവിക ഉപരോധവും നീക്കാതെ ചർച്ചയില്ലെന്നു ടെഹ്റാൻ; മൂന്നു ടാങ്കറുകൾ കുഴിബോംബിൽ തട്ടിയെന്ന് റെവല്യൂഷണറി ഗാർഡ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261230-20
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-20.jpg
+
+2026-ൽ മലയാള സിനിമ: 300 കോടിക്കരികെ ബെത്‌ലഹേം കുടുംബ യൂണിറ്റ്; ദൃശ്യം 3, വാഴ 2 എന്നിവയും വൻ ഹിറ്റുകൾ
+
+താരചിത്രങ്ങളും പരീക്ഷണ ചിത്രങ്ങളും പലതും തിയറ്ററിൽ പതറി; മിതമായ ബജറ്റിലുള്ള ചിത്രങ്ങൾ നേട്ടമുണ്ടാക്കി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
