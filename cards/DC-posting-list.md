@@ -4001,3 +4001,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-30 21:04
+
+### 20261230-44
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-44.jpg
+
+മകരവിളക്കിന് പ്രത്യേക ജനക്കൂട്ട നിയന്ത്രണ പദ്ധതി: ദർശനശേഷം തീർഥാടകർ മടങ്ങണം, സന്നിധാനത്ത് തങ്ങാൻ അനുമതിയില്ല
+
+ജനുവരി 14-ലെ മകരവിളക്കിനു മുന്നോടിയായി സുരക്ഷയും തിരക്കുനിയന്ത്രണവും ശക്തമാക്കുമെന്നു മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261230-45
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261230-45.jpg
+
+ക്യൂബയ്ക്കെതിരായ യുഎസ് ആക്രമണത്തിനു പിന്നാലെ അടിയന്തര ചർച്ച വേണമെന്നു ലിയോ മാർപാപ്പ
+
+ക്യൂബയുടെ പരമാധികാരം മാനിക്കണമെന്നും ജനങ്ങളുടെ നന്മ ചർച്ചകളുടെ കേന്ദ്രമാകണമെന്നും മാർപാപ്പ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
