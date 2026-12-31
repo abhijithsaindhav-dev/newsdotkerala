@@ -4100,3 +4100,27 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+## 2026-12-31 09:04 batch (IG_TOKEN not set; cards not rendered)
+
+### 20261231-26
+Card URL (render later): https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-26.jpg
+
+മകരവിളക്ക് തീർഥാടനത്തിനായി ശബരിമല നട തുറന്നു; ആദ്യ ദിവസം വെർച്വൽ ക്യൂ വഴി 30,000 പേർക്ക് ദർശനം
+
+സ്പോട്ട് ബുക്കിങ് ഇല്ല; തുടർദിവസങ്ങളിൽ പ്രതിദിനം പരമാവധി 90,000 പേർ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261231-30
+Card URL (render later): https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-30.jpg
+
+പത്തു വർഷത്തെ ഭരണം പൂർത്തിയാക്കി ഗുട്ടെറസ് യുഎൻ ആസ്ഥാനം വിടുന്നു; പിൻഗാമിയില്ല, കാതറിൻ പോളാർഡ് ഇടക്കാല ചുമതലയിൽ
+
+സുരക്ഷാ സമിതിക്ക് ഒത്തുതീർപ്പിലെത്താനായില്ല; ജനുവരി–ഫെബ്രുവരിയിൽ പോളാർഡ് ആക്ടിങ് സെക്രട്ടറി ജനറൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
