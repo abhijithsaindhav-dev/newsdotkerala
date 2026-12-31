@@ -4172,3 +4172,19 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Business
+
+
+## 2026-12-31 18:04
+
+### 20261231-47
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-47.jpg
+
+Caption:
+
+ശബരിമലയിൽ തിരക്കേറി: ഇന്ന് 86,000 പേർക്ക് ഓൺലൈൻ ബുക്കിങ്; കൂടുതൽ പൊലീസ്, ദർശനസമയം നീട്ടി
+
+മകരവിളക്ക് തീർഥാടനത്തിനായി നട തുറന്നതിനു പിന്നാലെ സന്നിധാനത്ത് ഭക്തജനത്തിരക്ക് വർധിച്ചു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
