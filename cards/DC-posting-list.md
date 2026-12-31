@@ -4124,3 +4124,27 @@ Card URL (render later): https://raw.githubusercontent.com/abhijithsaindhav-dev/
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## 2026-12-31 12:04
+
+### 20261231-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-36.jpg
+
+ജമ്മു കശ്മീർ, ലഡാക്ക്: ഹിമപാതത്തിൽ മരണം 30 ആയി; വ്യോമസേന 195 പേരെ രക്ഷപ്പെടുത്തി
+
+മിനാമാർഗിൽ മൂന്നു മൃതദേഹം കൂടി കണ്ടെത്തി, മരണം ഏഴ്; ആറു ജില്ലകളിൽ ഹിമപാത മുന്നറിയിപ്പ്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261231-37
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-37.jpg
+
+റഷ്യ–യുക്രെയ്ൻ: 350 വീതം തടവുകാരെ കൈമാറി, 48 മണിക്കൂർ പുതുവത്സര വെടിനിർത്തൽ തുടങ്ങി
+
+ബെലാറൂസിൽ നടന്ന കൈമാറ്റത്തിനു യുഎസും യുഎഇയും മധ്യസ്ഥത വഹിച്ചു; ജനുവരി ആദ്യം 500 പേരെക്കൂടി വിട്ടയയ്ക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
