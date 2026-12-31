@@ -4148,3 +4148,27 @@ Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stori
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+## Batch 15:04
+
+### 20261231-41
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-41.jpg
+
+ആഴക്കടൽ മത്സ്യബന്ധനത്തിനു നാളെ മുതൽ പാസ് നിർബന്ധം; ആശങ്കയോടെ മത്സ്യത്തൊഴിലാളികൾ
+
+പാസ് ലഭിച്ച ബോട്ടുകൾ കേരളത്തിൽ ഇപ്പോഴും വളരെ കുറവെന്ന് ജനപ്രതിനിധികൾ; ആറു മാസം സാവകാശം വേണമെന്ന് ആവശ്യം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261231-42
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-42.jpg
+
+ജനുവരി ഒന്നു മുതൽ ആർബിഐ മാറ്റങ്ങൾ: സൈബർ തട്ടിപ്പിൽ 25,000 രൂപ വരെ നഷ്ടപരിഹാരം, വായ്പാ വീണ്ടെടുപ്പിനു കർശന ചട്ടം
+
+500 രൂപ വരെയുള്ള ഇടപാടുകൾക്ക് എസ്എംഎസ് അലർട്ട് നിർബന്ധമല്ല; റിക്കവറി ഏജന്റുമാർക്ക് ബന്ധുക്കളെ വിളിക്കാനാവില്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Business
