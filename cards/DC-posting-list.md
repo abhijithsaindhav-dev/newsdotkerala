@@ -4025,3 +4025,78 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2026-12-31 06:04 (IG_TOKEN not set: post manually)
+
+### 20261231-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-01.jpg
+
+Caption:
+ശിവഗിരി തീർഥാടനം: ആറു ജില്ലകളിലെ വിദ്യാഭ്യാസ സ്ഥാപനങ്ങൾക്ക് ഇന്നും നാളെയും അവധി
+
+തിരുവനന്തപുരം, കൊല്ലം, ആലപ്പുഴ, കോട്ടയം, ഇടുക്കി, പത്തനംതിട്ട ജില്ലകൾക്കാണ് അവധി; സർവകലാശാലാ പരീക്ഷകൾ മാറ്റി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261231-03
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-03.jpg
+
+Caption:
+അജിത്കുമാറിനെ തിരിച്ചെടുത്തത് ചട്ടപ്രകാരം, വ്യക്തിപരമായ ആനുകൂല്യമില്ലെന്നു മുഖ്യമന്ത്രി; തുടരന്വേഷണം ഡിജിപിക്ക്
+
+അവലോകന സമിതിയുടെ ശുപാർശ അംഗീകരിച്ചത് 51 ദിവസത്തിനു ശേഷമെന്ന് വി.ഡി. സതീശൻ; കോൺഗ്രസിനുള്ളിൽ വിമർശനം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20261231-09
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-09.jpg
+
+Caption:
+അതിർത്തി പുനർനിർണയത്തിനു കമ്മിഷൻ: ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ അധ്യക്ഷൻ; കാലാവധി രണ്ടു വർഷം
+
+മുഖ്യ തിരഞ്ഞെടുപ്പ് കമ്മിഷണർ ജ്ഞാനേഷ് കുമാർ എക്സ്–ഒഫിഷ്യോ അംഗം; വിജ്ഞാപനം ഡിസംബർ 30-ന്.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261231-11
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-11.jpg
+
+Caption:
+മാലദ്വീപ് പ്രസിഡന്റിന്റെ സഹായിക്ക് ചെന്നൈ വിമാനത്താവളത്തിൽ പ്രവേശനം നിഷേധിച്ചു; പരിശോധിക്കുന്നുവെന്നു വിദേശകാര്യ മന്ത്രാലയം
+
+കുടുംബത്തോടൊപ്പം അവധിക്കെത്തിയ മുഹമ്മദ് ഇക്രം അബ്ദുൽ ലത്തീഫിനെ ആറു മണിക്കൂറിനു ശേഷം തിരിച്ചയച്ചെന്നു പരാതി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20261231-16
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-16.jpg
+
+Caption:
+പുതുവത്സര വെടിനിർത്തലിനു തൊട്ടുമുൻപ് റഷ്യയുടെ വൻ ആക്രമണം: 55 മിസൈൽ, 350 ഡ്രോൺ; 4.2 ലക്ഷം വീടുകളിൽ വൈദ്യുതി മുടങ്ങി
+
+ക്രിവി റിഹിൽ ഖനിയിൽ 223 തൊഴിലാളികൾ കുടുങ്ങി; ജനുവരി ആറു മുതൽ എട്ടു വരെ മൂന്നാം വെടിനിർത്തൽ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20261231-22
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20261231-22.jpg
+
+Caption:
+മോഹൻലാലിന്റെ 'അതിമനോഹരം' 'പാട്രിയറ്റി'നെ മറികടന്നു; 2026-ലെ അഞ്ചാമത്തെ വലിയ മലയാള ചിത്രം
+
+കോയ്മൊയ് കണക്കുപ്രകാരം ആഗോള കലക്‌ഷൻ 84.87 കോടി; 'പാട്രിയറ്റ്' 80.53 കോടിയിൽ അവസാനിച്ചിരുന്നു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
