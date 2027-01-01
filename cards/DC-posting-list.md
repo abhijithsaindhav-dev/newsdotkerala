@@ -4350,3 +4350,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Sports
+
+## 2027-01-01 18:04
+
+### 20270101-35
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-35.jpg
+
+Caption:
+ഹോർമുസിൽ ടാങ്കറിനു നേരെ ആക്രമണം: രണ്ട് ഇന്ത്യൻ നാവികരെ കാണാനില്ല
+
+ഫുജൈറയിലേക്കു നീങ്ങുകയായിരുന്ന ലൈബീരിയൻ പതാകയുള്ള എണ്ണക്കപ്പലിലാണ് പ്രൊജക്ടൈൽ പതിച്ചത്; ദുബായിലെ ഇന്ത്യൻ കോൺസുലേറ്റ് നാവികരുടെ സുരക്ഷ ഉറപ്പാക്കാൻ ശ്രമിക്കുന്നു.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20270101-36
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-36.jpg
+
+Caption:
+സംസ്ഥാനത്തെ പോക്സോ അതിവേഗ കോടതികൾ 55-ൽനിന്ന് 23 ആക്കാനുള്ള നീക്കം: ഹൈക്കോടതിയിൽ പൊതുതാൽപര്യഹർജി
+
+32 കോടതികൾ നിർത്തലാക്കുന്നതിനു സ്റ്റേ വേണമെന്നാണ് ആവശ്യം; ഹർജി ജനുവരി നാലിനു പരിഗണിക്കും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
