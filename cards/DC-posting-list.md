@@ -4376,3 +4376,29 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 21:04 IST batch (IG_TOKEN not set)
+
+### 20270101-42
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-42.jpg
+
+Caption:
+നെട്ടുകാൽത്തേരി തുറന്ന ജയിലിൽനിന്ന് ജീവപര്യന്തം തടവുകാരൻ ചാടിപ്പോയി; ലുക്ക്ഔട്ട് നോട്ടീസ്
+
+പുതുവത്സരത്തലേന്ന് രാത്രി കാണാതായത് 63 വയസ്സുള്ള ആൽബിൻ മുജീബിനെ; വനമേഖലയിൽ തിരച്ചിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270101-43
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-43.jpg
+
+Caption:
+വരൾച്ച: കേന്ദ്രത്തോട് 8,000 കോടിയിലേറെ രൂപയുടെ മുൻകൂർ സഹായം തേടി തമിഴ്നാട് മുഖ്യമന്ത്രി വിജയ്
+
+38 ജില്ലകളും വരൾച്ചബാധിതം; കേന്ദ്രസംഘത്തെ അയയ്ക്കണമെന്നും പ്രധാനമന്ത്രിക്കുള്ള കത്തിൽ ആവശ്യം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
