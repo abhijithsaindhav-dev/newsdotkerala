@@ -4299,3 +4299,29 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
 
+
+## 2027-01-01 12:04
+
+### 20270101-25
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-25.jpg
+
+Caption:
+കോൺഗ്രസ് ഏകോപന സമിതി: കൂടിയാലോചിച്ചില്ലെന്ന് മുഖ്യമന്ത്രി സതീശൻ; ഹൈക്കമാൻഡിനെ അതൃപ്തി അറിയിച്ചു
+
+പാർട്ടി–സർക്കാർ ഏകോപന സമിതി രൂപീകരണത്തിൽ തന്നെയും കെപിസിസി അധ്യക്ഷനെയും അറിയിച്ചില്ലെന്ന് റിപ്പോർട്ടുകൾ.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270101-26
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-26.jpg
+
+Caption:
+കനേഡിയൻ കാറുകൾക്കും ഭാഗങ്ങൾക്കും 35% തീരുവ; 'അനീതി' എന്ന് കാർണി, തിരിച്ചടി മുന്നറിയിപ്പ്
+
+അമേരിക്കയിലേക്കുള്ള കനേഡിയൻ വാഹനങ്ങളുടെ തീരുവ 25%-ൽനിന്ന് 35% ആക്കി ട്രംപ്; കാനഡ നടപടി എടുക്കുമെന്ന് പ്രധാനമന്ത്രി.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
