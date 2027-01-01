@@ -4188,3 +4188,89 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2027-01-01 06:xx IST batch (IG_TOKEN not set: post manually)
+
+### 20270101-01
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-01.jpg
+
+Caption:
+```
+റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേക്ഷണാനുമതി കേന്ദ്രം റദ്ദാക്കി; പ്രതികാര നടപടിയെന്ന് ചാനൽ
+
+ഉടമസ്ഥതാ ലംഘനം ചൂണ്ടിക്കാട്ടിയാണ് നടപടി; കോടതിയെ സമീപിക്കുമെന്നു ചാനൽ, പിണറായി വിജയനും പത്രപ്രവർത്തക യൂണിയനും വിമർശിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20270101-02
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-02.jpg
+
+Caption:
+```
+പുല്ലുമേട് വനപാതയിൽ കാട്ടാന ആക്രമണം: ശബരിമല തീർഥാടകൻ മരിച്ചു, സഹയാത്രികനു പരുക്ക്
+
+സത്രം–പുല്ലുമേട് പാതയിലെ കഴുതക്കുഴിയിൽ ആക്രമണം; വനപാതയിലെ സഞ്ചാരം താൽക്കാലികമായി നിർത്തി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20270101-09
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-09.jpg
+
+Caption:
+```
+ഗുരേസ് ഹിമപാതം: 31 മൃതദേഹങ്ങൾ കണ്ടെത്തി, 25 പേരെ കാണാതായി; മരണം 60 വരെയാകുമെന്ന് ഒമർ അബ്ദുല്ല
+
+ജി.ജി. ഷെയ്ഖ് ഗ്രാമത്തിലെ ദുരന്തത്തിൽ വ്യോമസേന കാർഗിലിൽനിന്നു രക്ഷാദൗത്യം നയിക്കുന്നു; അമിത് ഷാ സഹായം ഉറപ്പുനൽകി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+```
+
+### 20270101-07
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-07.jpg
+
+Caption:
+```
+പുതുവത്സര സന്ദേശം: ജനങ്ങൾ പ്രതീക്ഷകൾ സഫലമാക്കിയ വർഷമെന്നു മുഖ്യമന്ത്രി സതീശൻ
+
+യുഡിഎഫിനെ അധികാരത്തിലെത്തിച്ചതിനു നന്ദി; വെല്ലുവിളികളിൽ തളരരുതെന്ന് അഭ്യർഥന, ഗവർണറും ആശംസ നേർന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+```
+
+### 20270101-14
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-14.jpg
+
+Caption:
+```
+പുതുവത്സര വെടിനിർത്തൽ ഏറെക്കുറെ നിലനിൽക്കുന്നു; ലംഘന ആരോപണങ്ങളുമായി റഷ്യയും യുക്രെയ്നും
+
+യുക്രെയ്ൻ പറയുന്നത് ഏകദേശം 4,000 ലംഘനം, റഷ്യ 420; രണ്ടു ദിവസത്തിനിടെ 1,400 യുദ്ധത്തടവുകാരെ കൈമാറി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
+
+### 20270101-15
+Card: https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-15.jpg
+
+Caption:
+```
+ദക്ഷിണാഫ്രിക്കയെയും റുവാൻഡയെയും എജിഒഎ വ്യാപാര പദ്ധതിയിൽനിന്ന് ഒഴിവാക്കി ട്രംപ്
+
+ഇന്നു മുതൽ തീരുവരഹിത പരിഗണന ഇല്ല; മറ്റ് അർഹ രാജ്യങ്ങൾക്ക് 2028 ഡിസംബർ 31 വരെ ആനുകൂല്യം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+```
