@@ -4274,3 +4274,28 @@ Caption:
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
 ```
+
+## 2027-01-01 09:04 (IG_TOKEN not set; post manually)
+
+### 20270101-21
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-21.jpg
+
+ശബരിമല സ്വദേശ് ദർശൻ പദ്ധതി: കേന്ദ്രസഹായത്തിൽ 67 കോടിയോളം രൂപ നഷ്ടമായെന്ന് വിവരാവകാശ രേഖ
+
+ആദ്യം അനുവദിച്ചത് 99.99 കോടി; പുതുക്കിയ അനുമതി 46.54 കോടി, സംസ്ഥാനം വിനിയോഗിച്ചത് 33.39 കോടി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270101-22
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-22.jpg
+
+2027-നെ വരവേറ്റ് ബഹിരാകാശത്തുനിന്ന് അനിൽ മേനോൻ; രാത്രിയിൽ തിളങ്ങുന്ന ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ പങ്കുവച്ചു
+
+അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിൽനിന്ന് പുതുവത്സരാശംസ; ഉത്തരേന്ത്യയ്ക്കു മുകളിലൂടെ കടന്നുപോകുമ്പോൾ പകർത്തിയ വിഡിയോ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
