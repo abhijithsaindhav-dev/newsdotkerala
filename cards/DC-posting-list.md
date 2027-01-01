@@ -4325,3 +4325,28 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+
+## 2027-01-01 15:04
+
+### 20270101-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-29.jpg
+
+പുല്ലുമേട് കാനനപാത അടച്ചു; ഭാരവാഹനങ്ങൾ കട്ടപ്പന–കമ്പമെട്ട് വഴി തിരിച്ചുവിടും
+
+കാട്ടാന ആക്രമണത്തിൽ തീർഥാടകൻ മരിച്ചതിനു പിന്നാലെ മകരവിളക്ക് കാലത്ത് പാതയിൽ നിയന്ത്രണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270101-31
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270101-31.jpg
+
+ബോക്സിങ് ഫെഡറേഷനെയും ഗോൾഫ് യൂണിയനെയും സസ്പെൻഡ് ചെയ്ത് കായിക മന്ത്രാലയം
+
+ഭരണപരമായ വീഴ്ച ചൂണ്ടിക്കാട്ടി നടപടി; അഡ്ഹോക് സമിതി രൂപീകരിക്കാൻ ഐഒഎയ്ക്കു നിർദേശം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Sports
