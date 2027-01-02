@@ -4568,3 +4568,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+## 2027-01-02 21:04
+
+### 20270102-43
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-43.jpg
+
+ശബരിമല: മകരവിളക്കിന് ശേഷിക്കുന്ന വെർച്വൽ ക്യൂ സ്ലോട്ടുകൾ തിങ്കളാഴ്ച രാവിലെ 10 മുതൽ; ജനുവരി 14-ന് പരിധി 30,000
+
+ജനുവരി 10 മുതൽ 14 വരെയുള്ള ബുക്കിങ് പരിധി ഘട്ടംഘട്ടമായി കുറയ്ക്കും; സ്പോട് ബുക്കിങ് ഇല്ല
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270102-44
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-44.jpg
+
+കനേഡിയൻ കാറുകൾക്കും ഭാഗങ്ങൾക്കും തീരുവ 35% ആക്കി ട്രംപ്; അന്യായമെന്ന് കാർണി
+
+കാനഡയുടെ പ്രതികാര തീരുവകൾക്കുള്ള മറുപടിയെന്ന് വൈറ്റ് ഹൗസ്; തിരിച്ചടിക്കുമെന്ന് കാനഡ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
