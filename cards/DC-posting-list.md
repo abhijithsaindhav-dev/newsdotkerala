@@ -4520,3 +4520,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2027-01-02 15:04
+
+### 20270102-32
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-32.jpg
+
+സർക്കാർ കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാദിനം: അന്വേഷണത്തിന് ഉത്തരവിട്ട് മുഖ്യമന്ത്രി; പ്രഹസനമെന്ന് പിണറായി
+
+2027-ലെ ഔദ്യോഗിക കലണ്ടറിൽ ജനുവരി 19 'അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിന'മായി രേഖപ്പെടുത്തിയതിനെച്ചൊല്ലിയാണ് വിവാദം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270102-34
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-34.jpg
+
+കരൺ ജോഹറിന്റെ ആദ്യ മലയാള ചിത്രം 'ഒടിയൻ: ദ് ഏജ് ഓഫ് ഇല്യൂഷൻ': മഞ്ജു വാരിയരുടെ ഫസ്റ്റ് ലുക്ക് പുറത്ത്
+
+പൃഥ്വിരാജും മഞ്ജു വാരിയരും പ്രധാന വേഷങ്ങളിൽ; രാഹുൽ സദാശിവൻ സംവിധാനം ചെയ്യുന്ന ചിത്രം 2027-ൽ പ്രദർശനത്തിനെത്തും.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
