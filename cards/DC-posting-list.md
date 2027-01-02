@@ -4544,3 +4544,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
+## 18:04 IST batch (2027-01-02)
+
+### 20270102-37
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-37.jpg
+
+പശ്ചിമേഷ്യൻ സംഘർഷം: പ്രധാനമന്ത്രി അധ്യക്ഷനായി സുരക്ഷാകാര്യ മന്ത്രിസഭാ സമിതി; വിദേശകാര്യ മന്ത്രാലയത്തിൽ 24 മണിക്കൂർ കൺട്രോൾ റൂം
+
+ഇന്ത്യക്കാരുടെയും നാവികരുടെയും സുരക്ഷയ്ക്ക് പരമാവധി മുൻഗണനയെന്നു റിപ്പോർട്ട്; ജയശങ്കർ ഒമാൻ വിദേശകാര്യ മന്ത്രിയുമായി സംസാരിച്ചു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20270102-39
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-39.jpg
+
+തമ്മനത്തെ തീപിടിത്തം തീയിട്ടതെന്നു പോലീസ്: പുതുവത്സര ആഘോഷത്തിനിടയിലെ തർക്കം കാരണം; ഒരാൾ കസ്റ്റഡിയിൽ
+
+സ്കൂട്ടറിനു തീയിട്ടതു പടർന്നാണ് കെട്ടിടം കത്തിയതെന്നു പോലീസ്; രണ്ടു പേർക്കായി തിരച്ചിൽ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
