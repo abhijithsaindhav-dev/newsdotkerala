@@ -4496,3 +4496,27 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+## 2027-01-02 12:04
+
+### 20270102-28
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-28.jpg
+
+മന്നം ജയന്തി ആഘോഷം മുഖ്യമന്ത്രി സതീശൻ ഉദ്ഘാടനം ചെയ്തു; എൻഎസ്എസുമായുള്ള അകൽച്ച അയയുന്നു
+
+അഞ്ചു വർഷത്തിനു ശേഷം ആദ്യമായി എൻഎസ്എസ് ആസ്ഥാനത്തെത്തി മുഖ്യമന്ത്രി; മന്നത്തു പത്മനാഭന്റെ 150-ാം ജന്മവാർഷികം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270102-29
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-29.jpg
+
+ഗുരേസ്, തുലൈൽ ഹിമപാതം: മരണം 72 ആയി; 10 പേരെ കാണാനില്ല
+
+120 സാധാരണക്കാരെ രക്ഷപ്പെടുത്തി; ഹിമപാത പ്രതിരോധ പ്രവർത്തനത്തിന് അനുമതി നിഷേധിച്ചെന്ന ആരോപണത്തിൽ അന്വേഷണം.
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
