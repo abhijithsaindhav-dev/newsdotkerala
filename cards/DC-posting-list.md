@@ -4471,3 +4471,28 @@ https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/car
 
 #newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
 
+
+
+## 2027-01-02 09:04 batch
+
+### 20270102-23
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-23.jpg
+
+ഇറാൻ ആക്രമണം പുനരാരംഭിച്ചതോടെ യുഎഇയിൽ ജാഗ്രതാ സന്ദേശം; ദുബായിൽ പുറപ്പെടൽ ചെക്ക്–ഇൻ നിർത്തി എമിറേറ്റ്സ്
+
+വീടുകളിൽ തുടരാൻ ദേശീയ അടിയന്തര ദുരന്തനിവാരണ അതോറിറ്റിയുടെ നിർദേശം; ചില വിമാനങ്ങൾ വഴിതിരിച്ചുവിട്ടു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20270102-24
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-24.jpg
+
+ഇറാന്റെ അഞ്ച് ബാലിസ്റ്റിക് മിസൈലുകൾ തകർത്തെന്നു സൗദി; ഗൾഫിലെങ്ങും വ്യോമപ്രതിരോധം സജീവം
+
+യുഎഇ, സൗദി, കുവൈത്ത്, ഖത്തർ എന്നിവിടങ്ങളിൽ വ്യോമപ്രതിരോധ സംവിധാനങ്ങൾ പ്രവർത്തിച്ചെന്നു റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
