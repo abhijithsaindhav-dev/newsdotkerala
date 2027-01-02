@@ -4402,3 +4402,72 @@ Caption:
 പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
 
 #newsdotkerala #MalayalamNews #KeralaNews #India
+
+## 2027-01-02 06:04
+
+### 20270102-01
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-01.jpg
+
+ശബരിമലയിൽ വെർച്വൽ ക്യൂ ഇല്ലാതെ തീർഥാടകർ: പ്രവേശന നിയന്ത്രണം നടപ്പാക്കാൻ ബുദ്ധിമുട്ടെന്ന് ദേവസ്വം ബോർഡ്
+
+സ്പോട്ട് ബുക്കിങ് നിർത്തിയിട്ടും തിരക്ക് കൂടുന്നു; ഒരു ദിവസം ദർശനം നടത്തിയത് 1,02,111 പേർ
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270102-02
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-02.jpg
+
+റിപ്പോർട്ടർ ടിവിക്ക് ഇടക്കാല ആശ്വാസമില്ല: സംപ്രേക്ഷണാനുമതി റദ്ദാക്കിയതിനെതിരായ ഹർജി ജനുവരി 4-ന് വീണ്ടും പരിഗണിക്കും
+
+ഹൈക്കോടതി സിംഗിൾ ബെഞ്ച് സ്റ്റേ അനുവദിച്ചില്ല; ചാനൽ സംപ്രേക്ഷണം നിലച്ച നിലയിലെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Kerala
+
+### 20270102-13
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-13.jpg
+
+ഇറാനെതിരെ യുഎസും ഇസ്രയേലും വീണ്ടും ആക്രമണം തുടങ്ങിയെന്ന് ട്രംപ്; തെഹ്റാനിൽ സ്ഫോടനങ്ങൾ
+
+സൈനിക കമാൻഡർമാരെയും മിസൈൽ കേന്ദ്രങ്ങളെയും വ്യോമപ്രതിരോധ സംവിധാനങ്ങളെയും ലക്ഷ്യമിട്ടെന്ന് റിപ്പോർട്ട്
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #WorldNews
+
+### 20270102-08
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-08.jpg
+
+കുനോയിൽ വീരയ്ക്ക് അഞ്ചു കുഞ്ഞുങ്ങൾ: രാജ്യത്തെ ചീറ്റകളുടെ എണ്ണം 68 ആയി
+
+പുതുവത്സര ദിനത്തിലാണു ജനനം; കുഞ്ഞുങ്ങളുടെ അതിജീവന നിരക്ക് 69% എന്ന് കേന്ദ്രമന്ത്രി
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #India
+
+### 20270102-11
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-11.jpg
+
+യുഎഇയിൽ പുതിയ ട്രാഫിക് നിയമങ്ങൾ പ്രാബല്യത്തിൽ: ദിവസം പരമാവധി ഒൻപതു മണിക്കൂർ ഡ്രൈവിങ്
+
+ക്ഷീണിച്ച് വാഹനമോടിക്കുന്നതിനും വിലക്ക്; ഡ്രൈവിങ് ലൈസൻസ് പരീക്ഷയിൽ 75% മാർക്ക് വേണം
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #Gulf
+
+### 20270102-19
+https://raw.githubusercontent.com/abhijithsaindhav-dev/newsdotkerala/stories/cards/20270102-19.jpg
+
+മമ്മൂട്ടി–അടൂർ ചിത്രം 'പദയാത്ര' ജനുവരി 8-ന് തിയറ്ററുകളിൽ; റിലീസ് പ്രഖ്യാപിച്ച് മമ്മൂട്ടി
+
+32 വർഷത്തിനുശേഷം ഒന്നിക്കുന്ന ചിത്രം ഐഎഫ്എഫ്കെയിൽ തിരഞ്ഞെടുക്കപ്പെട്ടിരുന്നു
+
+പൂർണ വാർത്ത newsdotkerala.online-ൽ (ലിങ്ക് ബയോയിൽ)
+
+#newsdotkerala #MalayalamNews #KeralaNews #MalayalamCinema
+
